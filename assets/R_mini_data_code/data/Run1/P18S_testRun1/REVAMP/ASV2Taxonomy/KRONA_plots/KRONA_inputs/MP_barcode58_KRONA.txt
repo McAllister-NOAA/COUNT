@@ -1,0 +1,225 @@
+477	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+5	Eukaryota	Chordata
+1	Eukaryota	Chordata	Hyperoartia	Petromyzontiformes	Petromyzontidae
+1	Eukaryota	Chordata	Actinopteri
+1	Eukaryota	Chordata	Hyperoartia	Petromyzontiformes	Petromyzontidae	Entosphenus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+14	Eukaryota	Chordata	Actinopteri	Osmeriformes
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Callianassidae	Neotrypaea	Neotrypaea californiensis
+1	Eukaryota	Mollusca	Cephalopoda	Sepiida
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia	Artiodactyla	Delphinidae	Pseudorca	Pseudorca crassidens (false killer whale)
+1	Eukaryota	Chordata	Hyperoartia	Petromyzontiformes	Petromyzontidae	Entosphenus
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+3	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Osmeriformes
+1	Eukaryota	Chlorophyta	Trebouxiophyceae	Chlorellales	Chlorellaceae	Apatococcus
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus
+99	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus	Penaeus monodon (black tiger shrimp)
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chrysophyceae__p	Chrysophyceae	Chromulinales	Paraphysomonadaceae
+1	Eukaryota	Chordata	Mammalia	Lagomorpha	Leporidae	Oryctolagus	Oryctolagus cuniculus (rabbit)
+118	Unknown
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Unknown
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus
+1	Eukaryota	Streptophyta	Magnoliopsida
+1	Eukaryota	Chordata	Actinopteri	Osmeriformes
+3	Unknown
+1	Unknown
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus
+1	Eukaryota	Chordata	Mammalia	Perissodactyla	Equidae	Equus	Equus asinus (donkey)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Eukaryota	Arthropoda	Copepoda	Harpacticoida	Miraciidae	Amonardia	Amonardia coreana
+1	Eukaryota	Chordata	Actinopteri	Gadiformes
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus
+1	Eukaryota	Chordata	Hyperoartia	Petromyzontiformes	Petromyzontidae	Entosphenus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Unknown
+1	Eukaryota	Chordata	Hyperoartia	Petromyzontiformes	Petromyzontidae	Entosphenus
+1	Eukaryota	Chordata	Actinopteri	Osmeriformes	Osmeridae
+1	Eukaryota	Chordata	Actinopteri
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Clupea
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Engraulidae
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae
+1	Unknown
+1	Eukaryota	Nematoda	Enoplea	Trichinellida	Trichinellidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Chordata	Hyperoartia	Petromyzontiformes	Petromyzontidae	Entosphenus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Clupea
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Mollusca	Cephalopoda
+1	Eukaryota	Chordata	Hyperoartia	Petromyzontiformes	Petromyzontidae	Entosphenus
+1	Eukaryota	Arthropoda	Insecta	Lepidoptera	Erebidae
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Unknown
+1	Eukaryota	Chordata	Mammalia	Primates	Hominidae
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Callianassidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Salmoniformes	Salmonidae	Oncorhynchus	Oncorhynchus mykiss (rainbow trout)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Hyperoartia	Petromyzontiformes	Petromyzontidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Mollusca	Cephalopoda	Oegopsida	Histioteuthidae
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chytridiomycota	Chytridiomycetes	Rhizophydiales	Alphamycetaceae	Betamyces	Betamyces sp_
+1	Eukaryota	Chordata	Hyperoartia	Petromyzontiformes	Petromyzontidae	Entosphenus
+1	Unknown
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Callianassidae	Neotrypaea
+1	Eukaryota	Chordata	Hyperoartia	Petromyzontiformes	Petromyzontidae	Petromyzon	Petromyzon marinus (sea lamprey)
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Callianassidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Osmeriformes	Osmeridae	Osmerus	Osmerus eperlanus (European smelt)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa alosa (allis shad)
+1	Eukaryota	Chordata	Mammalia	Artiodactyla	Balaenopteridae	Balaenoptera	Balaenoptera ricei (Rice's whale)
+1	Eukaryota	Mollusca	Cephalopoda	Sepiida
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Alepocephaliformes	Alepocephalidae
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus
+1	Unknown
+1	Eukaryota	Chordata	Hyperoartia	Petromyzontiformes	Petromyzontidae	Entosphenus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Arthropoda	Insecta	Lepidoptera	Erebidae
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Hyperoartia	Petromyzontiformes	Petromyzontidae	Entosphenus
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Spariformes	Sparidae
+1	Eukaryota	Chordata	Actinopteri	Gadiformes
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus
+1	Unknown
+1	Eukaryota	Streptophyta	Magnoliopsida
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia	Rodentia	Heteromyidae	Perognathus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Bacillariophyta	Fragilariophyceae
+1	Eukaryota	Chordata	Actinopteri	Perciformes	Pholidae
+1	Eukaryota	Chordata	Actinopteri	Cichliformes	Cichlidae	Cichlasoma
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Hyperoartia	Petromyzontiformes	Petromyzontidae	Entosphenus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Salmoniformes	Salmonidae	Oncorhynchus
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Callianassidae	Neotrypaea	Neotrypaea californiensis
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Ciliophora	Oligohymenophorea	Philasterida	Uronematidae	Variuronema
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Callianassidae	Neotrypaea	Neotrypaea californiensis
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+89	Unknown
+1	Eukaryota
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+2	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus
+2	Eukaryota	Chordata	Hyperoartia	Petromyzontiformes	Petromyzontidae	Entosphenus
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus
+68	Eukaryota	Chordata	Hyperoartia	Petromyzontiformes	Petromyzontidae	Entosphenus
+1	Unknown
+1	Eukaryota	Mollusca	Cephalopoda
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+4	Eukaryota
+1	Eukaryota	Chordata	Hyperoartia	Petromyzontiformes	Petromyzontidae	Entosphenus
+1	Eukaryota	Chordata	Hyperoartia	Petromyzontiformes	Petromyzontidae	Entosphenus
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+74	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Clupea
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Denticipitidae
+2	Unknown
+1	Eukaryota	Rhodophyta	Florideophyceae	Ceramiales
+1	Unknown
+1	Unknown
+1	Eukaryota	Chordata	Hyperoartia	Petromyzontiformes	Petromyzontidae	Entosphenus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+29	Eukaryota	Arthropoda	Malacostraca	Decapoda	Callianassidae	Neotrypaea	Neotrypaea californiensis
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Chordata	Actinopteri	Gadiformes
+1	Unknown
+17	Eukaryota	Chordata	Actinopteri	Gadiformes
+1	Eukaryota
+1	Eukaryota	Chordata	Actinopteri	Gadiformes
+1	Eukaryota	Chordata	Actinopteri	Gadiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Callianassidae	Neotrypaea	Neotrypaea californiensis
+1	Eukaryota	Chordata	Hyperoartia	Petromyzontiformes	Petromyzontidae	Entosphenus
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+15	Eukaryota
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+5	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae

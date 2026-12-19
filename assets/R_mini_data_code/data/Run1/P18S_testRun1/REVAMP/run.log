@@ -1,0 +1,95 @@
+
+Start of run:
+Fri Oct  9 00:44:13 PDT 2026
+
+Invoked script options:
+/usr/bin/REVAMP/revamp.sh -p /home/poseidon/mcallister/20260428_UMI_testing/ome_umi_sum/TestRun1_Prey18S/P18S_testRun1/REVAMP/config_file.txt -f /home/poseidon/mcallister/20260428_UMI_testing/ome_umi_sum/TestRun1_Prey18S/P18S_testRun1/REVAMP/figure_config_file.txt -s /home/poseidon/mcallister/20260428_UMI_testing/ome_umi_sum/TestRun1_Prey18S/P18S_testRun1/REVAMP/sample_metadata.txt -r REVAMP -o REVAMP -t 30 -y -g
+
+mv: cannot stat '*fastq.gz': No such file or directory
+Cutadapt from prior run
+DADA2 from prior run
+
+Running BLASTn: Fri Oct  9 00:44:14 PDT 2026
+Max target seqs inclusive of all top hits cannot be reached
+Used max target seqs parameter = 4000
+
+
+Reformatting BLAST output: Fri Oct 16 06:39:12 PDT 2026
+
+
+Running ASV-2-Taxonomy Script: Fri Oct 16 07:23:14 PDT 2026
+07:23:22.244 [33m[WARN][0m taxid 104634 was merged into 3342515
+07:23:22.244 [33m[WARN][0m taxid 1051812 was merged into 2493788
+07:23:22.245 [33m[WARN][0m taxid 1194211 was merged into 4927
+07:23:22.248 [33m[WARN][0m taxid 1934125 was merged into 980133
+07:23:22.248 [33m[WARN][0m taxid 1934122 was merged into 980130
+07:23:22.248 [33m[WARN][0m taxid 1934126 was merged into 980134
+07:23:22.248 [33m[WARN][0m taxid 1934124 was merged into 980132
+07:23:22.248 [33m[WARN][0m taxid 1934128 was merged into 980135
+07:23:22.252 [33m[WARN][0m taxid 3145329 was deleted
+07:23:22.252 [33m[WARN][0m taxid 3145314 was deleted
+07:23:22.252 [33m[WARN][0m taxid 3145332 was deleted
+07:23:22.252 [33m[WARN][0m taxid 3145320 was deleted
+07:23:22.252 [33m[WARN][0m taxid 3145333 was deleted
+07:23:22.252 [33m[WARN][0m taxid 3145327 was deleted
+07:23:22.252 [33m[WARN][0m taxid 3145336 was deleted
+07:23:22.252 [33m[WARN][0m taxid 3145341 was deleted
+07:23:22.252 [33m[WARN][0m taxid 3145342 was deleted
+07:23:22.252 [33m[WARN][0m taxid 3145343 was deleted
+07:23:22.252 [33m[WARN][0m taxid 3145348 was deleted
+07:23:22.252 [33m[WARN][0m taxid 3145355 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3468603 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3569373 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3569378 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3569383 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3569384 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3569387 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3591622 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3569389 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3569392 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3569394 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3569396 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3569397 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3708201 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3709677 was deleted
+07:23:24.200 [33m[WARN][0m taxid 104634 was merged into 3342515
+07:23:24.201 [33m[WARN][0m taxid 1051812 was merged into 2493788
+07:23:24.202 [33m[WARN][0m taxid 1194211 was merged into 4927
+07:23:24.209 [33m[WARN][0m taxid 1934122 was merged into 980130
+07:23:24.209 [33m[WARN][0m taxid 1934124 was merged into 980132
+07:23:24.209 [33m[WARN][0m taxid 1934125 was merged into 980133
+07:23:24.209 [33m[WARN][0m taxid 1934126 was merged into 980134
+07:23:24.209 [33m[WARN][0m taxid 1934128 was merged into 980135
+Automatically reformatting taxonkit hierarchy...
+Original reformatted taxonkit out stored at REVAMP/ASV2Taxonomy/reformatted_taxonkit_out_ORIGINAL.txt
+Continuing!
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Rossia'
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Hippopotamus'
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Aotus'
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Mus'
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Gorilla'
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Calyptospora'
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Plecoptera'
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Vicugna'
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Argentina'
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Callionymus'
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Nanos'
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Nitzschia'
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Monopterus'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Polyarthra'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Rhodomonas'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Proboscidea'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Lacrymaria'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Urostylidae'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Polydora'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Uronema marinum'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Callithrix'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Giardia'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Gouania'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Stenostomum'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Planophila'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Parachela'
+Writing REVAMP_master_krona.html...
+Writing REVAMP_wholeKRONA.html...
+cp: '/home/poseidon/mcallister/20260428_UMI_testing/ome_umi_sum/TestRun1_Prey18S/P18S_testRun1/REVAMP/figure_config_file.txt' and 'REVAMP/figure_config_file.txt' are the same file
+YOU MADE IT!

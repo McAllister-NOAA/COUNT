@@ -1,0 +1,46 @@
+Swarm 3.1.8
+Copyright (C) 2012-2026 Torbjorn Rognes and Frederic Mahe
+https://github.com/torognes/swarm
+
+Mahe F, Rognes T, Quince C, de Vargas C, Dunthorn M (2014)
+Swarm: robust and fast clustering method for amplicon-based studies
+PeerJ 2:e593 https://doi.org/10.7717/peerj.593
+
+Mahe F, Rognes T, Quince C, de Vargas C, Dunthorn M (2015)
+Swarm v2: highly-scalable and high-resolution amplicon clustering
+PeerJ 3:e1420 https://doi.org/10.7717/peerj.1420
+
+Mahe F, Czech L, Stamatakis A, Quince C, de Vargas C, Dunthorn M, Rognes T (2022)
+Swarm v3: towards tera-scale amplicon clustering
+Bioinformatics 38:1, 267-269 https://doi.org/10.1093/bioinformatics/btab493
+
+CPU features:      mmx sse sse2 sse3 ssse3 sse4.1 sse4.2 popcnt avx avx2
+Database file:     P18S_testRun1/swarm/ASVs_swarm.fa
+Output file:       P18S_testRun1/swarm/ASVs_swarm_out.txt
+Statistics file:   P18S_testRun1/swarm/ASVs_swarm_stats.txt
+Int. struct. file: P18S_testRun1/swarm/ASVs_swarm_internalStructure.txt
+Network file:      P18S_testRun1/swarm/ASVs_swarm_network.txt
+Resolution (d):    1
+Threads:           6
+Break clusters:    Yes
+Fastidious:        No
+
+Reading sequences: 100%
+Indexing headers:   100%
+Checking identifiers: 100%
+Indexing sequences: 100%
+Checking duplicates: 100%
+Abundance sorting: 100%
+Database info:     116000927 nt in 680241 sequences, longest 9463 nt
+Building hashtable: 100%
+Building network:  100%
+Dumping network:   100%
+Clustering:        100%
+Writing swarms:    100%
+Writing seeds:     100%
+Writing structure: 100%
+Writing stats:     100%
+
+Number of swarms:  360880
+Largest swarm:     55908
+Max generations:   17

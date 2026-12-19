@@ -1,0 +1,16 @@
+Species,ComName,Available_extract_ul,Tube_ID,qPCR_run,qPCR_conc,Extract_conc,1_10_conc,Copies_available_TOTAL,Available_extract_ul,Extract Volume x Conc,Target Skew,DNA to Add
+Alia carinata,carinate dove shell,40,TH01,UMISYBR_Tissues-Haila-01,248,2483,248,99307,10,"24,826.77",0.0028,10
+Calanus pacificus,Calanus pacificus,80,TH05,UMISYBR_Tissues-Haila-01,421,2106,211,168443,10,"21,055.37",0.0024,10
+Centropages abdominalis,Centropages abdominalis,30,TH07,UMISYBR_Tissues-Haila-01,1311,6556,656,196689,10,"65,563.13",0.0073,10
+Eucalanus bungii,Eucalanus bungii,30,TH15,UMISYBR_Tissues-Haila-01,1315,6576,658,197271,10,"65,757.04",0.0074,10
+Calanus marshallae,Calanus marshallae,80,TH04,UMISYBR_Tissues-Haila-01,1541,7704,770,616322,10,"77,040.19",0.0086,10
+Littorina scutulata,checkered periwinkle,40,TH23,UMISYBR_Tissues-Haila-01,5937,29687,2969,1187470,10,"296,867.40",0.0333,10
+Metacarcinus magister,Dungeness crab,80,TH25,UMISYBR_Tissues-Haila-01,3191,15956,1596,1276485,10,"159,560.62",0.0179,10
+Cyphocaris challengeri,Cyphocaris challengeri,80,TH12,UMISYBR_Tissues-Haila-01,3275,16374,1637,1309931,10,"163,741.42",0.0184,10
+Euphausia pacifica,North Pacific krill,80,TH16,UMISYBR_Tissues-Haila-01,9537,47687,4769,3814972,10,"476,871.56",0.0535,10
+Glebocarcinus oregonensis,pygmy rock crab,80,TH18,UMISYBR_Tissues-Haila-01,12122,60611,6061,4848865,10,"606,108.09",0.0679,10
+Modiolus modiolus,northern horsemussel,80,TH26,UMISYBR_Tissues-Haila-01,16112,80558,8056,6444612,10,"805,576.50",0.0903,10
+Chthamalus dalli,little brown barnacle,80,TH08,UMISYBR_Tissues-Haila-01,26474,132372,13237,10589797,10,"1,323,724.58",0.1484,10
+Balanus glandula,acorn barnacle,80,TH03,UMISYBR_Tissues-Haila-01,26824,134119,13412,10729510,10,"1,341,188.75",0.1503,10
+Pasiphaea pacifica,Pacific glass shrimp,80,TH29,UMISYBR_Tissues-Haila-01,33206,166032,16603,13282564,10,"1,660,320.56",0.1861,10
+Dendraster excentricus,Pacific sand dollar,80,TH13,UMISYBR_Tissues-Haila-01,36669,183344,18334,14667532,10,"1,833,441.55",0.2055,10

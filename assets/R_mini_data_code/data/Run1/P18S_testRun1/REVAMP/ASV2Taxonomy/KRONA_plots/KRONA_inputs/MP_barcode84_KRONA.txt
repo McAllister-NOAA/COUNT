@@ -1,0 +1,1195 @@
+5461	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata
+1	Eukaryota	Chordata	Mammalia	Rodentia	Muridae	Arvicanthis	Arvicanthis niloticus (Nile rat)
+1	Eukaryota	Arthropoda	Copepoda
+1	Eukaryota	Ciliophora	Oligohymenophorea	Philasterida	Orchitophryidae	Mesanophrys
+4	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+31	Eukaryota	Chordata	Actinopteri	Osmeriformes
+1	Unknown
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Bacillariophyta	Bacillariophyceae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+3	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+5	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+4	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+4	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Eukaryota	Bacillariophyta
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia	Chiroptera	Rhinolophidae	Rhinolophus	Rhinolophus sinicus (Chinese rufous horseshoe bat)
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Cypriniformes	Catostomidae
+1	Eukaryota	Chordata	Mammalia	Artiodactyla	Physeteridae	Kogia	Kogia breviceps (pygmy sperm whale)
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+30	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Clupea	Clupea harengus (Atlantic herring)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+3	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+25	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+52	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+5	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+13	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Arachnida	Sarcoptiformes	Humerobatidae	Humerobates	Humerobates rostrolamellatus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Basidiomycota
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia
+2	Eukaryota	Apicomplexa	Marosporida	Agamococcidiorida	Rhytidocystidae
+1	Eukaryota	Ascomycota	Sordariomycetes	Hypocreales	Ophiocordycipitaceae	Purpureocillium	Purpureocillium lilacinum
+2	Eukaryota	Mollusca	Bivalvia	Venerida	Mactridae
+14	Eukaryota	Arthropoda	Copepoda	Harpacticoida	Miraciidae	Amonardia	Amonardia coreana
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+2	Eukaryota	Cercozoa	Thecofilosea	Ventricleftida	Verrucomonas__f	Verrucomonas	Verrucomonas sp_
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Ascomycota	Dothideomycetes
+1	Eukaryota
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chlorophyta	Ulvophyceae	Ulvales	Ulvaceae	Blidingia	Blidingia dawsonii
+1	Eukaryota	Chordata	Mammalia	Perissodactyla	Equidae	Equus	Equus asinus (donkey)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+38	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus
+2	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+14	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota
+3	Eukaryota	Chlorophyta	Trebouxiophyceae	Trebouxiales	Trebouxiaceae	Trebouxia
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+3	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+5	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Clupea
+3	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+37	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Salmoniformes	Salmonidae	Oncorhynchus	Oncorhynchus mykiss (rainbow trout)
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+117	Eukaryota	Arthropoda	Copepoda
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus	Sprattus sprattus (European sprat)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Basidiomycota	Agaricomycetes	Trechisporales	Hydnodontaceae	Trechispora
+1	Eukaryota	Annelida	Polychaeta	Spionida	Spionidae
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Arthropoda	Copepoda
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+2	Eukaryota	Ciliophora	Spirotrichea	Euplotida	Euplotidae
+1	Eukaryota	Arthropoda	Copepoda
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+6	Eukaryota	Chordata	Mammalia	Lagomorpha	Leporidae	Oryctolagus	Oryctolagus cuniculus (rabbit)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+420	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Bacillariophyta	Bacillariophyceae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+2	Eukaryota	Basidiomycota	Agaricomycetes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+2	Eukaryota	Arthropoda	Arachnida	Trombidiformes	Halacaridae	Copidognathus
+1	Eukaryota	Mollusca	Bivalvia	Venerida	Mactridae
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia	Artiodactyla	Delphinidae	Pseudorca	Pseudorca crassidens (false killer whale)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia	Primates	Hominidae	Homo	Homo sapiens (human)
+10	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+2	Eukaryota	Streptophyta	Magnoliopsida
+1	Eukaryota
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+12	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Bacillariophyta	Bacillariophyceae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Ciliophora	Spirotrichea	Urostylida	Holostichidae	Holosticha
+3	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Clupea
+4	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+18	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+21	Unknown
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+2	Eukaryota	Chordata	Mammalia	Primates	Lemuridae	Eulemur	Eulemur rufifrons (Bennett's brown lemur)
+1	Eukaryota	Chordata	Mammalia	Carnivora	Felidae	Prionailurus	Prionailurus viverrinus (fishing cat)
+4	Eukaryota
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+3	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+6	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+2	Eukaryota	Arthropoda	Copepoda	Harpacticoida
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+5	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+27	Eukaryota	Bacillariophyta	Bacillariophyceae
+1	Eukaryota
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia	Artiodactyla	Bovidae	Bos	Bos javanicus (banteng)
+2	Unknown
+1	Eukaryota	Chordata	Mammalia
+1	Eukaryota	Arthropoda	Copepoda
+1	Eukaryota	Chlorophyta	Ulvophyceae	Ulvales
+1	Eukaryota	Bacillariophyta	Bacillariophyceae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+16	Eukaryota	Chordata	Hyperoartia	Petromyzontiformes	Petromyzontidae	Entosphenus
+1	Eukaryota	Chordata	Mammalia	Artiodactyla	Suidae	Sus	Sus scrofa (pig)
+4	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Clupea
+4	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Ciliophora	Spirotrichea
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa pseudoharengus (alewife)
+1	Eukaryota	Chordata	Mammalia	Chiroptera	Rhinolophidae	Rhinolophus	Rhinolophus sinicus (Chinese rufous horseshoe bat)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Clupea
+1	Eukaryota	Chordata	Mammalia	Proboscidea	Elephantidae	Loxodonta	Loxodonta africana (African savanna elephant)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia	Rodentia	Muridae	Arvicanthis	Arvicanthis niloticus (Nile rat)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Copepoda
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Clupea	Clupea harengus (Atlantic herring)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Basidiomycota	Agaricomycetes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Annelida	Clitellata	Tubificida	Naididae	Pristina	Pristina aequiseta
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota
+1	Eukaryota	Cercozoa	Thecofilosea	Ventricleftida	Verrucomonas__f	Verrucomonas	Verrucomonas sp_
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Annelida	Polychaeta	Spionida	Spionidae
+1	Eukaryota	Arthropoda	Copepoda
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus	Sprattus sprattus (European sprat)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Cypriniformes	Catostomidae
+1	Eukaryota	Arthropoda	Copepoda	Harpacticoida	Miraciidae	Amonardia	Amonardia coreana
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus	Sprattus sprattus (European sprat)
+1	Eukaryota
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Streptophyta	Magnoliopsida	Poales	Poaceae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Copepoda	Harpacticoida	Miraciidae	Amonardia
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa pseudoharengus (alewife)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus	Sprattus sprattus (European sprat)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia	Primates	Hominidae	Homo	Homo sapiens (human)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Mollusca	Cephalopoda	Octopoda	Argonautidae
+1	Eukaryota	Chordata	Actinopteri	Gonorynchiformes	Chanidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chlorophyta	Ulvophyceae	Ulvales	Ulvaceae	Blidingia
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Cypriniformes	Cyprinidae	Cyprinus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa alosa (allis shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Copepoda
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Mammalia
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa alosa (allis shad)
+1	Eukaryota
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Eukaryota	Chordata	Mammalia	Chiroptera	Pteropodidae	Pteropus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus	Sprattus sprattus (European sprat)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Cypriniformes	Cyprinidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Salmoniformes	Salmonidae	Oncorhynchus	Oncorhynchus tshawytscha (Chinook salmon)
+1	Eukaryota	Chordata	Actinopteri	Blenniiformes	Gobiesocidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Spariformes	Sparidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Mollusca	Cephalopoda
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Mammalia	Carnivora	Felidae	Prionailurus	Prionailurus viverrinus (fishing cat)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Bacillariophyta	Bacillariophyceae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Copepoda
+1	Eukaryota	Perkinsozoa	Dinovorax__f__o__c	Dinovorax__f__o	Dinovorax__f
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus	Sprattus sprattus (European sprat)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Denticipitidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Copepoda
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Ascomycota	Leotiomycetes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa pseudoharengus (alewife)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Ascomycota	Taphrinomycetes	Taphrinales	Taphrinaceae	Taphrina
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Engraulidae	Engraulis
+1	Eukaryota	Arthropoda	Copepoda	Harpacticoida	Ameiridae	Argestigens	Argestigens sp_ Greenland_RJH_2007
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Streptophyta	Magnoliopsida	Apiales	Apiaceae	Ammi	Ammi majus (large bullwort)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia	Rodentia	Muridae	Mus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Callianassidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus	Sprattus sprattus (European sprat)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus	Sprattus sprattus (European sprat)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Bacillariophyta	Bacillariophyceae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Copepoda	Harpacticoida	Ameiridae	Argestigens
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia	Artiodactyla	Delphinidae	Pseudorca	Pseudorca crassidens (false killer whale)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa
+1	Eukaryota	Arthropoda	Copepoda	Harpacticoida
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa
+1	Eukaryota	Chordata	Mammalia
+1	Eukaryota	Chordata	Actinopteri	Pleuronectiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus
+1	Eukaryota
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Clupea
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia	Artiodactyla	Camelidae	Vicugna	Vicugna pacos (alpaca)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Copepoda
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Salmoniformes	Salmonidae	Oncorhynchus	Oncorhynchus mykiss (rainbow trout)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Cypriniformes	Catostomidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia	Artiodactyla	Delphinidae	Pseudorca	Pseudorca crassidens (false killer whale)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Copepoda
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa
+1	Eukaryota	Ciliophora	Spirotrichea	Euplotida	Euplotidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Cercozoa	Thecofilosea	Ventricleftida	Verrucomonas__f	Verrucomonas	Verrucomonas sp_
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Engraulidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia
+1	Eukaryota	Streptophyta	Magnoliopsida
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Mammalia	Perissodactyla	Equidae	Equus	Equus asinus (donkey)
+1	Eukaryota	Arthropoda	Copepoda
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Osmeriformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Salmoniformes	Salmonidae	Oncorhynchus	Oncorhynchus kisutch (coho salmon)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa alosa (allis shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Anguilliformes
+1	Eukaryota	Arthropoda	Copepoda
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa alosa (allis shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Ciliophora	Spirotrichea	Euplotida	Euplotidae	Euplotes	Euplotes sp_ 3 MHP_2018
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus	Sprattus sprattus (European sprat)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia	Lagomorpha	Leporidae	Oryctolagus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Copepoda
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Clupea	Clupea harengus (Atlantic herring)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Mollusca	Cephalopoda	Oegopsida	Histioteuthidae	Stigmatoteuthis	Stigmatoteuthis arcturi
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa
+1	Eukaryota
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Mollusca	Cephalopoda
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia	Primates	Hominidae
+1	Eukaryota	Chordata	Mammalia	Artiodactyla	Bovidae	Bos	Bos javanicus (banteng)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Ascomycota	Sordariomycetes	Hypocreales	Ophiocordycipitaceae	Purpureocillium	Purpureocillium lilacinum
+1	Eukaryota	Mollusca	Cephalopoda
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia	Rodentia	Muridae	Rattus	Rattus norvegicus (Norway rat)
+1	Eukaryota	Chordata	Actinopteri	Salmoniformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Eukaryota	Arthropoda	Copepoda
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Cypriniformes	Catostomidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia	Perissodactyla	Equidae	Equus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Clupea
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Copepoda	Harpacticoida	Tisbidae	Tisbe
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Clupea	Clupea harengus (Atlantic herring)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Copepoda
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia	Carnivora	Felidae
+1	Eukaryota	Ciliophora	Spirotrichea	Urostylida	Holostichidae	Holosticha
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus	Sprattus sprattus (European sprat)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Insecta	Hemiptera	Veliidae	Perittopus	Perittopus ceylanicus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chlorophyta	Ulvophyceae	Ulvales
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Copepoda	Harpacticoida	Ameiridae	Argestigens	Argestigens sp_ Greenland_RJH_2007
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Cypriniformes
+1	Eukaryota	Chordata	Mammalia	Primates	Hominidae	Homo	Homo sapiens (human)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia	Artiodactyla	Physeteridae	Kogia	Kogia breviceps (pygmy sperm whale)
+1	Eukaryota	Chordata	Mammalia
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chytridiomycota	Chytridiomycetes	Rhizophydiales	Alphamycetaceae	Betamyces	Betamyces sp_
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Chordata	Actinopteri
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chlorophyta	Ulvophyceae	Ulvales	Ulvaceae	Ulva
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Mollusca	Bivalvia	Venerida	Mactridae	Spisula	Spisula subtruncata
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia	Primates
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia	Primates	Hominidae	Pongo	Pongo pygmaeus (Bornean orangutan)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Streptophyta	Magnoliopsida
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus	Sprattus sprattus (European sprat)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Mammalia	Proboscidea	Elephantidae	Loxodonta	Loxodonta africana (African savanna elephant)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa pseudoharengus (alewife)
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Chordata	Actinopteri	Perciformes	Sebastidae	Sebastes	Sebastes brevispinis (silvergray rockfish)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Salmoniformes	Salmonidae	Oncorhynchus	Oncorhynchus nerka (sockeye salmon)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Engraulidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Callianassidae	Neotrypaea	Neotrypaea californiensis
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Salmoniformes	Salmonidae
+1	Eukaryota	Arthropoda	Copepoda	Cyclopoida	Oithonidae	Oithona
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chlorophyta	Ulvophyceae	Ulvales	Ulvaceae	Ulva	Ulva sp_ DY_1
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Clupea
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa
+1	Eukaryota	Chordata	Hyperoartia	Petromyzontiformes	Petromyzontidae	Entosphenus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chlorophyta	Ulvophyceae	Ulvales
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chlorophyta	Ulvophyceae	Ulvales	Ulvaceae	Blidingia
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia	Primates	Hominidae	Homo
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Salmoniformes	Salmonidae	Oncorhynchus	Oncorhynchus mykiss (rainbow trout)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa
+1	Eukaryota	Arthropoda	Copepoda	Harpacticoida
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia	Chiroptera	Rhinolophidae	Rhinolophus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Engraulidae	Engraulis
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia	Artiodactyla	Delphinidae	Globicephala
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa
+1	Eukaryota	Chordata	Mammalia
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Cypriniformes	Catostomidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Copepoda
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chlorophyta	Trebouxiophyceae	Watanabeales	Watanabeaceae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus
+1	Eukaryota	Arthropoda	Copepoda
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae	Penaeus
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Bacillariophyta	Bacillariophyceae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus	Sprattus sprattus (European sprat)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Cypriniformes	Catostomidae
+1	Eukaryota	Annelida	Polychaeta	Spionida	Spionidae
+1	Eukaryota	Chordata	Mammalia	Primates	Hominidae	Pongo
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Chordata	Actinopteri
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Copepoda
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Platyhelminthes	Macrostomidae__o__c	Macrostomidae__o	Macrostomidae	Macrostomum
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Bacillariophyta	Bacillariophyceae	Naviculales	Naviculaceae	Navicula	Navicula sp_ TF_2014
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa sapidissima (American shad)
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Copepoda
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Unknown
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Ciliophora	Spirotrichea
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Mammalia	Rodentia	Heteromyidae	Perognathus
+1	Eukaryota	Arthropoda	Malacostraca	Decapoda	Penaeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Copepoda
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Clupea	Clupea harengus (Atlantic herring)
+1	Eukaryota
+3	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Alosa	Alosa pseudoharengus (alewife)
+109	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+2	Eukaryota	Ciliophora	Oligohymenophorea	Philasterida
+1	Eukaryota	Basidiomycota	Tremellomycetes	Trichosporonales	Trichosporonaceae	Prillingera	Prillingera fragicola
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+5	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+5	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Ascomycota	Dothideomycetes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Clupea
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes
+1	Eukaryota	Ascomycota
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+4	Eukaryota	Arthropoda	Malacostraca	Decapoda	Callianassidae	Neotrypaea	Neotrypaea californiensis
+1	Eukaryota	Ciliophora	Spirotrichea
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+4	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Arthropoda	Copepoda
+1	Eukaryota	Bacillariophyta	Bacillariophyceae
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Engraulidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Clupea
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae	Sprattus
+12	Eukaryota	Chlorophyta	Ulvophyceae	Ulvales
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Gadiformes
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota
+1	Eukaryota	Chlorophyta	Trebouxiophyceae
+7	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+3	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+4	Eukaryota	Arthropoda	Copepoda
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+3	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Mollusca	Cephalopoda	Myopsida	Loliginidae
+69	Eukaryota
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+5	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+22	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+2	Eukaryota	Chordata	Mammalia	Rodentia	Heteromyidae	Dipodomys	Dipodomys merriami (Merriam's kangaroo rat)
+3	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae
+1	Eukaryota	Bigyra__p	Bigyra	Oblongichytrida	Oblongichytrium__f	Oblongichytrium
+2	Eukaryota	Chordata	Actinopteri	Clupeiformes	Clupeidae

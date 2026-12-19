@@ -1,0 +1,8 @@
+filterPercent=3
+filterPercentLowQualSamples=10
+pieScale=5.7
+filterLowQualSamples=FALSE
+removeNA=FALSE
+providedTaxaOfInterest=FALSE
+taxaOfInterestFile=NAN
+taxaOfInterestLevel=Order

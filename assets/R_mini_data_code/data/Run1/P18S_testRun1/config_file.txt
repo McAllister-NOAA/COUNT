@@ -1,0 +1,32 @@
+##This is the UMI SUM config file
+
+####################################################
+##Frequently modified parameters
+####################################################
+primerF=GGTCTGTGATGCCCTTAGATG
+adapterF=ACACTCTTTCCCTACACGACGCTCTTCCGATCT
+forwardUMI=NNNYRNNNYRNNNYRNNNA
+primerR=GGTGTGTACAAAGGGCAGGG
+adapterR=GTGACTGGAGTTCAGACGTGTGCTCTTCCGATCT
+reverseUMI=NNNYRNNNYRNNNYRNNN
+librarySetup=single #single or paired
+
+#Cutadapt parameters
+maxErrorRate=0.1 #Proportion allowed mismatch between 0 and 1
+
+#UMI R parameters
+conductClusterizeSweep=FALSE #TRUE or FALSE
+chosenUMIDistance=0 #bp difference cutoff for umi clustering
+acceptableUMIClusterPID=95 #cutoff for acceptable mean pairwise percent identity for amplicons within umi cluster
+acceptableUMIDominantMargin=0.05 #cutoff for acceptable abundance margin between top candidates for the cluster rep
+clusterThresholdASV=0 #either 0 or 1 bp
+dropSingletons=FALSE #Drop all singletons
+dropSwappedUMI=FALSE #Drop combined UMIs with swapped F/R UMI
+dropSingletonsFirst=FALSE #Drop the singletons before swapping calculation
+
+#REVAMP parameters
+blastQueryCovCutoff=90 #percent of ASV length under which BLAST hits are not considered
+systemmemoryMB=32000 #MB of total system memory; uses only 70% of max
+locationNTdatabase=/data/blastdb/2026_dbs/20260615_nt_db
+taxonomyCutoffs=97,95,90,80,70,60 #Percent ID cutoffs for ID to S,G,F,O,C,P
+blastMode=mostEnvOUT #options: allIN, allEnvOUT, mostEnvOUT

@@ -1,0 +1,1 @@
+combined_umi	swap_type	forward_umi	reverse_umi	combined_cluster	forward_cluster	reverse_cluster	read_count

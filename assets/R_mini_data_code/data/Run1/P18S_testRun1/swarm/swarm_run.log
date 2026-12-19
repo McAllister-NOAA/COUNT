@@ -1,0 +1,7 @@
+
+Start of run:
+Fri Oct  9 00:42:19 PDT 2026
+
+Invoked script options:
+/home/poseidon/mcallister/20260428_UMI_testing/ome_umi_sum/UMIsum/assets/swarm_UMIsum.sh -f P18S_testRun1/ASVs_out/ASVs.fa -c P18S_testRun1/ASVs_out/ASVs_counts.tsv -o P18S_testRun1
+

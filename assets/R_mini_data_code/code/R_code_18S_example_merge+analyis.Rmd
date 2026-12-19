@@ -1,0 +1,785 @@
+---
+title: "R script for Processing UMI Barcodes"
+author: "Zachary Gold"
+date: "2026-12-18"
+output: html_document
+---
+
+```{r}
+library(tidyverse)
+library(Biostrings)
+library(DECIPHER)
+library(scales)
+library(pals)
+library(wesanderson)
+library(here)
+library(data.table) # For highly optimized file reading (fread)
+library(collapse)   # For highly optimized grouped summaries
+library(qs2)
+library(dtplyr)
+library(ggpubr)
+
+  fig_dir <- here("Figures", run)
+
+```
+
+# Functions
+
+### For Processing UMI Barcodes Quickly
+
+```{r}
+
+process_umi_barcode_fast <- function(barcode, base_dir, static_ref_data) {
+  
+  # 1. File Paths (Only Barcode Specific)
+  cluster_pov_path <- file.path(base_dir, "umi_out", paste0(barcode, "_cluster_pov.txt"))
+  umi_pov_path <- file.path(base_dir, "umi_out", paste0(barcode, "_umi_pov.txt"))
+  
+  # 2. Fast read and merge
+  cluster_pov <- fread(here(cluster_pov_path), sep = "\t")
+  umi_pov <- fread(here(umi_pov_path), sep = "\t")
+  
+  barcode_full_merge <- cluster_pov %>% 
+    left_join(umi_pov) %>% # Assuming this is the join key
+    mutate(sequence_id = stringr::str_c(barcode, "::umi_", combined_cluster)) %>% 
+    left_join(static_ref_data, by = "sequence_id") %>%
+    tidyr::unite("taxonomic_path", c("Kingdom","Phylum","Class","Order","Family","Genus","Species"), sep=";", remove=FALSE)
+  
+  # 3. Ultra-fast summaries using the `collapse` package
+  generate_summary <- function(df) {
+    df %>% 
+      fgroup_by(taxonomic_path) %>% 
+      fsummarise(
+        tot_combined_cluster = fndistinct(combined_cluster), 
+        tot_reads = fsum(read_count), 
+        tot_umi_count = fsum(umi_count), 
+        tot_is_swap_candidat = fsum(is_swap_candidate, na.rm = TRUE), 
+        tot_ASVs_out_quickCorrect = fndistinct(ASVs_out_quickCorrect), 
+        tot_ASVs_swarm_out_parent_ASV = fndistinct(ASVs_swarm_out_parent_ASV), 
+        tot_REVAMP_ASV = fndistinct(REVAMP_ASV) 
+      )
+  }
+  
+  # 4. Generate the 4 summaries
+  summary_full <- generate_summary(barcode_full_merge) %>% arrange(desc(tot_reads))
+  summary_no_swaps <- generate_summary(barcode_full_merge %>% filter(is_swap_candidate == FALSE)) %>% arrange(desc(tot_umi_count))
+  summary_no_singletons <- generate_summary(barcode_full_merge %>% filter(read_count > 1)) %>% arrange(desc(tot_umi_count))
+  summary_no_swaps_no_singletons <- generate_summary(barcode_full_merge %>% filter(is_swap_candidate == FALSE, read_count > 1)) %>% arrange(desc(tot_umi_count))
+  
+  # 5. Return Objects
+  return(list(
+    summaries = list(
+      barcode_full_merge = barcode_full_merge,
+      full = summary_full,
+      no_swaps = summary_no_swaps,
+      no_singletons = summary_no_singletons,
+      no_swaps_no_singletons = summary_no_swaps_no_singletons
+    )))
+}
+
+```
+
+
+# Running Test 18S data
+
+## Pulling in Test 1 18S data to build a static reference database
+```{r}
+# Define static paths
+run <- "Run1"
+marker_dir <- "P18S_testRun1"
+base_dir <- file.path("data", run, marker_dir)
+
+swarm_out_path <- file.path(base_dir, "swarm/ASVs_swarm_out.txt")
+revamp_tax_path <- file.path(base_dir, "REVAMP/ASV2Taxonomy/REVAMP_asvTaxonomyTable.txt")
+asvs_out_fa_path <- file.path(base_dir, "ASVs_out/ASVs.fa")
+asvs_quickcorrect_path <- file.path(base_dir, "ASVs_out/amplicons_details_table.txt")
+
+message("Pre-processing static reference databases...")
+
+# 1. Swarm (using fread for speed)
+ASVs_swarm_out_long_df <- fread(here(swarm_out_path), sep="\t", header=FALSE) %>%
+  mutate(ASVs_swarm_out_parent_ASV = stringr::word(V1, 1)) %>%
+  separate_longer_delim(V1, delim = " ") %>%
+  dplyr::rename(ASVs_swarm_out_daughter_ASV = V1) %>%
+  select(ASVs_swarm_out_parent_ASV, ASVs_swarm_out_daughter_ASV)
+
+# 2. REVAMP
+REVAMP_taxonomy_table <- fread(here(revamp_tax_path), sep="\t", header=TRUE) %>% 
+  dplyr::rename(REVAMP_ASV = ASV)
+
+# 3. Network Merge
+swarm2REVAMP <- ASVs_swarm_out_long_df %>% 
+  mutate(REVAMP_ASV = str_replace(ASVs_swarm_out_parent_ASV, "(ASV)(\\d+)_.*", "\\1_\\2")) %>% 
+  mutate(ASVs_Out_ASV = str_replace(ASVs_swarm_out_daughter_ASV, "(ASV)(\\d+)_.*", "\\1_\\2")) %>%
+  left_join(REVAMP_taxonomy_table, by = "REVAMP_ASV")
+
+# 4. ASVs out
+ASVs_out_fasta <- readDNAStringSet(here(asvs_out_fa_path))
+ASVs_out2swarm2REVAMP <- tibble(
+  ASVs_Out_ASV = names(ASVs_out_fasta),
+  ASVs_Out_sequence = as.character(ASVs_out_fasta)
+) %>% 
+  left_join(swarm2REVAMP, by = "ASVs_Out_ASV")
+
+# 5. QuickCorrect (Final static object)
+static_reference_data <- fread(here(asvs_quickcorrect_path), sep = "\t") %>% 
+  dplyr::rename(ASVs_out_quickCorrect = ASV, ASVs_Out_sequence = sequence) %>% 
+  left_join(ASVs_out2swarm2REVAMP, by="ASVs_Out_sequence")
+
+message("Static reference pre-processing complete!")
+```
+
+## Wrapper for Running Multiple Samples
+
+## List of Samples to Process
+```{r}
+# Define the vector of barcodes
+barcodes_to_process_diet <- c(
+"barcode12",
+"barcode24",
+"barcode36",
+"barcode48",
+"barcode60",
+"barcode72",
+"barcode84",
+"barcode96",
+"barcode73",
+"barcode85",
+"barcode74",
+"barcode86",
+"barcode80",
+"barcode92",
+"barcode77",
+"barcode76",
+"barcode88",
+"barcode78",
+"barcode09",
+"barcode21",
+"barcode33",
+"barcode45",
+"barcode57",
+"barcode69",
+"barcode81",
+"barcode93",
+"barcode10",
+"barcode22",
+"barcode34",
+"barcode46",
+"barcode58",
+'barcode70',
+"barcode82",
+'barcode94',
+"barcode11",
+'barcode23',
+'barcode35',
+"barcode47",
+"barcode59",
+"barcode71",
+"barcode83",
+"barcode95"
+)
+```
+
+## Processing Multiple samples
+
+```{r}
+all_barcode_results_diet <- list()
+
+for (bc in barcodes_to_process_diet) {
+  message("Processing: ", bc)
+  
+  tryCatch({
+    all_barcode_results_diet[[bc]] <- process_umi_barcode_fast(
+      barcode = bc,
+      base_dir = base_dir,
+      static_ref_data = static_reference_data
+    )
+  }, error = function(e) {
+    message("Failed on ", bc, ": ", e$message)
+  })
+}
+
+# # Save the large list
+qs_save(all_barcode_results_diet, here("Output/Run1/P18S","all_barcode_results_diet.qs"))
+
+```
+
+
+
+
+# Analysis
+
+## Unnest the list of lists into a single dataframe
+```{r}
+combined_summaries_Prey18S_diet <- map_dfr(all_barcode_results_diet, function(barcode_data) {
+  # Bind the 4 summary tables (full, no_swaps, no_singletons, no_swaps_no_singletons) 
+  # together and create a column named 'summary_type' based on their list names
+  bind_rows(barcode_data$summaries, .id = "summary_type")
+}, .id = "barcode") # This captures the barcode names from the top level of the list
+```
+
+## Read in Metadata
+```{r}
+p18S_testrun1_metadata <- read.delim(here("data/Run1/P18S_testrun1_metadata - Sheet1.csv"),sep=",")
+p18S_testrun1_metadata_diet <- read.delim(here("data/diet/PvCF_master_scat_metadata - PvCF_master_scat_metadata.csv"),sep=",")
+
+```
+
+## Create the Summary table and track counts of Kangaroo
+
+```{r}
+diprotodontia_summary_table_Prey18S_diet <- combined_summaries_Prey18S_diet %>%
+  group_by(barcode, summary_type) %>%
+  summarise(
+    # Total UMI counts for the whole barcode/summary_type
+    total_umi = sum(tot_umi_count, na.rm = TRUE),
+    total_reads = sum(tot_reads, na.rm = TRUE),
+    # Total UMI counts explicitly for Diprotodontia (Kangaroo)
+    diprotodontia_umi = sum(tot_umi_count[str_detect(taxonomic_path, "Diprotodontia")], na.rm = TRUE),
+    
+    .groups = "drop"
+  ) %>%
+  # Optional: calculate the proportional representation of the kangaroo mock
+  mutate(diprotodontia_prop = diprotodontia_umi / total_umi) %>%
+  # Arrange for readability
+  arrange(barcode, summary_type)
+
+# Save the result
+diprotodontia_summary_table_Prey18S_diet %>% 
+  left_join(p18S_testrun1_metadata, by=c("barcode"="BarcodeID")) %>% 
+  filter(., summary_type != "barcode_full_merge")  %>% write.csv(here("Output","Run2","Prey18S_Run1_diet_diprotodontia_summary_table.csv"))
+
+```
+
+### Plot Input copies vs. Total UMI
+```{r}
+diprotodontia_summary_table_Prey18S_diet %>% 
+  left_join(p18S_testrun1_metadata, by=c("barcode"="BarcodeID")) %>% 
+  filter(., summary_type != "barcode_full_merge")  %>%
+  ggplot(.,aes(x=copies_input, y=total_umi, color=log10(total_reads))) +geom_point() +facet_wrap(.~summary_type) +geom_abline()
+
+```
+
+## Diet Analysis
+
+### Merge Metadata
+```{r}
+
+
+
+p18S_testrun1_metadata_diet %>% 
+  filter(., actual_prop > 0) %>% 
+  mutate(., samplename=str_replace(samplename,"PvCF_","")) %>% 
+  group_by(samplename, X18S_taxon_assign, diet_sp, Species) %>% 
+  dplyr::summarise(expected_prop=mean(expected_prop), total_mass=mean(total_mass),actual_prop=mean(actual_prop) ) %>% 
+  group_by(X18S_taxon_assign, samplename,total_mass) %>% 
+  dplyr::summarise(sum_expected_prop = sum(expected_prop), sum_actual_prop = sum(actual_prop), n_species_added = n_distinct(Species)) %>% 
+  mutate(.,X18S_taxon_assign =if_else(X18S_taxon_assign=="Penaeus monodon","Penaeidae",X18S_taxon_assign) )-> diet_data_merge
+
+
+```
+### Fix Taxonomy
+```{r}
+combined_summaries_Prey18S_diet %>%
+  filter(., summary_type=="barcode_full_merge")   %>%   
+  mutate(X18S_taxon_assign = case_when(
+    taxonomic_path ==  "Unknown;NA;NA;NA;NA;NA;NA"       ~"Unknown",                                                                       
+taxonomic_path ==  "Eukaryota;Arthropoda;Malacostraca;Decapoda;Penaeidae;Penaeus;NA" ~"Penaeidae",                                       
+taxonomic_path ==  "Eukaryota;Chordata;Actinopteri;Clupeiformes;Clupeidae;NA;NA"      ~"Actinopteri",                                      
+taxonomic_path ==  "Eukaryota;Chordata;Hyperoartia;Petromyzontiformes;Petromyzontidae;Entosphenus;NA"      ~"Hyperoartia",                 
+taxonomic_path ==  "Eukaryota;Mollusca;Cephalopoda;Myopsida;Loliginidae;NA;NA"  ~"Cephalopoda",                                            
+taxonomic_path ==  "Eukaryota;Arthropoda;Malacostraca;Decapoda;Callianassidae;Neotrypaea;Neotrypaea californiensis"    ~"Neotrypaea",     
+taxonomic_path ==  "Eukaryota;Chordata;Actinopteri;Gadiformes;NA;NA;NA"   ~"Actinopteri",                                                  
+taxonomic_path ==  "Eukaryota;Chordata;NA;NA;NA;NA;NA"      ~"Hyperoartia",                                                                       
+taxonomic_path ==  "NA;NA;NA;NA;NA;NA;NA"       ~"Unknown",                                                                                 
+taxonomic_path == "Eukaryota;NA;NA;NA;NA;NA;NA"            ~"Actinopteri",                                                                    
+taxonomic_path == "Eukaryota;Arthropoda;Malacostraca;Decapoda;Penaeidae;NA;NA"      ~"Penaeidae",                                        
+taxonomic_path == "Eukaryota;Chordata;Hyperoartia;Petromyzontiformes;Petromyzontidae;NA;NA"    ~"Hyperoartia",                             
+taxonomic_path == "Eukaryota;Chordata;Mammalia;NA;NA;NA;NA"            ~"Mammalia",                                                    
+taxonomic_path == "Eukaryota;Chordata;Actinopteri;Osmeriformes;NA;NA;NA"       ~"Actinopteri",                                               
+taxonomic_path == "Eukaryota;Mollusca;Cephalopoda;NA;NA;NA;NA"      ~     "Cephalopoda",                                                  
+taxonomic_path == "Eukaryota;Arthropoda;Malacostraca;Decapoda;Callianassidae;Neotrypaea;NA"    ~"Neotrypaea",                               
+taxonomic_path == "Eukaryota;Chordata;Mammalia;Lagomorpha;Leporidae;Oryctolagus;Oryctolagus cuniculus"      ~"Mammalia",               
+taxonomic_path == "Eukaryota;Arthropoda;Malacostraca;Decapoda;Callianassidae;NA;NA"  ~"Neotrypaea",                                          
+taxonomic_path == "Eukaryota;Arthropoda;Copepoda;NA;NA;NA;NA"   ~"Copepoda",                                                           
+taxonomic_path == "Eukaryota;Chordata;Actinopteri;NA;NA;NA;NA"     ~"Actinopteri",                                                        
+taxonomic_path == "Eukaryota;Chordata;Actinopteri;Clupeiformes;NA;NA;NA"   ~"Actinopteri",                                                
+taxonomic_path == "Eukaryota;Arthropoda;Malacostraca;Decapoda;NA;NA;NA"      ~"Neotrypaea",                                                 
+taxonomic_path == "Eukaryota;Chordata;Hyperoartia;Petromyzontiformes;Petromyzontidae;Petromyzon;NA"    ~"Hyperoartia",                     
+taxonomic_path == "Eukaryota;Chordata;Hyperoartia;Petromyzontiformes;Petromyzontidae;Petromyzon;Petromyzon marinus"      ~"Hyperoartia",   
+taxonomic_path == "Eukaryota;Bacillariophyta;Bacillariophyceae;NA;NA;NA;NA"   ~"Bacillariophyceae"   ,                                          
+taxonomic_path == "Eukaryota;Chordata;Mammalia;Perissodactyla;Equidae;Equus;Equus asinus"       ~"Mammalia",                            
+taxonomic_path == "Eukaryota;Chordata;Mammalia;Perissodactyla;Equidae;Equus;Equus caballus"    ~"Mammalia",                             
+taxonomic_path == "Eukaryota;Chordata;Mammalia;Primates;Hominidae;Homo;Homo sapiens"      ~"Mammalia",                                  
+taxonomic_path == "Eukaryota;Chordata;Actinopteri;Clupeiformes;Clupeidae;Alosa;Alosa sapidissima"    ~"Actinopteri",                              
+taxonomic_path == "Eukaryota;Chordata;Actinopteri;Clupeiformes;Clupeidae;Alosa;NA"         ~"Actinopteri",                                        
+taxonomic_path == "Eukaryota;Chordata;Actinopteri;Clupeiformes;Clupeidae;Sprattus;Sprattus sprattus"        ~"Actinopteri",                       
+taxonomic_path == "Eukaryota;Chordata;Mammalia;Artiodactyla;Bovidae;Bos;Bos javanicus"       ~"Mammalia",                                 
+taxonomic_path == "Eukaryota;Chordata;Mammalia;Primates;Hominidae;Pongo;Pongo pygmaeus"       ~"Mammalia",                                
+taxonomic_path == "Eukaryota;Chordata;Mammalia;Rodentia;Heteromyidae;Dipodomys;Dipodomys merriami"      ~"Mammalia",                      
+taxonomic_path == "Eukaryota;Mollusca;Cephalopoda;Oegopsida;Histioteuthidae;Stigmatoteuthis;NA"    ~  "Cephalopoda",                       
+taxonomic_path == "Eukaryota;Arthropoda;Malacostraca;Decapoda;Penaeidae;Penaeus;Penaeus monodon"      ~"Penaeidae",                      
+taxonomic_path == "Eukaryota;Arthropoda;Malacostraca;Decapoda;Scyllaridae;Scyllarides;NA"           ~"Neotrypaea",                         
+taxonomic_path == "Eukaryota;Chordata;Actinopteri;Beloniformes;Adrianichthyidae;NA;NA"            ~"Actinopteri",                          
+taxonomic_path == "Eukaryota;Chordata;Actinopteri;Clupeiformes;Clupeidae;Alosa;Alosa alosa"               ~"Actinopteri",                  
+taxonomic_path == "Eukaryota;Chordata;Actinopteri;Clupeiformes;Clupeidae;Alosa;Alosa pseudoharengus"     ~"Actinopteri",                   
+taxonomic_path == "Eukaryota;Chordata;Actinopteri;Clupeiformes;Clupeidae;Sprattus;NA"             ~"Actinopteri",                          
+taxonomic_path == "Eukaryota;Chordata;Actinopteri;Salmoniformes;Salmonidae;Oncorhynchus;NA"        ~"Actinopteri",                         
+taxonomic_path == "Eukaryota;Chordata;Mammalia;Artiodactyla;Balaenopteridae;NA;NA"                ~"Mammalia",                             
+taxonomic_path == "Eukaryota;Chordata;Mammalia;Artiodactyla;Cervidae;Rangifer;Rangifer tarandus"      ~"Mammalia",                         
+taxonomic_path == "Eukaryota;Chordata;Mammalia;Lagomorpha;Ochotonidae;Ochotona;Ochotona princeps"       ~"Mammalia",                       
+taxonomic_path == "Eukaryota;Chordata;Mammalia;Primates;Hominidae;Homo;NA"            ~"Mammalia",                                         
+taxonomic_path == "Eukaryota;Chordata;Mammalia;Primates;Hominidae;NA;NA"         ~"Mammalia",                                              
+taxonomic_path == "Eukaryota;Chordata;Mammalia;Primates;NA;NA;NA"               ~"Mammalia",                                               
+taxonomic_path == "Eukaryota;Chordata;Mammalia;Rodentia;Heteromyidae;Dipodomys;Dipodomys spectabilis"    ~"Mammalia",                      
+taxonomic_path == "Eukaryota;Mollusca;Bivalvia;Venerida;Mactridae;NA;NA"         ~ "Mactridae",                                          
+taxonomic_path == "Eukaryota;Mollusca;Cephalopoda;Vampyromorpha;Vampyroteuthidae;NA;NA"         ~  "Cephalopoda",                            
+taxonomic_path == "Eukaryota;Nematoda;Enoplea;Trichinellida;Trichinellidae;NA;NA"       ~"Trichinellidae",                                   
+taxonomic_path == "Eukaryota;Arthropoda;Collembola;Poduromorpha;NA;NA;NA"             ~"Poduromorpha",                                       
+taxonomic_path == "Eukaryota;Arthropoda;Copepoda;Harpacticoida;Miraciidae;Amonardia;Amonardia coreana"     ~"Copepoda",                     
+taxonomic_path == "Eukaryota;Arthropoda;Insecta;Hemiptera;Veliidae;Perittopus;Perittopus ceylanicus"   ~"Insecta",                    
+taxonomic_path == "Eukaryota;Arthropoda;Malacostraca;Decapoda;Benthesicymidae;NA;NA"         ~"Neotrypaea",                                
+taxonomic_path == "Eukaryota;Arthropoda;Malacostraca;Decapoda;Callianassidae;Neocallichirus;Neocallichirus sp_ PNG_1589"    ~"Neotrypaea", 
+taxonomic_path == "Eukaryota;Arthropoda;Malacostraca;Decapoda;Coenobitidae;NA;NA"        ~"Neotrypaea",                                    
+taxonomic_path == "Eukaryota;Arthropoda;Malacostraca;Decapoda;Palinuridae;Linuparus;NA"      ~"Neotrypaea",                                
+taxonomic_path == "Eukaryota;Arthropoda;Malacostraca;Decapoda;Scyllaridae;Scyllarides;Scyllarides latus"      ~"Neotrypaea",               
+ taxonomic_path ==  "Eukaryota;Arthropoda;Malacostraca;NA;NA;NA;NA"     ~"Neotrypaea",                                                       
+ taxonomic_path ==  "Eukaryota;Ascomycota;Dothideomycetes;Pleosporales;NA;NA;NA"     ~"Ascomycota",                                          
+ taxonomic_path ==  "Eukaryota;Bacillariophyta;Fragilariophyceae;Fragilariales;Fragilariaceae;NA;NA"       ~"Fragilariaceae",                        
+ taxonomic_path ==  "Eukaryota;Basidiomycota;Agaricomycetes;Agaricales;NA;NA;NA"             ~"Ascomycota",                                   
+ taxonomic_path ==  "Eukaryota;Basidiomycota;Agaricomycetes;Cantharellales;Tulasnellaceae;Tulasnella;NA"        ~"Ascomycota",                
+taxonomic_path ==  "Eukaryota;Basidiomycota;Exobasidiomycetes;Exobasidiales;Exobasidiaceae;Exobasidium;NA"      ~"Ascomycota",               
+taxonomic_path ==  "Eukaryota;Chlorophyta;Ulvophyceae;Ulvales;NA;NA;NA"           ~"Chlorophyta",                                             
+taxonomic_path == "Eukaryota;Chordata;Actinopteri;Clupeiformes;Clupeidae;Clupea;Clupea harengus"     ~"Actinopteri",                         
+taxonomic_path ==  "Eukaryota;Chordata;Actinopteri;Clupeiformes;Clupeidae;Clupea;NA"          ~"Actinopteri",                                 
+taxonomic_path ==  "Eukaryota;Chordata;Actinopteri;Clupeiformes;Engraulidae;NA;NA"     ~"Actinopteri",                                        
+taxonomic_path ==  "Eukaryota;Chordata;Actinopteri;Cypriniformes;NA;NA;NA"         ~"Actinopteri",                                            
+taxonomic_path ==  "Eukaryota;Chordata;Actinopteri;Gadiformes;Gadidae;Gadus;Gadus morhua"      ~"Actinopteri",                                
+taxonomic_path ==  "Eukaryota;Chordata;Actinopteri;Gadiformes;Lotidae;Lota;Lota lota"     ~"Actinopteri",                                     
+taxonomic_path ==  "Eukaryota;Chordata;Actinopteri;Gadiformes;Lotidae;Lota;NA"         ~"Actinopteri",                                        
+taxonomic_path ==  "Eukaryota;Chordata;Actinopteri;Labriformes;Labridae;NA;NA"         ~"Actinopteri",                                        
+taxonomic_path ==  "Eukaryota;Chordata;Actinopteri;Osmeriformes;Osmeridae;Osmerus;Osmerus mordax"         ~"Actinopteri",                     
+taxonomic_path ==  "Eukaryota;Chordata;Actinopteri;Salmoniformes;Salmonidae;Brachymystax;NA"      ~"Actinopteri",                             
+taxonomic_path == "Eukaryota;Chordata;Actinopteri;Salmoniformes;Salmonidae;NA;NA"        ~"Actinopteri",                                     
+taxonomic_path == "Eukaryota;Chordata;Actinopteri;Salmoniformes;Salmonidae;Oncorhynchus;Oncorhynchus mykiss"          ~"Actinopteri",        
+taxonomic_path ==  "Eukaryota;Chordata;Actinopteri;Salmoniformes;Salmonidae;Salvelinus;Salvelinus namaycush"    ~"Actinopteri",               
+taxonomic_path ==  "Eukaryota;Chordata;Chondrichthyes;Carcharhiniformes;NA;NA;NA"        ~"Hyperoartia",                                      
+taxonomic_path ==  "Eukaryota;Chordata;Hyperoartia;Petromyzontiformes;Petromyzontidae;Lampetra;Lampetra fluviatilis"         ~"Hyperoartia",
+taxonomic_path ==  "Eukaryota;Chordata;Hyperoartia;Petromyzontiformes;Petromyzontidae;Lampetra;NA"               ~"Hyperoartia",              
+taxonomic_path ==  "Eukaryota;Chordata;Lepidosauria;Squamata;Dactyloidae;Anolis;Anolis carolinensis"          ~"Lepidosauria",                 
+taxonomic_path ==  "Eukaryota;Chordata;Lepidosauria;Squamata;Dactyloidae;Anolis;NA"            ~"Lepidosauria",                                   
+taxonomic_path ==  "Eukaryota;Chordata;Mammalia;Artiodactyla;Bovidae;Bos;NA"             ~"Mammalia",                                         
+taxonomic_path == "Eukaryota;Chordata;Mammalia;Artiodactyla;Bovidae;NA;NA"         ~"Mammalia",                                              
+taxonomic_path ==  "Eukaryota;Chordata;Mammalia;Artiodactyla;Bovidae;Ovis;NA"            ~"Mammalia",                                         
+taxonomic_path ==  "Eukaryota;Chordata;Mammalia;Artiodactyla;Delphinidae;Globicephala;NA"             ~"Mammalia",                            
+taxonomic_path == "Eukaryota;Chordata;Mammalia;Artiodactyla;Physeteridae;Kogia;Kogia breviceps"      ~"Mammalia",                            
+taxonomic_path ==  "Eukaryota;Chordata;Mammalia;Artiodactyla;Suidae;Sus;Sus scrofa"     ~"Mammalia",                                          
+taxonomic_path ==  "Eukaryota;Chordata;Mammalia;Carnivora;Canidae;Vulpes;NA"         ~"Mammalia",                                             
+taxonomic_path ==  "Eukaryota;Chordata;Mammalia;Lagomorpha;Leporidae;Oryctolagus;NA"            ~"Mammalia",                                  
+taxonomic_path ==  "Eukaryota;Chordata;Mammalia;Perissodactyla;Equidae;Equus;NA"        ~"Mammalia",                                          
+taxonomic_path ==  "Eukaryota;Chordata;Mammalia;Perissodactyla;Equidae;NA;NA"        ~"Mammalia",                                             
+taxonomic_path ==  "Eukaryota;Chordata;Mammalia;Primates;Hominidae;Gorilla;Gorilla gorilla"          ~"Mammalia",                             
+taxonomic_path ==  "Eukaryota;Chordata;Mammalia;Primates;Hominidae;Pan;NA"          ~"Mammalia",                                              
+taxonomic_path ==  "Eukaryota;Chordata;Mammalia;Primates;Hominidae;Pan;Pan paniscus"               ~"Mammalia",                               
+taxonomic_path ==  "Eukaryota;Chordata;Mammalia;Primates;Lemuridae;Eulemur;Eulemur rufifrons"              ~"Mammalia",                       
+taxonomic_path ==  "Eukaryota;Chordata;Mammalia;Proboscidea;Elephantidae;Loxodonta;Loxodonta africana"      ~"Mammalia",                      
+taxonomic_path ==  "Eukaryota;Chordata;Mammalia;Rodentia;Cricetidae;Microtus;NA"             ~"Mammalia",                                     
+taxonomic_path ==  "Eukaryota;Chordata;Mammalia;Rodentia;Cricetidae;Peromyscus;Peromyscus eremicus"       ~"Mammalia",                        
+taxonomic_path ==  "Eukaryota;Chordata;Mammalia;Rodentia;Heteromyidae;Dipodomys;NA"           ~"Mammalia",                                    
+taxonomic_path == "Eukaryota;Chordata;Mammalia;Rodentia;Muridae;Arvicanthis;Arvicanthis niloticus"        ~"Mammalia",                       
+taxonomic_path == "Eukaryota;Chordata;Mammalia;Rodentia;Muridae;Arvicanthis;NA"           ~"Mammalia",                                       
+taxonomic_path ==  "Eukaryota;Ciliophora;Spirotrichea;Protocruzia__f__o;Protocruzia__f;Protocruzia;Protocruzia marianaensis"  ~"Ciliophora",    
+taxonomic_path ==  "Eukaryota;Cnidaria;Myxozoa;Bivalvulida;Parvicapsulidae;Parvicapsula;Parvicapsula asymmetrica"           ~"Cnidaria",  
+taxonomic_path ==  "Eukaryota;Evosea;Mastigamoebida__c;Mastigamoebida;Entamoebidae;Entamoeba;NA"           ~"Evosea",                   
+taxonomic_path ==  "Eukaryota;Mollusca;Bivalvia;Adapedonta;Hiatellidae;NA;NA"         ~"Bivalvia",                                          
+taxonomic_path ==  "Eukaryota;Mollusca;Cephalopoda;Octopoda;Octopodidae;NA;NA"           ~"Cephalopoda",                                         
+taxonomic_path ==  "Eukaryota;Mollusca;Cephalopoda;Sepiida;NA;NA;NA"                  ~"Cephalopoda",                                            
+taxonomic_path ==  "Eukaryota;Mollusca;Cephalopoda;Sepiida;Sepiidae;NA;NA"          ~"Cephalopoda",                                              
+taxonomic_path ==  "Eukaryota;Mollusca;Cephalopoda;Sepiida;Sepiolidae;NA;NA"           ~"Cephalopoda",                                           
+taxonomic_path ==  "Eukaryota;Mollusca;Cephalopoda;Sepiida;Sepiolidae;Rossia;NA"        ~"Cephalopoda",                                          
+taxonomic_path ==  "Eukaryota;Mollusca;Cephalopoda;Vampyromorpha;Vampyroteuthidae;Vampyroteuthis;Vampyroteuthis infernalis"     ~"Cephalopoda",  
+taxonomic_path ==  "Eukaryota;Nematoda;Chromadorea;Monhysterida;Monhysteridae;Halomonhystera;Halomonhystera disjuncta"        ~"Nematoda",    
+taxonomic_path ==  "Eukaryota;Rhodophyta;Florideophyceae;Ceramiales;NA;NA;NA"        ~"Rhodophyta",                                           
+taxonomic_path ==  "Eukaryota;Rhodophyta;Florideophyceae;Ceramiales;Rhodomelaceae;Alsidium;NA"     ~"Rhodophyta",                           
+taxonomic_path ==  "Eukaryota;Rhodophyta;Florideophyceae;Ceramiales;Rhodomelaceae;NA;NA"         ~"Rhodophyta",                             
+taxonomic_path ==  "Viruses;Naldaviricetes__p;Naldaviricetes;Nimaviridae__o;Nimaviridae;Whispovirus;Whispovirus xiabaidian"   ~"Viruses",
+    TRUE ~ "WEIRD"
+  )) %>% 
+  left_join(p18S_testrun1_metadata, by=c("barcode"="BarcodeID")) %>% 
+  mutate(., Assay = str_c("PCR1_cycles:",PCR1_cycles,"_","PCR2_MM:",PCR2_MM,"_","PCR2_cycle:",PCR2_cycle,"_","PCR3_cycles:",PCR3_cycles))-> diet_long_combo
+
+# Wrap your dataframe in lazy_dt() before the pipeline
+diet_combo_sum <- lazy_dt(diet_long_combo) %>% 
+  group_by(X18S_taxon_assign, samplename,copies_input) %>% 
+  summarise(
+    tot_combined_cluster = n_distinct(combined_cluster), 
+    tot_reads = sum(read_count), 
+    tot_umi_count = sum(umi_count), 
+    tot_is_swap_candidat = sum(is_swap_candidate, na.rm = TRUE), 
+    tot_ASVs_out_quickCorrect = n_distinct(ASVs_out_quickCorrect), 
+    tot_ASVs_swarm_out_parent_ASV = n_distinct(ASVs_swarm_out_parent_ASV), 
+    tot_REVAMP_ASV = n_distinct(REVAMP_ASV) 
+  ) %>%
+  as_tibble()
+
+diet_combo_sum %>% 
+    left_join(diet_data_merge, by=c("X18S_taxon_assign", "samplename")) -> diet_combo_sum2
+```
+
+### Unfiltered 
+
+#### Plot Expected vs. Observed Diet Proportions
+```{r}
+
+diet_combo_sum2 %>% 
+  group_by(samplename) %>% 
+  mutate(., total_umis = sum(tot_umi_count),
+         prop_umi = tot_umi_count/total_umis) %>% 
+  filter(., !is.na(sum_actual_prop)) %>% 
+  ggplot(., aes(y=prop_umi, x= sum_actual_prop)) + geom_point(aes(color=X18S_taxon_assign)) +
+  stat_regline_equation(label.x = 0.1, label.y = 0.8) +
+  stat_cor(aes(label = ..rr.label..), label.x = 0.1, label.y = 0.7) +geom_smooth(method = "lm", se = FALSE) +theme_pubclean() +
+  scale_y_continuous(labels = label_percent()) +
+  scale_x_continuous(labels = label_percent()) + xlab("Expected Diet Proportion") + ylab("Observed UMI Proportion") +
+  labs(color = "Taxa")
+
+```
+
+### Filtered
+
+```{r}
+
+generate_summary_diet <- function(df) {
+    df %>%
+    lazy_dt() %>% 
+      group_by(X18S_taxon_assign,barcode, samplename,Assay,copies_input) %>% 
+ summarise(
+    tot_combined_cluster = n_distinct(combined_cluster), 
+    tot_reads = sum(read_count), 
+    tot_umi_count = sum(umi_count), 
+    tot_is_swap_candidat = sum(is_swap_candidate, na.rm = TRUE), 
+    tot_ASVs_out_quickCorrect = n_distinct(ASVs_out_quickCorrect), 
+    tot_ASVs_swarm_out_parent_ASV = n_distinct(ASVs_swarm_out_parent_ASV), 
+    tot_REVAMP_ASV = n_distinct(REVAMP_ASV) 
+  ) %>%
+  as_tibble()
+  }
+
+  summary_full_diet <- generate_summary_diet(diet_long_combo) %>% arrange(desc(tot_reads)) %>% mutate(., summary_type="Full Data")
+  summary_no_swaps_diet <- generate_summary_diet(diet_long_combo %>% filter(is_swap_candidate == FALSE)) %>% arrange(desc(tot_umi_count)) %>% mutate(., summary_type="No Swaps")
+  summary_no_swaps_no_singletons_diet <- generate_summary_diet(diet_long_combo %>% filter(is_swap_candidate == FALSE, read_count > 1)) %>% arrange(desc(tot_umi_count)) %>% mutate(., summary_type="No Swaps No Singletons")
+  summary_no_singletons_diet <- generate_summary_diet(diet_long_combo %>% filter(read_count > 1)) %>% arrange(desc(tot_umi_count)) %>% mutate(., summary_type="No Singletons")
+
+bind_rows(summary_full_diet,summary_no_swaps_diet,summary_no_swaps_no_singletons_diet,summary_no_singletons_diet) %>% 
+  left_join(diet_data_merge, by=c("X18S_taxon_assign", "samplename")) -> diet_combo_sum_all
+```
+
+#### NoSwaps No Singletons Plot Expected vs. Observed
+
+```{r}
+
+diet_combo_sum_all %>% 
+  filter(., !is.na(total_mass)) %>% 
+  filter(., summary_type=="No Swaps No Singletons") %>% 
+group_by(samplename, barcode,  summary_type,copies_input) %>% 
+  mutate(., total_umis = sum(tot_umi_count),
+         prop_umi = tot_umi_count/total_umis,
+         total_reads = sum(tot_reads),
+         ReadDepth = if_else(total_reads > 10000, ">10K","<10K"),
+         CopiesInput = if_else(copies_input > 50000, ">50K","<50K")) %>% 
+  filter(., total_reads  > 5000)  %>% 
+  filter(., !is.na(sum_actual_prop)) %>% 
+  ggplot(., aes(y=prop_umi, x= sum_actual_prop)) + geom_point(aes(shape=X18S_taxon_assign, color=X18S_taxon_assign)) +
+  stat_regline_equation(label.x = 0.1, label.y = 0.8, color="dodgerblue3") +
+  stat_cor(aes(label = ..rr.label..), label.x = 0.1, label.y = 0.7, color="dodgerblue3") +geom_smooth(method = "lm", se = FALSE, color="dodgerblue3") +theme_pubclean() +
+  scale_y_continuous(labels = label_percent()) +
+  scale_x_continuous(labels = label_percent()) + xlab("Expected Diet Proportion") + ylab("Observed UMI Proportion") +
+  labs(shape = "Taxa", color="Taxa") +
+  #facet_wrap(Assay~summary_type) +
+  geom_abline(linetype=2) +
+    theme_pubr(base_size = 32) + scale_color_manual(values = c("salmon","purple4","dodgerblue4")) +theme(plot.margin = margin(t = 40, r = 40, b = 40, l = 40, unit = "pt"))
+
+
+ggsave(file = here(fig_dir,"Prey18S_diet_umi.png"), width = 16, height = 8)
+
+```
+
+#### Full Data Plot Expected vs. Observed
+```{r}
+
+diet_combo_sum_all %>% 
+  filter(., !is.na(total_mass)) %>% 
+  filter(., summary_type=="Full Data") %>% 
+group_by(samplename, barcode,  summary_type,copies_input) %>% 
+  mutate(., total_umis = sum(tot_umi_count),
+         prop_umi = tot_umi_count/total_umis,
+         total_reads = sum(tot_reads),
+         ReadDepth = if_else(total_reads > 10000, ">10K","<10K"),
+         CopiesInput = if_else(copies_input > 50000, ">50K","<50K")) %>% 
+  #filter(., total_reads  > 5000)  %>% 
+  filter(., !is.na(sum_actual_prop)) %>% 
+  ggplot(., aes(y=prop_umi, x= sum_actual_prop)) + geom_point(aes(shape=X18S_taxon_assign, color=X18S_taxon_assign)) +
+  stat_regline_equation(label.x = 0.1, label.y = 0.8, color="dodgerblue3") +
+  stat_cor(aes(label = ..rr.label..), label.x = 0.1, label.y = 0.7, color="dodgerblue3") +geom_smooth(method = "lm", se = FALSE, color="dodgerblue3") +theme_pubclean() +
+  scale_y_continuous(labels = label_percent()) +
+  scale_x_continuous(labels = label_percent()) + xlab("Expected Diet Proportion") + ylab("Observed UMI Proportion") +
+  labs(shape = "Taxa", color="Taxa") +
+  #facet_wrap(Assay~summary_type) +
+  geom_abline(linetype=2) +
+    theme_pubr(base_size = 32) + scale_color_manual(values = c("salmon","purple4","dodgerblue4")) +theme(plot.margin = margin(t = 40, r = 40, b = 40, l = 40, unit = "pt"))
+
+
+ggsave(file = here(fig_dir,"Prey18S_diet_umi_fulldata.png"), width = 16, height = 8)
+
+```
+
+#### No Swaps Plot Expected vs. Observed
+```{r}
+
+
+diet_combo_sum_all %>% 
+  filter(., !is.na(total_mass)) %>% 
+  filter(., summary_type=="No Swaps") %>% 
+group_by(samplename, barcode,  summary_type,copies_input) %>% 
+  mutate(., total_umis = sum(tot_umi_count),
+         prop_umi = tot_umi_count/total_umis,
+         total_reads = sum(tot_reads),
+         ReadDepth = if_else(total_reads > 10000, ">10K","<10K"),
+         CopiesInput = if_else(copies_input > 50000, ">50K","<50K")) %>% 
+  #filter(., total_reads  > 5000)  %>% 
+  filter(., !is.na(sum_actual_prop)) %>% 
+  ggplot(., aes(y=prop_umi, x= sum_actual_prop)) + geom_point(aes(shape=X18S_taxon_assign, color=X18S_taxon_assign)) +
+  stat_regline_equation(label.x = 0.1, label.y = 0.8, color="dodgerblue3") +
+  stat_cor(aes(label = ..rr.label..), label.x = 0.1, label.y = 0.7, color="dodgerblue3") +geom_smooth(method = "lm", se = FALSE, color="dodgerblue3") +theme_pubclean() +
+  scale_y_continuous(labels = label_percent()) +
+  scale_x_continuous(labels = label_percent()) + xlab("Expected Diet Proportion") + ylab("Observed UMI Proportion") +
+  labs(shape = "Taxa", color="Taxa") +
+  #facet_wrap(Assay~summary_type) +
+  geom_abline(linetype=2) +
+    theme_pubr(base_size = 32) + scale_color_manual(values = c("salmon","purple4","dodgerblue4")) +theme(plot.margin = margin(t = 40, r = 40, b = 40, l = 40, unit = "pt"))
+
+
+ggsave(file = here(fig_dir,"Prey18S_diet_umi_noswaps.png"), width = 16, height = 8)
+
+```
+
+#### No Singletons Plot Expected vs. Observed
+```{r}
+
+
+diet_combo_sum_all %>% 
+  filter(., !is.na(total_mass)) %>% 
+  filter(., summary_type=="No Singletons") %>% 
+group_by(samplename, barcode,  summary_type,copies_input) %>% 
+  mutate(., total_umis = sum(tot_umi_count),
+         prop_umi = tot_umi_count/total_umis,
+         total_reads = sum(tot_reads),
+         ReadDepth = if_else(total_reads > 10000, ">10K","<10K"),
+         CopiesInput = if_else(copies_input > 50000, ">50K","<50K")) %>% 
+  #filter(., total_reads  > 5000)  %>% 
+  filter(., !is.na(sum_actual_prop)) %>% 
+  ggplot(., aes(y=prop_umi, x= sum_actual_prop)) + geom_point(aes(shape=X18S_taxon_assign, color=X18S_taxon_assign)) +
+  stat_regline_equation(label.x = 0.1, label.y = 0.8, color="dodgerblue3") +
+  stat_cor(aes(label = ..rr.label..), label.x = 0.1, label.y = 0.7, color="dodgerblue3") +geom_smooth(method = "lm", se = FALSE, color="dodgerblue3") +theme_pubclean() +
+  scale_y_continuous(labels = label_percent()) +
+  scale_x_continuous(labels = label_percent()) + xlab("Expected Diet Proportion") + ylab("Observed UMI Proportion") +
+  labs(shape = "Taxa", color="Taxa") +
+  #facet_wrap(Assay~summary_type) +
+  geom_abline(linetype=2) +
+    theme_pubr(base_size = 32) + scale_color_manual(values = c("salmon","purple4","dodgerblue4")) +theme(plot.margin = margin(t = 40, r = 40, b = 40, l = 40, unit = "pt"))
+
+
+ggsave(file = here(fig_dir,"Prey18S_diet_umi_nosingles.png"), width = 16, height = 8)
+
+```
+
+
+#### 2 vs. 3 cycles
+```{r}
+
+diet_combo_sum_all %>% 
+  filter(., !is.na(total_mass)) %>% 
+  filter(., summary_type=="No Swaps No Singletons") %>% 
+  mutate(., Assay2 = if_else(Assay=="PCR1_cycles:3_PCR2_MM:concentrate_PCR2_cycle:10_PCR3_cycles:15", "PCR1: 2 Cycles","PCR1: 3 Cycles")) %>% 
+group_by(samplename, barcode,  summary_type,copies_input) %>% 
+  mutate(., total_umis = sum(tot_umi_count),
+         prop_umi = tot_umi_count/total_umis,
+         total_reads = sum(tot_reads),
+         ReadDepth = if_else(total_reads > 10000, ">10K","<10K"),
+         CopiesInput = if_else(copies_input > 50000, ">50K","<50K")) %>% 
+  filter(., total_reads  > 5000)  %>% 
+  filter(., !is.na(sum_actual_prop)) %>% 
+  ggplot(., aes(y=prop_umi, x= sum_actual_prop)) + geom_point(aes(shape=X18S_taxon_assign, color=X18S_taxon_assign)) +
+  stat_regline_equation(label.x = 0.1, label.y = 0.8, color="dodgerblue3") +
+  stat_cor(aes(label = ..rr.label..), label.x = 0.1, label.y = 0.7, color="dodgerblue3") +geom_smooth(method = "lm", se = FALSE, color="dodgerblue3") +theme_pubclean() +
+  scale_y_continuous(labels = label_percent()) +
+  scale_x_continuous(labels = label_percent()) + xlab("Expected Diet Proportion") + ylab("Observed UMI Proportion")+
+    theme_pubr(base_size = 32) +
+  facet_wrap(.~Assay2) +theme(strip.text = element_text(color = "white"),strip.background = element_rect("black")) +
+  labs(shape = "Taxa", color="Taxa") +
+  geom_abline(linetype=2)  + scale_color_manual(values = c("salmon","purple4","dodgerblue4")) +theme(plot.margin = margin(t = 40, r = 40, b = 40, l = 40, unit = "pt")) 
+
+
+ggsave(file = here(fig_dir,"Prey18S_diet_umi_2_vs_3.png"), width = 18, height = 8)
+
+```
+
+# Swap Rate
+```{r}
+combined_summaries_Prey18S_diet %>% 
+   left_join(p18S_testrun1_metadata, by=c("barcode"="BarcodeID")) %>% 
+  group_by(PCR1_cycles, barcode) %>% 
+  summarize(
+    total_umis = sum(umi_count, na.rm = TRUE),
+    swap_umis = sum(umi_count[is_swap_candidate == TRUE], na.rm = TRUE),
+    pct_swap = (swap_umis / total_umis),
+    .groups = "drop" # cleans up the grouping after summarizing
+  ) %>% 
+  group_by(PCR1_cycles) %>% 
+  dplyr::summarise(max(pct_swap), min(pct_swap), mean(pct_swap),sd(pct_swap))
+
+combined_summaries_Prey18S_diet %>% 
+   left_join(p18S_testrun1_metadata, by=c("barcode"="BarcodeID")) %>% 
+  group_by(PCR1_cycles, barcode) %>% 
+  summarize(
+    total_umis = sum(umi_count, na.rm = TRUE),
+    swap_umis = sum(umi_count[is_swap_candidate == TRUE], na.rm = TRUE),
+    pct_swap = (swap_umis / total_umis) * 100,
+    .groups = "drop" # cleans up the grouping after summarizing
+  ) %>% 
+  group_by(PCR1_cycles) -> swap_perc
+
+combined_summaries_Prey18S_diet %>% 
+   left_join(p18S_testrun1_metadata, by=c("barcode"="BarcodeID")) %>% 
+  group_by(PCR1_cycles, barcode) %>% 
+  summarize(
+    total_umis = sum(umi_count, na.rm = TRUE),
+    swap_umis = sum(umi_count[is_swap_candidate == TRUE], na.rm = TRUE),
+    pct_swap = (swap_umis / total_umis),
+    .groups = "drop" # cleans up the grouping after summarizing
+  ) %>% 
+  mutate(., PCR1_cycles=as.character(PCR1_cycles)) %>% 
+   ggplot(., aes(x = pct_swap, fill=PCR1_cycles, color=PCR1_cycles, group=PCR1_cycles)) +
+   geom_density(alpha = 0.6) +
+  labs(title = "w/ Singletons", x = "UMI Swap Rate", y = "Density") +scale_fill_manual(values=c("dodgerblue4","green4"))  +scale_color_manual(values=c("dodgerblue4","green4"))   +
+    theme_pubr(base_size = 32) +scale_x_continuous(labels = label_percent()) 
+
+ggsave(file = here(fig_dir,"Prey18S_cycle_swap.png"), width = 18, height = 8)
+
+```
+
+```{r}
+
+combined_summaries_Prey18S_diet %>% 
+   left_join(p18S_testrun1_metadata, by=c("barcode"="BarcodeID")) %>% 
+  filter(., read_count >1) %>% 
+  group_by(PCR1_cycles, barcode) %>% 
+  summarize(
+    total_umis = sum(umi_count, na.rm = TRUE),
+    swap_umis = sum(umi_count[is_swap_candidate == TRUE], na.rm = TRUE),
+    pct_swap = (swap_umis / total_umis),
+    .groups = "drop" # cleans up the grouping after summarizing
+  ) %>% 
+  mutate(., PCR1_cycles=as.character(PCR1_cycles)) %>% 
+   ggplot(., aes(x = pct_swap, fill=PCR1_cycles, color=PCR1_cycles, group=PCR1_cycles)) +
+   geom_density(alpha = 0.6) +
+  labs(title = "No Singletons", x = "UMI Swap Rate", y = "Density") +scale_fill_manual(values=c("dodgerblue4","green4"))  +scale_color_manual(values=c("dodgerblue4","green4"))   +
+    theme_pubr(base_size = 32) +scale_x_continuous(labels = label_percent()) 
+
+ggsave(file = here(fig_dir,"Prey18S_cycle_swap_nosingletons.png"), width = 18, height = 8)
+
+```
+
+# Regular Metabarcoding
+
+
+## Load in data
+
+```{r}
+
+P18S_decontam <- read.delim("data/diet/standard metabarcoding diet data/CorBias_18S_taxon_decontam_asv_table.csv", sep=",")
+MiFish_decontam <- read.delim("data/diet/standard metabarcoding diet data/CorBias_MiFish_taxon_decontam_asv_table.csv", sep=",")
+CB_meta <- read.delim("data/diet/standard metabarcoding diet data/CorrectionBias_run_metadata.csv", sep=",")
+P18S_input_grouped <- read.delim("data/diet/standard metabarcoding diet data/Prey18S_controlfeeding_input_data_groupedtaxon.csv", sep=",")
+P18S_input_data <- read.delim("data/diet/standard metabarcoding diet data/Prey18S_controlfeeding_input_data.csv", sep=",")
+
+```
+
+## Organize data
+```{r}
+P18S_decontam %>% 
+  pivot_longer(., cols=`MC_A4`:`TM_H9`, names_to="SampleID", values_to = "nReads") -> P18S_decontam_long
+
+
+P18S_decontam_long %>% 
+  mutate(., P18S_taxon_assign = case_when(str_detect(final_taxonomy, "Actinopteri" ) ~"Actinopteri",
+    str_detect(final_taxonomy, "Arthropoda" ) ~"Penaeus monodon",
+    str_detect(final_taxonomy, "Cephalopoda" ) ~"Cephalopoda",
+                                          TRUE ~"Weird")) -> P18S_decontam_long_2
+
+P18S_decontam_long_2 %>% 
+ group_by(P18S_taxon_assign,SampleID) %>% 
+  dplyr::summarise(nReads =sum(nReads)) -> P18S_decontam_long_sum
+```
+
+## Plot Data
+
+```{r}
+P18S_input_data %>% 
+   group_by(., SampleID, P18S_taxon_assign) %>% 
+  filter(., tech==1) %>% 
+  dplyr::summarise(seal_1_actual_prop = sum(seal_1_actual_prop) ) %>%  distinct() -> P18S_input_data_summed
+
+P18S_decontam_long_sum %>% 
+  mutate(
+    SampleID_1 = str_remove(SampleID, "_[^_]+$"),  # Removes the last underscore and everything after
+    SampleID_2 = str_extract(SampleID, "[^_]+$")   # Extracts only the text after the last underscore
+  ) %>% 
+  dplyr::rename(SampleID_old=SampleID) %>% 
+   dplyr::rename(SampleID=SampleID_1) %>% 
+    group_by(., SampleID, SampleID_2) %>% 
+  mutate(., tot_reads = sum(nReads),
+         prop_reads = nReads/tot_reads) %>% 
+  left_join(P18S_input_data_summed, by=c("P18S_taxon_assign","SampleID")) -> P18S_decontam_long_sum_combo
+```
+
+
+```{r}
+P18S_decontam_long_sum_combo %>% 
+  filter(., !is.na(seal_1_actual_prop)) %>% 
+    ggplot(., aes(y=prop_reads, x= seal_1_actual_prop)) + geom_point(aes(shape=P18S_taxon_assign, color=P18S_taxon_assign))  +
+    scale_y_continuous(labels = label_percent()) +
+  scale_x_continuous(labels = label_percent()) +
+  stat_regline_equation(label.x = 0.1, label.y = 0.8) +
+  stat_cor(aes(label = ..rr.label..), label.x = 0.1, label.y = 0.7) +geom_smooth(method = "lm", se = FALSE) +theme_pubclean() + xlab("Expected Diet Proportion") + ylab("Observed Read Proportion") +
+  labs(shape = "Taxa", color="Taxa") 
+
+```
+
+```{r}
+diet_combo_sum_all$samplename %>% unique() -> tested_samples
+
+tested_samples_result <- str_c("PvCF_", str_replace(tested_samples, "(\\d)(\\d{2})", "\\1_\\2"))
+
+P18S_decontam_long_sum_combo %>% 
+  filter(., !is.na(seal_1_actual_prop)) %>% 
+  filter(., SampleID %in% tested_samples_result) %>% 
+  mutate(., P18S_taxon_assign= if_else(P18S_taxon_assign=="Penaeus monodon","Penaeidae",P18S_taxon_assign)) %>% 
+    ggplot(., aes(y=prop_reads, x= seal_1_actual_prop)) + 
+  ylim(0,1)+xlim(0,1) +
+  geom_point(aes(shape=P18S_taxon_assign, color=P18S_taxon_assign)) +
+  stat_regline_equation(label.x = 0.1, label.y = 0.8, color="dodgerblue3") +
+  stat_cor(aes(label = ..rr.label..), label.x = 0.1, label.y = 0.7, color="dodgerblue3") +geom_smooth(method = "lm", se = FALSE, color="dodgerblue3") +theme_pubclean() +
+  scale_y_continuous(labels = label_percent()) +
+  scale_x_continuous(labels = label_percent()) + xlab("Expected Diet Proportion") + ylab("Observed Metabarcoding Proportion") +
+  labs(shape = "Taxa", color="Taxa") +
+  #facet_wrap(Assay~summary_type) +
+  geom_abline(linetype=2) +
+    theme_pubr(base_size = 32) + scale_color_manual(values = c("salmon","purple4","dodgerblue4")) +theme(plot.margin = margin(t = 40, r = 40, b = 40, l = 40, unit = "pt"))
+
+ggsave(file = here(fig_dir,"Prey18S_diet.png"), width = 16, height = 8)
+
+
+
+```
+

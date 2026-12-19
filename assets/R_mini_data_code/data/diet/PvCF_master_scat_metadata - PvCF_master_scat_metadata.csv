@@ -1,0 +1,1057 @@
+SampleID,samplename,date,Time,seal_id,Scat_details,diet_sp,expected_prop,actual_mass,total_mass,actual_prop,Species,MiFish_taxon_assign,18S_taxon_assign
+PvCF_D1_01,PvCF_D101,20240501,10:30,DaVinci,Deck,capelin,0.2,0.63,3.21,0.1962616822,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_01,PvCF_D101,20240501,10:30,DaVinci,Deck,hake,0,0,3.21,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_01,PvCF_D101,20240501,10:30,DaVinci,Deck,herring,0.6,1.92,3.21,0.5981308411,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_01,PvCF_D101,20240501,10:30,DaVinci,Deck,prawn,0,0,3.21,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_01,PvCF_D101,20240501,10:30,DaVinci,Deck,salmon_1,0.1,0.33,3.21,0.1028037383,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_01,PvCF_D101,20240501,10:30,DaVinci,Deck,squid,0.1,0.33,3.21,0.1028037383,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_02,PvCF_D102,20240501,12:30,DaVinci,Bottom_Pool,capelin,0.2,0.63,3.21,0.1962616822,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_02,PvCF_D102,20240501,12:30,DaVinci,Bottom_Pool,hake,0,0,3.21,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_02,PvCF_D102,20240501,12:30,DaVinci,Bottom_Pool,herring,0.6,1.92,3.21,0.5981308411,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_02,PvCF_D102,20240501,12:30,DaVinci,Bottom_Pool,prawn,0,0,3.21,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_02,PvCF_D102,20240501,12:30,DaVinci,Bottom_Pool,salmon_1,0.1,0.33,3.21,0.1028037383,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_02,PvCF_D102,20240501,12:30,DaVinci,Bottom_Pool,squid,0.1,0.33,3.21,0.1028037383,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_02,PvCF_D102,20240501,12:30,Donnelly,Bottom_Pool,capelin,0.2,1.11,5.49,0.2021857923,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_02,PvCF_D102,20240501,12:30,Donnelly,Bottom_Pool,hake,0,0,5.49,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_02,PvCF_D102,20240501,12:30,Donnelly,Bottom_Pool,herring,0.6,3.3,5.49,0.6010928962,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_02,PvCF_D102,20240501,12:30,Donnelly,Bottom_Pool,prawn,0,0,5.49,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_02,PvCF_D102,20240501,12:30,Donnelly,Bottom_Pool,salmon_1,0.1,0.54,5.49,0.09836065574,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_02,PvCF_D102,20240501,12:30,Donnelly,Bottom_Pool,squid,0.1,0.54,5.49,0.09836065574,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_03,PvCF_D103,20240502,10:00,DaVinci,small slimy yellow,capelin,0.2,0.63,3.21,0.1962616822,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_03,PvCF_D103,20240502,10:00,DaVinci,small slimy yellow,hake,0,0,3.21,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_03,PvCF_D103,20240502,10:00,DaVinci,small slimy yellow,herring,0.6,1.92,3.21,0.5981308411,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_03,PvCF_D103,20240502,10:00,DaVinci,small slimy yellow,prawn,0,0,3.21,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_03,PvCF_D103,20240502,10:00,DaVinci,small slimy yellow,salmon_1,0.1,0.33,3.21,0.1028037383,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_03,PvCF_D103,20240502,10:00,DaVinci,small slimy yellow,squid,0.1,0.33,3.21,0.1028037383,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_03,PvCF_D103,20240502,10:00,Donnelly,small slimy yellow,capelin,0.2,0,0,NA,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_03,PvCF_D103,20240502,10:00,Donnelly,small slimy yellow,hake,0,0,0,NA,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_03,PvCF_D103,20240502,10:00,Donnelly,small slimy yellow,herring,0.6,0,0,NA,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_03,PvCF_D103,20240502,10:00,Donnelly,small slimy yellow,prawn,0,0,0,NA,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_03,PvCF_D103,20240502,10:00,Donnelly,small slimy yellow,salmon_1,0.1,0,0,NA,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_03,PvCF_D103,20240502,10:00,Donnelly,small slimy yellow,squid,0.1,0,0,NA,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_04,PvCF_D104,20240502,15:50,DaVinci,Deck,capelin,0.2,0.63,3.21,0.1962616822,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_04,PvCF_D104,20240502,15:50,DaVinci,Deck,hake,0,0,3.21,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_04,PvCF_D104,20240502,15:50,DaVinci,Deck,herring,0.6,1.92,3.21,0.5981308411,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_04,PvCF_D104,20240502,15:50,DaVinci,Deck,prawn,0,0,3.21,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_04,PvCF_D104,20240502,15:50,DaVinci,Deck,salmon_1,0.1,0.33,3.21,0.1028037383,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_04,PvCF_D104,20240502,15:50,DaVinci,Deck,squid,0.1,0.33,3.21,0.1028037383,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_04,PvCF_D104,20240502,15:50,Donnelly,Deck,capelin,0.2,0,0,NA,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_04,PvCF_D104,20240502,15:50,Donnelly,Deck,hake,0,0,0,NA,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_04,PvCF_D104,20240502,15:50,Donnelly,Deck,herring,0.6,0,0,NA,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_04,PvCF_D104,20240502,15:50,Donnelly,Deck,prawn,0,0,0,NA,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_04,PvCF_D104,20240502,15:50,Donnelly,Deck,salmon_1,0.1,0,0,NA,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_04,PvCF_D104,20240502,15:50,Donnelly,Deck,squid,0.1,0,0,NA,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_05,PvCF_D105,20240503,12:40,DaVinci,Pool,capelin,0.2,0.63,3.21,0.1962616822,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_05,PvCF_D105,20240503,12:40,DaVinci,Pool,hake,0,0,3.21,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_05,PvCF_D105,20240503,12:40,DaVinci,Pool,herring,0.6,1.92,3.21,0.5981308411,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_05,PvCF_D105,20240503,12:40,DaVinci,Pool,prawn,0,0,3.21,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_05,PvCF_D105,20240503,12:40,DaVinci,Pool,salmon_1,0.1,0.33,3.21,0.1028037383,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_05,PvCF_D105,20240503,12:40,DaVinci,Pool,squid,0.1,0.33,3.21,0.1028037383,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_05,PvCF_D105,20240503,12:40,Donnelly,Pool,capelin,0.2,0.64,2.93,0.2184300341,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_05,PvCF_D105,20240503,12:40,Donnelly,Pool,hake,0,0,2.93,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_05,PvCF_D105,20240503,12:40,Donnelly,Pool,herring,0.6,1.92,2.93,0.6552901024,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_05,PvCF_D105,20240503,12:40,Donnelly,Pool,prawn,0,0,2.93,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_05,PvCF_D105,20240503,12:40,Donnelly,Pool,salmon_1,0.1,0.05,2.93,0.01706484642,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_05,PvCF_D105,20240503,12:40,Donnelly,Pool,squid,0.1,0.32,2.93,0.1092150171,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_06,PvCF_D106,20240503,15:03,DaVinci,Pool,capelin,0.2,0.63,3.21,0.1962616822,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_06,PvCF_D106,20240503,15:03,DaVinci,Pool,hake,0,0,3.21,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_06,PvCF_D106,20240503,15:03,DaVinci,Pool,herring,0.6,1.92,3.21,0.5981308411,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_06,PvCF_D106,20240503,15:03,DaVinci,Pool,prawn,0,0,3.21,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_06,PvCF_D106,20240503,15:03,DaVinci,Pool,salmon_1,0.1,0.33,3.21,0.1028037383,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_06,PvCF_D106,20240503,15:03,DaVinci,Pool,squid,0.1,0.33,3.21,0.1028037383,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_06,PvCF_D106,20240503,15:03,Donnelly,Pool,capelin,0.2,0.64,2.93,0.2184300341,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_06,PvCF_D106,20240503,15:03,Donnelly,Pool,hake,0,0,2.93,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_06,PvCF_D106,20240503,15:03,Donnelly,Pool,herring,0.6,1.92,2.93,0.6552901024,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_06,PvCF_D106,20240503,15:03,Donnelly,Pool,prawn,0,0,2.93,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_06,PvCF_D106,20240503,15:03,Donnelly,Pool,salmon_1,0.1,0.05,2.93,0.01706484642,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_06,PvCF_D106,20240503,15:03,Donnelly,Pool,squid,0.1,0.32,2.93,0.1092150171,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_07,PvCF_D107,20240504,9:27,DaVinci,Pool,capelin,0.2,0.7,3.52,0.1988636364,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_07,PvCF_D107,20240504,9:27,DaVinci,Pool,hake,0,0,3.52,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_07,PvCF_D107,20240504,9:27,DaVinci,Pool,herring,0.6,2.1,3.52,0.5965909091,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_07,PvCF_D107,20240504,9:27,DaVinci,Pool,prawn,0,0,3.52,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_07,PvCF_D107,20240504,9:27,DaVinci,Pool,salmon_1,0.1,0.36,3.52,0.1022727273,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_07,PvCF_D107,20240504,9:27,DaVinci,Pool,squid,0.1,0.36,3.52,0.1022727273,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_07,PvCF_D107,20240504,9:27,Donnelly,Pool,capelin,0.2,0.9,3.34,0.2694610778,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_07,PvCF_D107,20240504,9:27,Donnelly,Pool,hake,0,0,3.34,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_07,PvCF_D107,20240504,9:27,Donnelly,Pool,herring,0.6,1.8,3.34,0.5389221557,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_07,PvCF_D107,20240504,9:27,Donnelly,Pool,prawn,0,0,3.34,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_07,PvCF_D107,20240504,9:27,Donnelly,Pool,salmon_1,0.1,0.37,3.34,0.1107784431,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_07,PvCF_D107,20240504,9:27,Donnelly,Pool,squid,0.1,0.27,3.34,0.08083832335,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_08,PvCF_D108,20240504,17:00,DaVinci,Pool,capelin,0.2,0.7,3.52,0.1988636364,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_08,PvCF_D108,20240504,17:00,DaVinci,Pool,hake,0,0,3.52,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_08,PvCF_D108,20240504,17:00,DaVinci,Pool,herring,0.6,2.1,3.52,0.5965909091,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_08,PvCF_D108,20240504,17:00,DaVinci,Pool,prawn,0,0,3.52,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_08,PvCF_D108,20240504,17:00,DaVinci,Pool,salmon_1,0.1,0.36,3.52,0.1022727273,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_08,PvCF_D108,20240504,17:00,DaVinci,Pool,squid,0.1,0.36,3.52,0.1022727273,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_08,PvCF_D108,20240504,17:00,Donnelly,Pool,capelin,0.2,0.9,3.34,0.2694610778,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_08,PvCF_D108,20240504,17:00,Donnelly,Pool,hake,0,0,3.34,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_08,PvCF_D108,20240504,17:00,Donnelly,Pool,herring,0.6,1.8,3.34,0.5389221557,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_08,PvCF_D108,20240504,17:00,Donnelly,Pool,prawn,0,0,3.34,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_08,PvCF_D108,20240504,17:00,Donnelly,Pool,salmon_1,0.1,0.37,3.34,0.1107784431,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_08,PvCF_D108,20240504,17:00,Donnelly,Pool,squid,0.1,0.27,3.34,0.08083832335,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_09,PvCF_D109,20240506,9:00,DaVinci,Deck,capelin,0.2,0.7,3.52,0.1988636364,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_09,PvCF_D109,20240506,9:00,DaVinci,Deck,hake,0,0,3.52,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_09,PvCF_D109,20240506,9:00,DaVinci,Deck,herring,0.6,2.1,3.52,0.5965909091,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_09,PvCF_D109,20240506,9:00,DaVinci,Deck,prawn,0,0,3.52,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_09,PvCF_D109,20240506,9:00,DaVinci,Deck,salmon_1,0.1,0.36,3.52,0.1022727273,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_09,PvCF_D109,20240506,9:00,DaVinci,Deck,squid,0.1,0.36,3.52,0.1022727273,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_09,PvCF_D109,20240506,9:00,Donnelly,Deck,capelin,0.2,0.7,3.52,0.1988636364,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_09,PvCF_D109,20240506,9:00,Donnelly,Deck,hake,0,0,3.52,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_09,PvCF_D109,20240506,9:00,Donnelly,Deck,herring,0.6,2.1,3.52,0.5965909091,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_09,PvCF_D109,20240506,9:00,Donnelly,Deck,prawn,0,0,3.52,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_09,PvCF_D109,20240506,9:00,Donnelly,Deck,salmon_1,0.1,0.36,3.52,0.1022727273,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_09,PvCF_D109,20240506,9:00,Donnelly,Deck,squid,0.1,0.36,3.52,0.1022727273,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_10,PvCF_D110,20240507,9:50,DaVinci,Pool,capelin,0.2,0.7,3.52,0.1988636364,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_10,PvCF_D110,20240507,9:50,DaVinci,Pool,hake,0,0,3.52,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_10,PvCF_D110,20240507,9:50,DaVinci,Pool,herring,0.6,2.1,3.52,0.5965909091,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_10,PvCF_D110,20240507,9:50,DaVinci,Pool,prawn,0,0,3.52,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_10,PvCF_D110,20240507,9:50,DaVinci,Pool,salmon_1,0.1,0.36,3.52,0.1022727273,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_10,PvCF_D110,20240507,9:50,DaVinci,Pool,squid,0.1,0.36,3.52,0.1022727273,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_10,PvCF_D110,20240507,9:50,Donnelly,Pool,capelin,0.2,0.7,3.52,0.1988636364,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_10,PvCF_D110,20240507,9:50,Donnelly,Pool,hake,0,0,3.52,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_10,PvCF_D110,20240507,9:50,Donnelly,Pool,herring,0.6,2.1,3.52,0.5965909091,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_10,PvCF_D110,20240507,9:50,Donnelly,Pool,prawn,0,0,3.52,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_10,PvCF_D110,20240507,9:50,Donnelly,Pool,salmon_1,0.1,0.36,3.52,0.1022727273,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_10,PvCF_D110,20240507,9:50,Donnelly,Pool,squid,0.1,0.36,3.52,0.1022727273,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_11,PvCF_D111,20240507,12:03,DaVinci,Pool,capelin,0.2,0.7,3.52,0.1988636364,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_11,PvCF_D111,20240507,12:03,DaVinci,Pool,hake,0,0,3.52,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_11,PvCF_D111,20240507,12:03,DaVinci,Pool,herring,0.6,2.1,3.52,0.5965909091,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_11,PvCF_D111,20240507,12:03,DaVinci,Pool,prawn,0,0,3.52,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_11,PvCF_D111,20240507,12:03,DaVinci,Pool,salmon_1,0.1,0.36,3.52,0.1022727273,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_11,PvCF_D111,20240507,12:03,DaVinci,Pool,squid,0.1,0.36,3.52,0.1022727273,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_11,PvCF_D111,20240507,12:03,Donnelly,Pool,capelin,0.2,0.7,3.52,0.1988636364,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_11,PvCF_D111,20240507,12:03,Donnelly,Pool,hake,0,0,3.52,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_11,PvCF_D111,20240507,12:03,Donnelly,Pool,herring,0.6,2.1,3.52,0.5965909091,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_11,PvCF_D111,20240507,12:03,Donnelly,Pool,prawn,0,0,3.52,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_11,PvCF_D111,20240507,12:03,Donnelly,Pool,salmon_1,0.1,0.36,3.52,0.1022727273,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_11,PvCF_D111,20240507,12:03,Donnelly,Pool,squid,0.1,0.36,3.52,0.1022727273,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_12,PvCF_D112,20240508,9:07,DaVinci,Deck,capelin,0.2,0.7,3.52,0.1988636364,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_12,PvCF_D112,20240508,9:07,DaVinci,Deck,hake,0,0,3.52,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_12,PvCF_D112,20240508,9:07,DaVinci,Deck,herring,0.6,2.1,3.52,0.5965909091,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_12,PvCF_D112,20240508,9:07,DaVinci,Deck,prawn,0,0,3.52,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_12,PvCF_D112,20240508,9:07,DaVinci,Deck,salmon_1,0.1,0.36,3.52,0.1022727273,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_12,PvCF_D112,20240508,9:07,DaVinci,Deck,squid,0.1,0.36,3.52,0.1022727273,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_12,PvCF_D112,20240508,9:07,Donnelly,Deck,capelin,0.2,0.7,3.28,0.2134146341,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_12,PvCF_D112,20240508,9:07,Donnelly,Deck,hake,0,0,3.28,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_12,PvCF_D112,20240508,9:07,Donnelly,Deck,herring,0.6,2.1,3.28,0.6402439024,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_12,PvCF_D112,20240508,9:07,Donnelly,Deck,prawn,0,0,3.28,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_12,PvCF_D112,20240508,9:07,Donnelly,Deck,salmon_1,0.1,0.16,3.28,0.0487804878,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_12,PvCF_D112,20240508,9:07,Donnelly,Deck,squid,0.1,0.32,3.28,0.09756097561,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_13,PvCF_D113,20240508,9:54,DaVinci,Pool,capelin,0.2,0.7,3.52,0.1988636364,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_13,PvCF_D113,20240508,9:54,DaVinci,Pool,hake,0,0,3.52,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_13,PvCF_D113,20240508,9:54,DaVinci,Pool,herring,0.6,2.1,3.52,0.5965909091,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_13,PvCF_D113,20240508,9:54,DaVinci,Pool,prawn,0,0,3.52,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_13,PvCF_D113,20240508,9:54,DaVinci,Pool,salmon_1,0.1,0.36,3.52,0.1022727273,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_13,PvCF_D113,20240508,9:54,DaVinci,Pool,squid,0.1,0.36,3.52,0.1022727273,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_13,PvCF_D113,20240508,9:54,Donnelly,Pool,capelin,0.2,0.7,3.28,0.2134146341,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_13,PvCF_D113,20240508,9:54,Donnelly,Pool,hake,0,0,3.28,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_13,PvCF_D113,20240508,9:54,Donnelly,Pool,herring,0.6,2.1,3.28,0.6402439024,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_13,PvCF_D113,20240508,9:54,Donnelly,Pool,prawn,0,0,3.28,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_13,PvCF_D113,20240508,9:54,Donnelly,Pool,salmon_1,0.1,0.16,3.28,0.0487804878,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_13,PvCF_D113,20240508,9:54,Donnelly,Pool,squid,0.1,0.32,3.28,0.09756097561,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_14,PvCF_D114,20240508,15:46,DaVinci,Pool,capelin,0.2,0.7,3.52,0.1988636364,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_14,PvCF_D114,20240508,15:46,DaVinci,Pool,hake,0,0,3.52,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_14,PvCF_D114,20240508,15:46,DaVinci,Pool,herring,0.6,2.1,3.52,0.5965909091,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_14,PvCF_D114,20240508,15:46,DaVinci,Pool,prawn,0,0,3.52,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_14,PvCF_D114,20240508,15:46,DaVinci,Pool,salmon_1,0.1,0.36,3.52,0.1022727273,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_14,PvCF_D114,20240508,15:46,DaVinci,Pool,squid,0.1,0.36,3.52,0.1022727273,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_14,PvCF_D114,20240508,15:46,Donnelly,Pool,capelin,0.2,0.7,3.28,0.2134146341,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_14,PvCF_D114,20240508,15:46,Donnelly,Pool,hake,0,0,3.28,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_14,PvCF_D114,20240508,15:46,Donnelly,Pool,herring,0.6,2.1,3.28,0.6402439024,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_14,PvCF_D114,20240508,15:46,Donnelly,Pool,prawn,0,0,3.28,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_14,PvCF_D114,20240508,15:46,Donnelly,Pool,salmon_1,0.1,0.16,3.28,0.0487804878,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_14,PvCF_D114,20240508,15:46,Donnelly,Pool,squid,0.1,0.32,3.28,0.09756097561,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_15,PvCF_D115,20240508,14:22,DaVinci,Pool,capelin,0.2,0.7,3.52,0.1988636364,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_15,PvCF_D115,20240508,14:22,DaVinci,Pool,hake,0,0,3.52,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_15,PvCF_D115,20240508,14:22,DaVinci,Pool,herring,0.6,2.1,3.52,0.5965909091,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_15,PvCF_D115,20240508,14:22,DaVinci,Pool,prawn,0,0,3.52,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_15,PvCF_D115,20240508,14:22,DaVinci,Pool,salmon_1,0.1,0.36,3.52,0.1022727273,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_15,PvCF_D115,20240508,14:22,DaVinci,Pool,squid,0.1,0.36,3.52,0.1022727273,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D1_15,PvCF_D115,20240508,14:22,Donnelly,Pool,capelin,0.2,0.7,3.28,0.2134146341,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D1_15,PvCF_D115,20240508,14:22,Donnelly,Pool,hake,0,0,3.28,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D1_15,PvCF_D115,20240508,14:22,Donnelly,Pool,herring,0.6,2.1,3.28,0.6402439024,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D1_15,PvCF_D115,20240508,14:22,Donnelly,Pool,prawn,0,0,3.28,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D1_15,PvCF_D115,20240508,14:22,Donnelly,Pool,salmon_1,0.1,0.16,3.28,0.0487804878,Oncorhynchus kisutch,Oncorhynchus kisutch,Actinopteri
+PvCF_D1_15,PvCF_D115,20240508,14:22,Donnelly,Pool,squid,0.1,0.32,3.28,0.09756097561,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D2_01,PvCF_D201,20240831,7:54,DaVinci,Pool,capelin,0.15,0.26,1.72,0.1511627907,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D2_01,PvCF_D201,20240831,7:54,DaVinci,Pool,hake,0.1,0.18,1.72,0.1046511628,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D2_01,PvCF_D201,20240831,7:54,DaVinci,Pool,herring,0.4,0.68,1.72,0.3953488372,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D2_01,PvCF_D201,20240831,7:54,DaVinci,Pool,prawn,0,0,1.72,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D2_01,PvCF_D201,20240831,7:54,DaVinci,Pool,salmon_2,0.3,0.52,1.72,0.3023255814,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D2_01,PvCF_D201,20240831,7:54,DaVinci,Pool,squid,0.05,0.08,1.72,0.04651162791,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D2_01,PvCF_D201,20240831,7:54,Pym,Pool,capelin,0.15,0.44,2.78,0.1582733813,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D2_01,PvCF_D201,20240831,7:54,Pym,Pool,hake,0.1,0.2,2.78,0.07194244604,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D2_01,PvCF_D201,20240831,7:54,Pym,Pool,herring,0.4,1.16,2.78,0.4172661871,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D2_01,PvCF_D201,20240831,7:54,Pym,Pool,prawn,0,0,2.78,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D2_01,PvCF_D201,20240831,7:54,Pym,Pool,salmon_2,0.3,0.88,2.78,0.3165467626,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D2_01,PvCF_D201,20240831,7:54,Pym,Pool,squid,0.05,0.1,2.78,0.03597122302,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D2_02,PvCF_D202,20240831,12:30,DaVinci,Pool,capelin,0.15,0.26,1.72,0.1511627907,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D2_02,PvCF_D202,20240831,12:30,DaVinci,Pool,hake,0.1,0.18,1.72,0.1046511628,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D2_02,PvCF_D202,20240831,12:30,DaVinci,Pool,herring,0.4,0.68,1.72,0.3953488372,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D2_02,PvCF_D202,20240831,12:30,DaVinci,Pool,prawn,0,0,1.72,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D2_02,PvCF_D202,20240831,12:30,DaVinci,Pool,salmon_2,0.3,0.52,1.72,0.3023255814,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D2_02,PvCF_D202,20240831,12:30,DaVinci,Pool,squid,0.05,0.08,1.72,0.04651162791,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D2_02,PvCF_D202,20240831,12:30,Pym,Pool,capelin,0.15,0.44,2.78,0.1582733813,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D2_02,PvCF_D202,20240831,12:30,Pym,Pool,hake,0.1,0.2,2.78,0.07194244604,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D2_02,PvCF_D202,20240831,12:30,Pym,Pool,herring,0.4,1.16,2.78,0.4172661871,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D2_02,PvCF_D202,20240831,12:30,Pym,Pool,prawn,0,0,2.78,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D2_02,PvCF_D202,20240831,12:30,Pym,Pool,salmon_2,0.3,0.88,2.78,0.3165467626,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D2_02,PvCF_D202,20240831,12:30,Pym,Pool,squid,0.05,0.1,2.78,0.03597122302,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D2_03,PvCF_D203,20240901,12:15,DaVinci,Pool,capelin,0.15,0.26,1.72,0.1511627907,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D2_03,PvCF_D203,20240901,12:15,DaVinci,Pool,hake,0.1,0.18,1.72,0.1046511628,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D2_03,PvCF_D203,20240901,12:15,DaVinci,Pool,herring,0.4,0.68,1.72,0.3953488372,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D2_03,PvCF_D203,20240901,12:15,DaVinci,Pool,prawn,0,0,1.72,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D2_03,PvCF_D203,20240901,12:15,DaVinci,Pool,salmon_2,0.3,0.52,1.72,0.3023255814,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D2_03,PvCF_D203,20240901,12:15,DaVinci,Pool,squid,0.05,0.08,1.72,0.04651162791,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D2_03,PvCF_D203,20240901,12:15,Pym,Pool,capelin,0.15,0.44,2.78,0.1582733813,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D2_03,PvCF_D203,20240901,12:15,Pym,Pool,hake,0.1,0.2,2.78,0.07194244604,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D2_03,PvCF_D203,20240901,12:15,Pym,Pool,herring,0.4,1.16,2.78,0.4172661871,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D2_03,PvCF_D203,20240901,12:15,Pym,Pool,prawn,0,0,2.78,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D2_03,PvCF_D203,20240901,12:15,Pym,Pool,salmon_2,0.3,0.88,2.78,0.3165467626,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D2_03,PvCF_D203,20240901,12:15,Pym,Pool,squid,0.05,0.1,2.78,0.03597122302,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D2_04,PvCF_D204,20240901,12:30,DaVinci,Pool,capelin,0.15,0.26,1.72,0.1511627907,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D2_04,PvCF_D204,20240901,12:30,DaVinci,Pool,hake,0.1,0.18,1.72,0.1046511628,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D2_04,PvCF_D204,20240901,12:30,DaVinci,Pool,herring,0.4,0.68,1.72,0.3953488372,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D2_04,PvCF_D204,20240901,12:30,DaVinci,Pool,prawn,0,0,1.72,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D2_04,PvCF_D204,20240901,12:30,DaVinci,Pool,salmon_2,0.3,0.52,1.72,0.3023255814,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D2_04,PvCF_D204,20240901,12:30,DaVinci,Pool,squid,0.05,0.08,1.72,0.04651162791,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D2_04,PvCF_D204,20240901,12:30,Pym,Pool,capelin,0.15,0.44,2.78,0.1582733813,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D2_04,PvCF_D204,20240901,12:30,Pym,Pool,hake,0.1,0.2,2.78,0.07194244604,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D2_04,PvCF_D204,20240901,12:30,Pym,Pool,herring,0.4,1.16,2.78,0.4172661871,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D2_04,PvCF_D204,20240901,12:30,Pym,Pool,prawn,0,0,2.78,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D2_04,PvCF_D204,20240901,12:30,Pym,Pool,salmon_2,0.3,0.88,2.78,0.3165467626,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D2_04,PvCF_D204,20240901,12:30,Pym,Pool,squid,0.05,0.1,2.78,0.03597122302,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D2_05,PvCF_D205,20240902,10:00,DaVinci,Pool,capelin,0.15,0.26,1.72,0.1511627907,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D2_05,PvCF_D205,20240902,10:00,DaVinci,Pool,hake,0.1,0.18,1.72,0.1046511628,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D2_05,PvCF_D205,20240902,10:00,DaVinci,Pool,herring,0.4,0.68,1.72,0.3953488372,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D2_05,PvCF_D205,20240902,10:00,DaVinci,Pool,prawn,0,0,1.72,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D2_05,PvCF_D205,20240902,10:00,DaVinci,Pool,salmon_2,0.3,0.52,1.72,0.3023255814,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D2_05,PvCF_D205,20240902,10:00,DaVinci,Pool,squid,0.05,0.08,1.72,0.04651162791,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D2_05,PvCF_D205,20240902,10:00,Pym,Pool,capelin,0.15,0.44,2.78,0.1582733813,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D2_05,PvCF_D205,20240902,10:00,Pym,Pool,hake,0.1,0.2,2.78,0.07194244604,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D2_05,PvCF_D205,20240902,10:00,Pym,Pool,herring,0.4,1.16,2.78,0.4172661871,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D2_05,PvCF_D205,20240902,10:00,Pym,Pool,prawn,0,0,2.78,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D2_05,PvCF_D205,20240902,10:00,Pym,Pool,salmon_2,0.3,0.88,2.78,0.3165467626,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D2_05,PvCF_D205,20240902,10:00,Pym,Pool,squid,0.05,0.1,2.78,0.03597122302,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D2_06,PvCF_D206,20240903,12:59,DaVinci,Pool,capelin,0.15,0.26,1.72,0.1511627907,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D2_06,PvCF_D206,20240903,12:59,DaVinci,Pool,hake,0.1,0.18,1.72,0.1046511628,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D2_06,PvCF_D206,20240903,12:59,DaVinci,Pool,herring,0.4,0.68,1.72,0.3953488372,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D2_06,PvCF_D206,20240903,12:59,DaVinci,Pool,prawn,0,0,1.72,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D2_06,PvCF_D206,20240903,12:59,DaVinci,Pool,salmon_2,0.3,0.52,1.72,0.3023255814,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D2_06,PvCF_D206,20240903,12:59,DaVinci,Pool,squid,0.05,0.08,1.72,0.04651162791,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D2_06,PvCF_D206,20240903,12:59,Pym,Pool,capelin,0.15,0.44,2.78,0.1582733813,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D2_06,PvCF_D206,20240903,12:59,Pym,Pool,hake,0.1,0.2,2.78,0.07194244604,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D2_06,PvCF_D206,20240903,12:59,Pym,Pool,herring,0.4,1.16,2.78,0.4172661871,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D2_06,PvCF_D206,20240903,12:59,Pym,Pool,prawn,0,0,2.78,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D2_06,PvCF_D206,20240903,12:59,Pym,Pool,salmon_2,0.3,0.88,2.78,0.3165467626,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D2_06,PvCF_D206,20240903,12:59,Pym,Pool,squid,0.05,0.1,2.78,0.03597122302,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D2_07,PvCF_D207,20240904,10:08,DaVinci,Pool,capelin,0.15,0.26,1.72,0.1511627907,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D2_07,PvCF_D207,20240904,10:08,DaVinci,Pool,hake,0.1,0.18,1.72,0.1046511628,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D2_07,PvCF_D207,20240904,10:08,DaVinci,Pool,herring,0.4,0.68,1.72,0.3953488372,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D2_07,PvCF_D207,20240904,10:08,DaVinci,Pool,prawn,0,0,1.72,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D2_07,PvCF_D207,20240904,10:08,DaVinci,Pool,salmon_2,0.3,0.52,1.72,0.3023255814,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D2_07,PvCF_D207,20240904,10:08,DaVinci,Pool,squid,0.05,0.08,1.72,0.04651162791,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D2_07,PvCF_D207,20240904,10:08,Pym,Pool,capelin,0.15,0.44,2.78,0.1582733813,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D2_07,PvCF_D207,20240904,10:08,Pym,Pool,hake,0.1,0.2,2.78,0.07194244604,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D2_07,PvCF_D207,20240904,10:08,Pym,Pool,herring,0.4,1.16,2.78,0.4172661871,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D2_07,PvCF_D207,20240904,10:08,Pym,Pool,prawn,0,0,2.78,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D2_07,PvCF_D207,20240904,10:08,Pym,Pool,salmon_2,0.3,0.88,2.78,0.3165467626,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D2_07,PvCF_D207,20240904,10:08,Pym,Pool,squid,0.05,0.1,2.78,0.03597122302,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D2_08,PvCF_D208,20240905,14:10,DaVinci,Pool,capelin,0.15,0.26,1.72,0.1511627907,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D2_08,PvCF_D208,20240905,14:10,DaVinci,Pool,hake,0.1,0.18,1.72,0.1046511628,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D2_08,PvCF_D208,20240905,14:10,DaVinci,Pool,herring,0.4,0.68,1.72,0.3953488372,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D2_08,PvCF_D208,20240905,14:10,DaVinci,Pool,prawn,0,0,1.72,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D2_08,PvCF_D208,20240905,14:10,DaVinci,Pool,salmon_2,0.3,0.52,1.72,0.3023255814,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D2_08,PvCF_D208,20240905,14:10,DaVinci,Pool,squid,0.05,0.08,1.72,0.04651162791,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D2_08,PvCF_D208,20240905,14:10,Pym,Pool,capelin,0.15,0.44,2.78,0.1582733813,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D2_08,PvCF_D208,20240905,14:10,Pym,Pool,hake,0.1,0.2,2.78,0.07194244604,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D2_08,PvCF_D208,20240905,14:10,Pym,Pool,herring,0.4,1.16,2.78,0.4172661871,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D2_08,PvCF_D208,20240905,14:10,Pym,Pool,prawn,0,0,2.78,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D2_08,PvCF_D208,20240905,14:10,Pym,Pool,salmon_2,0.3,0.88,2.78,0.3165467626,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D2_08,PvCF_D208,20240905,14:10,Pym,Pool,squid,0.05,0.1,2.78,0.03597122302,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D2_09,PvCF_D209,20240905,14:10,DaVinci,Pool,capelin,0.15,0.26,1.72,0.1511627907,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D2_09,PvCF_D209,20240905,14:10,DaVinci,Pool,hake,0.1,0.18,1.72,0.1046511628,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D2_09,PvCF_D209,20240905,14:10,DaVinci,Pool,herring,0.4,0.68,1.72,0.3953488372,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D2_09,PvCF_D209,20240905,14:10,DaVinci,Pool,prawn,0,0,1.72,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D2_09,PvCF_D209,20240905,14:10,DaVinci,Pool,salmon_2,0.3,0.52,1.72,0.3023255814,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D2_09,PvCF_D209,20240905,14:10,DaVinci,Pool,squid,0.05,0.08,1.72,0.04651162791,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D2_09,PvCF_D209,20240905,14:10,Pym,Pool,capelin,0.15,0.44,2.78,0.1582733813,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D2_09,PvCF_D209,20240905,14:10,Pym,Pool,hake,0.1,0.2,2.78,0.07194244604,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D2_09,PvCF_D209,20240905,14:10,Pym,Pool,herring,0.4,1.16,2.78,0.4172661871,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D2_09,PvCF_D209,20240905,14:10,Pym,Pool,prawn,0,0,2.78,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D2_09,PvCF_D209,20240905,14:10,Pym,Pool,salmon_2,0.3,0.88,2.78,0.3165467626,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D2_09,PvCF_D209,20240905,14:10,Pym,Pool,squid,0.05,0.1,2.78,0.03597122302,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D2_10,PvCF_D210,20240906,10:51,DaVinci,Pool,capelin,0.15,0.26,1.72,0.1511627907,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D2_10,PvCF_D210,20240906,10:51,DaVinci,Pool,hake,0.1,0.18,1.72,0.1046511628,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D2_10,PvCF_D210,20240906,10:51,DaVinci,Pool,herring,0.4,0.68,1.72,0.3953488372,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D2_10,PvCF_D210,20240906,10:51,DaVinci,Pool,prawn,0,0,1.72,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D2_10,PvCF_D210,20240906,10:51,DaVinci,Pool,salmon_2,0.3,0.52,1.72,0.3023255814,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D2_10,PvCF_D210,20240906,10:51,DaVinci,Pool,squid,0.05,0.08,1.72,0.04651162791,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D2_10,PvCF_D210,20240906,10:51,Pym,Pool,capelin,0.15,0.44,2.78,0.1582733813,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D2_10,PvCF_D210,20240906,10:51,Pym,Pool,hake,0.1,0.2,2.78,0.07194244604,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D2_10,PvCF_D210,20240906,10:51,Pym,Pool,herring,0.4,1.16,2.78,0.4172661871,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D2_10,PvCF_D210,20240906,10:51,Pym,Pool,prawn,0,0,2.78,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D2_10,PvCF_D210,20240906,10:51,Pym,Pool,salmon_2,0.3,0.88,2.78,0.3165467626,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D2_10,PvCF_D210,20240906,10:51,Pym,Pool,squid,0.05,0.1,2.78,0.03597122302,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D2_11,PvCF_D211,20240906,13:23,DaVinci,Pool,capelin,0.15,0.26,1.72,0.1511627907,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D2_11,PvCF_D211,20240906,13:23,DaVinci,Pool,hake,0.1,0.18,1.72,0.1046511628,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D2_11,PvCF_D211,20240906,13:23,DaVinci,Pool,herring,0.4,0.68,1.72,0.3953488372,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D2_11,PvCF_D211,20240906,13:23,DaVinci,Pool,prawn,0,0,1.72,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D2_11,PvCF_D211,20240906,13:23,DaVinci,Pool,salmon_2,0.3,0.52,1.72,0.3023255814,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D2_11,PvCF_D211,20240906,13:23,DaVinci,Pool,squid,0.05,0.08,1.72,0.04651162791,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D2_11,PvCF_D211,20240906,13:23,Pym,Pool,capelin,0.15,0.44,2.78,0.1582733813,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D2_11,PvCF_D211,20240906,13:23,Pym,Pool,hake,0.1,0.2,2.78,0.07194244604,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D2_11,PvCF_D211,20240906,13:23,Pym,Pool,herring,0.4,1.16,2.78,0.4172661871,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D2_11,PvCF_D211,20240906,13:23,Pym,Pool,prawn,0,0,2.78,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D2_11,PvCF_D211,20240906,13:23,Pym,Pool,salmon_2,0.3,0.88,2.78,0.3165467626,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D2_11,PvCF_D211,20240906,13:23,Pym,Pool,squid,0.05,0.1,2.78,0.03597122302,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_01,PvCF_D301,20241008,12:15,DaVinci,Pool,capelin,0.2,0.8,3.8,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_01,PvCF_D301,20241008,12:15,DaVinci,Pool,hake,0,0,3.8,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_01,PvCF_D301,20241008,12:15,DaVinci,Pool,herring,0.5,2,3.8,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_01,PvCF_D301,20241008,12:15,DaVinci,Pool,prawn,0.15,0.6,3.8,0.1578947368,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_01,PvCF_D301,20241008,12:15,DaVinci,Pool,salmon_2,0.1,0.2,3.8,0.05263157895,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_01,PvCF_D301,20241008,12:15,DaVinci,Pool,squid,0.05,0.2,3.8,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_01,PvCF_D301,20241008,12:15,Pym,Pool,capelin,0.2,0.72,3.42,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_01,PvCF_D301,20241008,12:15,Pym,Pool,hake,0,0,3.42,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_01,PvCF_D301,20241008,12:15,Pym,Pool,herring,0.5,1.8,3.42,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_01,PvCF_D301,20241008,12:15,Pym,Pool,prawn,0.15,0.36,3.42,0.1052631579,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_01,PvCF_D301,20241008,12:15,Pym,Pool,salmon_2,0.1,0.36,3.42,0.1052631579,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_01,PvCF_D301,20241008,12:15,Pym,Pool,squid,0.05,0.18,3.42,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_02,PvCF_D302,20241009,10:00,DaVinci,Pool,capelin,0.2,0.8,3.8,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_02,PvCF_D302,20241009,10:00,DaVinci,Pool,hake,0,0,3.8,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_02,PvCF_D302,20241009,10:00,DaVinci,Pool,herring,0.5,2,3.8,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_02,PvCF_D302,20241009,10:00,DaVinci,Pool,prawn,0.15,0.6,3.8,0.1578947368,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_02,PvCF_D302,20241009,10:00,DaVinci,Pool,salmon_2,0.1,0.2,3.8,0.05263157895,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_02,PvCF_D302,20241009,10:00,DaVinci,Pool,squid,0.05,0.2,3.8,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_02,PvCF_D302,20241009,10:00,Pym,Pool,capelin,0.2,0.72,3.42,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_02,PvCF_D302,20241009,10:00,Pym,Pool,hake,0,0,3.42,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_02,PvCF_D302,20241009,10:00,Pym,Pool,herring,0.5,1.8,3.42,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_02,PvCF_D302,20241009,10:00,Pym,Pool,prawn,0.15,0.36,3.42,0.1052631579,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_02,PvCF_D302,20241009,10:00,Pym,Pool,salmon_2,0.1,0.36,3.42,0.1052631579,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_02,PvCF_D302,20241009,10:00,Pym,Pool,squid,0.05,0.18,3.42,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_03,PvCF_D303,20241009,12:30,DaVinci,Pool,capelin,0.2,0.8,3.8,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_03,PvCF_D303,20241009,12:30,DaVinci,Pool,hake,0,0,3.8,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_03,PvCF_D303,20241009,12:30,DaVinci,Pool,herring,0.5,2,3.8,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_03,PvCF_D303,20241009,12:30,DaVinci,Pool,prawn,0.15,0.6,3.8,0.1578947368,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_03,PvCF_D303,20241009,12:30,DaVinci,Pool,salmon_2,0.1,0.2,3.8,0.05263157895,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_03,PvCF_D303,20241009,12:30,DaVinci,Pool,squid,0.05,0.2,3.8,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_03,PvCF_D303,20241009,12:30,Pym,Pool,capelin,0.2,0.72,3.42,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_03,PvCF_D303,20241009,12:30,Pym,Pool,hake,0,0,3.42,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_03,PvCF_D303,20241009,12:30,Pym,Pool,herring,0.5,1.8,3.42,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_03,PvCF_D303,20241009,12:30,Pym,Pool,prawn,0.15,0.36,3.42,0.1052631579,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_03,PvCF_D303,20241009,12:30,Pym,Pool,salmon_2,0.1,0.36,3.42,0.1052631579,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_03,PvCF_D303,20241009,12:30,Pym,Pool,squid,0.05,0.18,3.42,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_04,PvCF_D304,20241010,10:03,DaVinci,Pool,capelin,0.2,0.8,3.8,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_04,PvCF_D304,20241010,10:03,DaVinci,Pool,hake,0,0,3.8,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_04,PvCF_D304,20241010,10:03,DaVinci,Pool,herring,0.5,2,3.8,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_04,PvCF_D304,20241010,10:03,DaVinci,Pool,prawn,0.15,0.6,3.8,0.1578947368,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_04,PvCF_D304,20241010,10:03,DaVinci,Pool,salmon_2,0.1,0.2,3.8,0.05263157895,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_04,PvCF_D304,20241010,10:03,DaVinci,Pool,squid,0.05,0.2,3.8,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_04,PvCF_D304,20241010,10:03,Pym,Pool,capelin,0.2,0.72,3.42,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_04,PvCF_D304,20241010,10:03,Pym,Pool,hake,0,0,3.42,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_04,PvCF_D304,20241010,10:03,Pym,Pool,herring,0.5,1.8,3.42,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_04,PvCF_D304,20241010,10:03,Pym,Pool,prawn,0.15,0.36,3.42,0.1052631579,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_04,PvCF_D304,20241010,10:03,Pym,Pool,salmon_2,0.1,0.36,3.42,0.1052631579,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_04,PvCF_D304,20241010,10:03,Pym,Pool,squid,0.05,0.18,3.42,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_05,PvCF_D305,20241010,10:05,DaVinci,Pool,capelin,0.2,0.8,3.8,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_05,PvCF_D305,20241010,10:05,DaVinci,Pool,hake,0,0,3.8,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_05,PvCF_D305,20241010,10:05,DaVinci,Pool,herring,0.5,2,3.8,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_05,PvCF_D305,20241010,10:05,DaVinci,Pool,prawn,0.15,0.6,3.8,0.1578947368,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_05,PvCF_D305,20241010,10:05,DaVinci,Pool,salmon_2,0.1,0.2,3.8,0.05263157895,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_05,PvCF_D305,20241010,10:05,DaVinci,Pool,squid,0.05,0.2,3.8,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_05,PvCF_D305,20241010,10:05,Pym,Pool,capelin,0.2,0.72,3.42,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_05,PvCF_D305,20241010,10:05,Pym,Pool,hake,0,0,3.42,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_05,PvCF_D305,20241010,10:05,Pym,Pool,herring,0.5,1.8,3.42,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_05,PvCF_D305,20241010,10:05,Pym,Pool,prawn,0.15,0.36,3.42,0.1052631579,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_05,PvCF_D305,20241010,10:05,Pym,Pool,salmon_2,0.1,0.36,3.42,0.1052631579,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_05,PvCF_D305,20241010,10:05,Pym,Pool,squid,0.05,0.18,3.42,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_06,PvCF_D306,20241011,9:45,DaVinci,Pool,capelin,0.2,0.8,3.8,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_06,PvCF_D306,20241011,9:45,DaVinci,Pool,hake,0,0,3.8,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_06,PvCF_D306,20241011,9:45,DaVinci,Pool,herring,0.5,2,3.8,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_06,PvCF_D306,20241011,9:45,DaVinci,Pool,prawn,0.15,0.6,3.8,0.1578947368,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_06,PvCF_D306,20241011,9:45,DaVinci,Pool,salmon_2,0.1,0.2,3.8,0.05263157895,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_06,PvCF_D306,20241011,9:45,DaVinci,Pool,squid,0.05,0.2,3.8,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_06,PvCF_D306,20241011,9:45,Pym,Pool,capelin,0.2,0.72,3.42,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_06,PvCF_D306,20241011,9:45,Pym,Pool,hake,0,0,3.42,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_06,PvCF_D306,20241011,9:45,Pym,Pool,herring,0.5,1.8,3.42,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_06,PvCF_D306,20241011,9:45,Pym,Pool,prawn,0.15,0.36,3.42,0.1052631579,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_06,PvCF_D306,20241011,9:45,Pym,Pool,salmon_2,0.1,0.36,3.42,0.1052631579,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_06,PvCF_D306,20241011,9:45,Pym,Pool,squid,0.05,0.18,3.42,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_07,PvCF_D307,20241011,10:00,DaVinci,Pool,capelin,0.2,0.8,3.8,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_07,PvCF_D307,20241011,10:00,DaVinci,Pool,hake,0,0,3.8,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_07,PvCF_D307,20241011,10:00,DaVinci,Pool,herring,0.5,2,3.8,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_07,PvCF_D307,20241011,10:00,DaVinci,Pool,prawn,0.15,0.6,3.8,0.1578947368,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_07,PvCF_D307,20241011,10:00,DaVinci,Pool,salmon_2,0.1,0.2,3.8,0.05263157895,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_07,PvCF_D307,20241011,10:00,DaVinci,Pool,squid,0.05,0.2,3.8,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_07,PvCF_D307,20241011,10:00,Pym,Pool,capelin,0.2,0.72,3.42,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_07,PvCF_D307,20241011,10:00,Pym,Pool,hake,0,0,3.42,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_07,PvCF_D307,20241011,10:00,Pym,Pool,herring,0.5,1.8,3.42,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_07,PvCF_D307,20241011,10:00,Pym,Pool,prawn,0.15,0.36,3.42,0.1052631579,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_07,PvCF_D307,20241011,10:00,Pym,Pool,salmon_2,0.1,0.36,3.42,0.1052631579,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_07,PvCF_D307,20241011,10:00,Pym,Pool,squid,0.05,0.18,3.42,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_08,PvCF_D308,20241012,11:00,DaVinci,Pool,capelin,0.2,0.8,3.8,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_08,PvCF_D308,20241012,11:00,DaVinci,Pool,hake,0,0,3.8,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_08,PvCF_D308,20241012,11:00,DaVinci,Pool,herring,0.5,2,3.8,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_08,PvCF_D308,20241012,11:00,DaVinci,Pool,prawn,0.15,0.6,3.8,0.1578947368,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_08,PvCF_D308,20241012,11:00,DaVinci,Pool,salmon_2,0.1,0.2,3.8,0.05263157895,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_08,PvCF_D308,20241012,11:00,DaVinci,Pool,squid,0.05,0.2,3.8,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_08,PvCF_D308,20241012,11:00,Pym,Pool,capelin,0.2,0.72,3.42,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_08,PvCF_D308,20241012,11:00,Pym,Pool,hake,0,0,3.42,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_08,PvCF_D308,20241012,11:00,Pym,Pool,herring,0.5,1.8,3.42,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_08,PvCF_D308,20241012,11:00,Pym,Pool,prawn,0.15,0.36,3.42,0.1052631579,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_08,PvCF_D308,20241012,11:00,Pym,Pool,salmon_2,0.1,0.36,3.42,0.1052631579,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_08,PvCF_D308,20241012,11:00,Pym,Pool,squid,0.05,0.18,3.42,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_09,PvCF_D309,20241012,11:30,DaVinci,Pool,capelin,0.2,0.8,3.8,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_09,PvCF_D309,20241012,11:30,DaVinci,Pool,hake,0,0,3.8,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_09,PvCF_D309,20241012,11:30,DaVinci,Pool,herring,0.5,2,3.8,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_09,PvCF_D309,20241012,11:30,DaVinci,Pool,prawn,0.15,0.6,3.8,0.1578947368,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_09,PvCF_D309,20241012,11:30,DaVinci,Pool,salmon_2,0.1,0.2,3.8,0.05263157895,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_09,PvCF_D309,20241012,11:30,DaVinci,Pool,squid,0.05,0.2,3.8,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_09,PvCF_D309,20241012,11:30,Pym,Pool,capelin,0.2,0.72,3.42,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_09,PvCF_D309,20241012,11:30,Pym,Pool,hake,0,0,3.42,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_09,PvCF_D309,20241012,11:30,Pym,Pool,herring,0.5,1.8,3.42,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_09,PvCF_D309,20241012,11:30,Pym,Pool,prawn,0.15,0.36,3.42,0.1052631579,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_09,PvCF_D309,20241012,11:30,Pym,Pool,salmon_2,0.1,0.36,3.42,0.1052631579,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_09,PvCF_D309,20241012,11:30,Pym,Pool,squid,0.05,0.18,3.42,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_10,PvCF_D310,20241013,11:30,DaVinci,Pool,capelin,0.2,0.8,3.8,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_10,PvCF_D310,20241013,11:30,DaVinci,Pool,hake,0,0,3.8,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_10,PvCF_D310,20241013,11:30,DaVinci,Pool,herring,0.5,2,3.8,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_10,PvCF_D310,20241013,11:30,DaVinci,Pool,prawn,0.15,0.6,3.8,0.1578947368,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_10,PvCF_D310,20241013,11:30,DaVinci,Pool,salmon_2,0.1,0.2,3.8,0.05263157895,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_10,PvCF_D310,20241013,11:30,DaVinci,Pool,squid,0.05,0.2,3.8,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_10,PvCF_D310,20241013,11:30,Pym,Pool,capelin,0.2,0.72,3.42,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_10,PvCF_D310,20241013,11:30,Pym,Pool,hake,0,0,3.42,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_10,PvCF_D310,20241013,11:30,Pym,Pool,herring,0.5,1.8,3.42,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_10,PvCF_D310,20241013,11:30,Pym,Pool,prawn,0.15,0.36,3.42,0.1052631579,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_10,PvCF_D310,20241013,11:30,Pym,Pool,salmon_2,0.1,0.36,3.42,0.1052631579,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_10,PvCF_D310,20241013,11:30,Pym,Pool,squid,0.05,0.18,3.42,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_11,PvCF_D311,20241013,11:30,DaVinci,Pool,capelin,0.2,0.8,3.8,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_11,PvCF_D311,20241013,11:30,DaVinci,Pool,hake,0,0,3.8,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_11,PvCF_D311,20241013,11:30,DaVinci,Pool,herring,0.5,2,3.8,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_11,PvCF_D311,20241013,11:30,DaVinci,Pool,prawn,0.15,0.6,3.8,0.1578947368,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_11,PvCF_D311,20241013,11:30,DaVinci,Pool,salmon_2,0.1,0.2,3.8,0.05263157895,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_11,PvCF_D311,20241013,11:30,DaVinci,Pool,squid,0.05,0.2,3.8,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_11,PvCF_D311,20241013,11:30,Pym,Pool,capelin,0.2,0.72,3.42,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_11,PvCF_D311,20241013,11:30,Pym,Pool,hake,0,0,3.42,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_11,PvCF_D311,20241013,11:30,Pym,Pool,herring,0.5,1.8,3.42,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_11,PvCF_D311,20241013,11:30,Pym,Pool,prawn,0.15,0.36,3.42,0.1052631579,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_11,PvCF_D311,20241013,11:30,Pym,Pool,salmon_2,0.1,0.36,3.42,0.1052631579,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_11,PvCF_D311,20241013,11:30,Pym,Pool,squid,0.05,0.18,3.42,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_12,PvCF_D312,20241013,11:30,DaVinci,Pool,capelin,0.2,0.8,3.8,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_12,PvCF_D312,20241013,11:30,DaVinci,Pool,hake,0,0,3.8,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_12,PvCF_D312,20241013,11:30,DaVinci,Pool,herring,0.5,2,3.8,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_12,PvCF_D312,20241013,11:30,DaVinci,Pool,prawn,0.15,0.6,3.8,0.1578947368,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_12,PvCF_D312,20241013,11:30,DaVinci,Pool,salmon_2,0.1,0.2,3.8,0.05263157895,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_12,PvCF_D312,20241013,11:30,DaVinci,Pool,squid,0.05,0.2,3.8,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_12,PvCF_D312,20241013,11:30,Pym,Pool,capelin,0.2,0.72,3.42,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_12,PvCF_D312,20241013,11:30,Pym,Pool,hake,0,0,3.42,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_12,PvCF_D312,20241013,11:30,Pym,Pool,herring,0.5,1.8,3.42,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_12,PvCF_D312,20241013,11:30,Pym,Pool,prawn,0.15,0.36,3.42,0.1052631579,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_12,PvCF_D312,20241013,11:30,Pym,Pool,salmon_2,0.1,0.36,3.42,0.1052631579,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_12,PvCF_D312,20241013,11:30,Pym,Pool,squid,0.05,0.18,3.42,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_13,PvCF_D313,20241013,11:35,DaVinci,Pool,capelin,0.2,0.8,3.8,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_13,PvCF_D313,20241013,11:35,DaVinci,Pool,hake,0,0,3.8,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_13,PvCF_D313,20241013,11:35,DaVinci,Pool,herring,0.5,2,3.8,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_13,PvCF_D313,20241013,11:35,DaVinci,Pool,prawn,0.15,0.6,3.8,0.1578947368,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_13,PvCF_D313,20241013,11:35,DaVinci,Pool,salmon_2,0.1,0.2,3.8,0.05263157895,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_13,PvCF_D313,20241013,11:35,DaVinci,Pool,squid,0.05,0.2,3.8,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_13,PvCF_D313,20241013,11:35,Pym,Pool,capelin,0.2,0.72,3.42,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_13,PvCF_D313,20241013,11:35,Pym,Pool,hake,0,0,3.42,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_13,PvCF_D313,20241013,11:35,Pym,Pool,herring,0.5,1.8,3.42,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_13,PvCF_D313,20241013,11:35,Pym,Pool,prawn,0.15,0.36,3.42,0.1052631579,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_13,PvCF_D313,20241013,11:35,Pym,Pool,salmon_2,0.1,0.36,3.42,0.1052631579,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_13,PvCF_D313,20241013,11:35,Pym,Pool,squid,0.05,0.18,3.42,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_14,PvCF_D314,20241014,10:00,DaVinci,Pool,capelin,0.2,0.8,3.8,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_14,PvCF_D314,20241014,10:00,DaVinci,Pool,hake,0,0,3.8,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_14,PvCF_D314,20241014,10:00,DaVinci,Pool,herring,0.5,2,3.8,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_14,PvCF_D314,20241014,10:00,DaVinci,Pool,prawn,0.15,0.6,3.8,0.1578947368,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_14,PvCF_D314,20241014,10:00,DaVinci,Pool,salmon_2,0.1,0.2,3.8,0.05263157895,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_14,PvCF_D314,20241014,10:00,DaVinci,Pool,squid,0.05,0.2,3.8,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_14,PvCF_D314,20241014,10:00,Pym,Pool,capelin,0.2,0.72,3.42,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_14,PvCF_D314,20241014,10:00,Pym,Pool,hake,0,0,3.42,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_14,PvCF_D314,20241014,10:00,Pym,Pool,herring,0.5,1.8,3.42,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_14,PvCF_D314,20241014,10:00,Pym,Pool,prawn,0.15,0.36,3.42,0.1052631579,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_14,PvCF_D314,20241014,10:00,Pym,Pool,salmon_2,0.1,0.36,3.42,0.1052631579,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_14,PvCF_D314,20241014,10:00,Pym,Pool,squid,0.05,0.18,3.42,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_15,PvCF_D315,20241015,9:26,DaVinci,Pool,capelin,0.2,0.8,3.8,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_15,PvCF_D315,20241015,9:26,DaVinci,Pool,hake,0,0,3.8,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_15,PvCF_D315,20241015,9:26,DaVinci,Pool,herring,0.5,2,3.8,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_15,PvCF_D315,20241015,9:26,DaVinci,Pool,prawn,0.15,0.6,3.8,0.1578947368,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_15,PvCF_D315,20241015,9:26,DaVinci,Pool,salmon_2,0.1,0.2,3.8,0.05263157895,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_15,PvCF_D315,20241015,9:26,DaVinci,Pool,squid,0.05,0.2,3.8,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D3_15,PvCF_D315,20241015,9:26,Pym,Pool,capelin,0.2,0.72,3.42,0.2105263158,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D3_15,PvCF_D315,20241015,9:26,Pym,Pool,hake,0,0,3.42,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D3_15,PvCF_D315,20241015,9:26,Pym,Pool,herring,0.5,1.8,3.42,0.5263157895,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D3_15,PvCF_D315,20241015,9:26,Pym,Pool,prawn,0.15,0.36,3.42,0.1052631579,Penaeus monodon,NA,Penaeus monodon
+PvCF_D3_15,PvCF_D315,20241015,9:26,Pym,Pool,salmon_2,0.1,0.36,3.42,0.1052631579,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D3_15,PvCF_D315,20241015,9:26,Pym,Pool,squid,0.05,0.18,3.42,0.05263157895,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_01,PvCF_D401,20241028,12:45,DaVinci,Pool,capelin,0.2,0.96,4.8,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_01,PvCF_D401,20241028,12:45,DaVinci,Pool,hake,0,0,4.8,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_01,PvCF_D401,20241028,12:45,DaVinci,Pool,herring,0.2,0.96,4.8,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_01,PvCF_D401,20241028,12:45,DaVinci,Pool,prawn,0.2,0.96,4.8,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_01,PvCF_D401,20241028,12:45,DaVinci,Pool,salmon_2,0.2,0.96,4.8,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_01,PvCF_D401,20241028,12:45,DaVinci,Pool,squid,0.2,0.96,4.8,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_01,PvCF_D401,20241028,12:45,Pym,Pool,capelin,0.2,0.6,3,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_01,PvCF_D401,20241028,12:45,Pym,Pool,hake,0,0,3,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_01,PvCF_D401,20241028,12:45,Pym,Pool,herring,0.2,0.6,3,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_01,PvCF_D401,20241028,12:45,Pym,Pool,prawn,0.2,0.6,3,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_01,PvCF_D401,20241028,12:45,Pym,Pool,salmon_2,0.2,0.6,3,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_01,PvCF_D401,20241028,12:45,Pym,Pool,squid,0.2,0.6,3,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_02,PvCF_D402,20241029,10:05,DaVinci,Pool,capelin,0.2,0.96,4.8,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_02,PvCF_D402,20241029,10:05,DaVinci,Pool,hake,0,0,4.8,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_02,PvCF_D402,20241029,10:05,DaVinci,Pool,herring,0.2,0.96,4.8,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_02,PvCF_D402,20241029,10:05,DaVinci,Pool,prawn,0.2,0.96,4.8,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_02,PvCF_D402,20241029,10:05,DaVinci,Pool,salmon_2,0.2,0.96,4.8,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_02,PvCF_D402,20241029,10:05,DaVinci,Pool,squid,0.2,0.96,4.8,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_02,PvCF_D402,20241029,10:05,Pym,Pool,capelin,0.2,0.6,3,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_02,PvCF_D402,20241029,10:05,Pym,Pool,hake,0,0,3,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_02,PvCF_D402,20241029,10:05,Pym,Pool,herring,0.2,0.6,3,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_02,PvCF_D402,20241029,10:05,Pym,Pool,prawn,0.2,0.6,3,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_02,PvCF_D402,20241029,10:05,Pym,Pool,salmon_2,0.2,0.6,3,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_02,PvCF_D402,20241029,10:05,Pym,Pool,squid,0.2,0.6,3,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_03,PvCF_D403,20241029,14:12,DaVinci,Pool,capelin,0.2,0.96,4.8,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_03,PvCF_D403,20241029,14:12,DaVinci,Pool,hake,0,0,4.8,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_03,PvCF_D403,20241029,14:12,DaVinci,Pool,herring,0.2,0.96,4.8,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_03,PvCF_D403,20241029,14:12,DaVinci,Pool,prawn,0.2,0.96,4.8,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_03,PvCF_D403,20241029,14:12,DaVinci,Pool,salmon_2,0.2,0.96,4.8,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_03,PvCF_D403,20241029,14:12,DaVinci,Pool,squid,0.2,0.96,4.8,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_03,PvCF_D403,20241029,14:12,Pym,Pool,capelin,0.2,0.6,3,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_03,PvCF_D403,20241029,14:12,Pym,Pool,hake,0,0,3,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_03,PvCF_D403,20241029,14:12,Pym,Pool,herring,0.2,0.6,3,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_03,PvCF_D403,20241029,14:12,Pym,Pool,prawn,0.2,0.6,3,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_03,PvCF_D403,20241029,14:12,Pym,Pool,salmon_2,0.2,0.6,3,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_03,PvCF_D403,20241029,14:12,Pym,Pool,squid,0.2,0.6,3,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_04,PvCF_D404,20241030,9:00,DaVinci,Pool,capelin,0.2,0.96,4.8,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_04,PvCF_D404,20241030,9:00,DaVinci,Pool,hake,0,0,4.8,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_04,PvCF_D404,20241030,9:00,DaVinci,Pool,herring,0.2,0.96,4.8,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_04,PvCF_D404,20241030,9:00,DaVinci,Pool,prawn,0.2,0.96,4.8,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_04,PvCF_D404,20241030,9:00,DaVinci,Pool,salmon_2,0.2,0.96,4.8,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_04,PvCF_D404,20241030,9:00,DaVinci,Pool,squid,0.2,0.96,4.8,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_04,PvCF_D404,20241030,9:00,Pym,Pool,capelin,0.2,0.6,3,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_04,PvCF_D404,20241030,9:00,Pym,Pool,hake,0,0,3,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_04,PvCF_D404,20241030,9:00,Pym,Pool,herring,0.2,0.6,3,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_04,PvCF_D404,20241030,9:00,Pym,Pool,prawn,0.2,0.6,3,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_04,PvCF_D404,20241030,9:00,Pym,Pool,salmon_2,0.2,0.6,3,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_04,PvCF_D404,20241030,9:00,Pym,Pool,squid,0.2,0.6,3,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_05,PvCF_D405,20241030,9:00,DaVinci,Pool,capelin,0.2,0.96,4.8,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_05,PvCF_D405,20241030,9:00,DaVinci,Pool,hake,0,0,4.8,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_05,PvCF_D405,20241030,9:00,DaVinci,Pool,herring,0.2,0.96,4.8,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_05,PvCF_D405,20241030,9:00,DaVinci,Pool,prawn,0.2,0.96,4.8,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_05,PvCF_D405,20241030,9:00,DaVinci,Pool,salmon_2,0.2,0.96,4.8,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_05,PvCF_D405,20241030,9:00,DaVinci,Pool,squid,0.2,0.96,4.8,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_05,PvCF_D405,20241030,9:00,Pym,Pool,capelin,0.2,0.6,3,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_05,PvCF_D405,20241030,9:00,Pym,Pool,hake,0,0,3,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_05,PvCF_D405,20241030,9:00,Pym,Pool,herring,0.2,0.6,3,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_05,PvCF_D405,20241030,9:00,Pym,Pool,prawn,0.2,0.6,3,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_05,PvCF_D405,20241030,9:00,Pym,Pool,salmon_2,0.2,0.6,3,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_05,PvCF_D405,20241030,9:00,Pym,Pool,squid,0.2,0.6,3,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_06,PvCF_D406,20241031,9:30,DaVinci,Pool,capelin,0.2,0.96,4.8,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_06,PvCF_D406,20241031,9:30,DaVinci,Pool,hake,0,0,4.8,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_06,PvCF_D406,20241031,9:30,DaVinci,Pool,herring,0.2,0.96,4.8,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_06,PvCF_D406,20241031,9:30,DaVinci,Pool,prawn,0.2,0.96,4.8,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_06,PvCF_D406,20241031,9:30,DaVinci,Pool,salmon_2,0.2,0.96,4.8,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_06,PvCF_D406,20241031,9:30,DaVinci,Pool,squid,0.2,0.96,4.8,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_06,PvCF_D406,20241031,9:30,Pym,Pool,capelin,0.2,0.6,3,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_06,PvCF_D406,20241031,9:30,Pym,Pool,hake,0,0,3,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_06,PvCF_D406,20241031,9:30,Pym,Pool,herring,0.2,0.6,3,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_06,PvCF_D406,20241031,9:30,Pym,Pool,prawn,0.2,0.6,3,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_06,PvCF_D406,20241031,9:30,Pym,Pool,salmon_2,0.2,0.6,3,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_06,PvCF_D406,20241031,9:30,Pym,Pool,squid,0.2,0.6,3,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_07,PvCF_D407,20241031,9:30,DaVinci,Pool,capelin,0.2,0.96,4.8,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_07,PvCF_D407,20241031,9:30,DaVinci,Pool,hake,0,0,4.8,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_07,PvCF_D407,20241031,9:30,DaVinci,Pool,herring,0.2,0.96,4.8,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_07,PvCF_D407,20241031,9:30,DaVinci,Pool,prawn,0.2,0.96,4.8,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_07,PvCF_D407,20241031,9:30,DaVinci,Pool,salmon_2,0.2,0.96,4.8,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_07,PvCF_D407,20241031,9:30,DaVinci,Pool,squid,0.2,0.96,4.8,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_07,PvCF_D407,20241031,9:30,Pym,Pool,capelin,0.2,0.6,3,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_07,PvCF_D407,20241031,9:30,Pym,Pool,hake,0,0,3,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_07,PvCF_D407,20241031,9:30,Pym,Pool,herring,0.2,0.6,3,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_07,PvCF_D407,20241031,9:30,Pym,Pool,prawn,0.2,0.6,3,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_07,PvCF_D407,20241031,9:30,Pym,Pool,salmon_2,0.2,0.6,3,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_07,PvCF_D407,20241031,9:30,Pym,Pool,squid,0.2,0.6,3,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_08,PvCF_D408,20241101,14:00,DaVinci,Pool,capelin,0.2,0.96,4.8,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_08,PvCF_D408,20241101,14:00,DaVinci,Pool,hake,0,0,4.8,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_08,PvCF_D408,20241101,14:00,DaVinci,Pool,herring,0.2,0.96,4.8,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_08,PvCF_D408,20241101,14:00,DaVinci,Pool,prawn,0.2,0.96,4.8,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_08,PvCF_D408,20241101,14:00,DaVinci,Pool,salmon_2,0.2,0.96,4.8,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_08,PvCF_D408,20241101,14:00,DaVinci,Pool,squid,0.2,0.96,4.8,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_08,PvCF_D408,20241101,14:00,Pym,Pool,capelin,0.2,0.6,3,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_08,PvCF_D408,20241101,14:00,Pym,Pool,hake,0,0,3,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_08,PvCF_D408,20241101,14:00,Pym,Pool,herring,0.2,0.6,3,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_08,PvCF_D408,20241101,14:00,Pym,Pool,prawn,0.2,0.6,3,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_08,PvCF_D408,20241101,14:00,Pym,Pool,salmon_2,0.2,0.6,3,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_08,PvCF_D408,20241101,14:00,Pym,Pool,squid,0.2,0.6,3,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_09,PvCF_D409,20241101,14:00,DaVinci,Pool,capelin,0.2,0.96,4.8,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_09,PvCF_D409,20241101,14:00,DaVinci,Pool,hake,0,0,4.8,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_09,PvCF_D409,20241101,14:00,DaVinci,Pool,herring,0.2,0.96,4.8,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_09,PvCF_D409,20241101,14:00,DaVinci,Pool,prawn,0.2,0.96,4.8,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_09,PvCF_D409,20241101,14:00,DaVinci,Pool,salmon_2,0.2,0.96,4.8,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_09,PvCF_D409,20241101,14:00,DaVinci,Pool,squid,0.2,0.96,4.8,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_09,PvCF_D409,20241101,14:00,Pym,Pool,capelin,0.2,0.6,3,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_09,PvCF_D409,20241101,14:00,Pym,Pool,hake,0,0,3,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_09,PvCF_D409,20241101,14:00,Pym,Pool,herring,0.2,0.6,3,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_09,PvCF_D409,20241101,14:00,Pym,Pool,prawn,0.2,0.6,3,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_09,PvCF_D409,20241101,14:00,Pym,Pool,salmon_2,0.2,0.6,3,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_09,PvCF_D409,20241101,14:00,Pym,Pool,squid,0.2,0.6,3,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_10,PvCF_D410,20241102,11:00,DaVinci,Pool,capelin,0.2,0.84,4.2,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_10,PvCF_D410,20241102,11:00,DaVinci,Pool,hake,0,0,4.2,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_10,PvCF_D410,20241102,11:00,DaVinci,Pool,herring,0.2,0.84,4.2,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_10,PvCF_D410,20241102,11:00,DaVinci,Pool,prawn,0.2,0.84,4.2,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_10,PvCF_D410,20241102,11:00,DaVinci,Pool,salmon_2,0.2,0.84,4.2,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_10,PvCF_D410,20241102,11:00,DaVinci,Pool,squid,0.2,0.84,4.2,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_10,PvCF_D410,20241102,11:00,Pym,Pool,capelin,0.2,0.52,2.6,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_10,PvCF_D410,20241102,11:00,Pym,Pool,hake,0,0,2.6,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_10,PvCF_D410,20241102,11:00,Pym,Pool,herring,0.2,0.52,2.6,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_10,PvCF_D410,20241102,11:00,Pym,Pool,prawn,0.2,0.52,2.6,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_10,PvCF_D410,20241102,11:00,Pym,Pool,salmon_2,0.2,0.52,2.6,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_10,PvCF_D410,20241102,11:00,Pym,Pool,squid,0.2,0.52,2.6,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_11,PvCF_D411,20241102,11:00,DaVinci,Pool,capelin,0.2,0.84,4.2,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_11,PvCF_D411,20241102,11:00,DaVinci,Pool,hake,0,0,4.2,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_11,PvCF_D411,20241102,11:00,DaVinci,Pool,herring,0.2,0.84,4.2,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_11,PvCF_D411,20241102,11:00,DaVinci,Pool,prawn,0.2,0.84,4.2,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_11,PvCF_D411,20241102,11:00,DaVinci,Pool,salmon_2,0.2,0.84,4.2,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_11,PvCF_D411,20241102,11:00,DaVinci,Pool,squid,0.2,0.84,4.2,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_11,PvCF_D411,20241102,11:00,Pym,Pool,capelin,0.2,0.52,2.6,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_11,PvCF_D411,20241102,11:00,Pym,Pool,hake,0,0,2.6,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_11,PvCF_D411,20241102,11:00,Pym,Pool,herring,0.2,0.52,2.6,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_11,PvCF_D411,20241102,11:00,Pym,Pool,prawn,0.2,0.52,2.6,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_11,PvCF_D411,20241102,11:00,Pym,Pool,salmon_2,0.2,0.52,2.6,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_11,PvCF_D411,20241102,11:00,Pym,Pool,squid,0.2,0.52,2.6,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_12,PvCF_D412,20241103,8:45,DaVinci,Pool,capelin,0.2,0.84,4.2,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_12,PvCF_D412,20241103,8:45,DaVinci,Pool,hake,0,0,4.2,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_12,PvCF_D412,20241103,8:45,DaVinci,Pool,herring,0.2,0.84,4.2,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_12,PvCF_D412,20241103,8:45,DaVinci,Pool,prawn,0.2,0.84,4.2,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_12,PvCF_D412,20241103,8:45,DaVinci,Pool,salmon_2,0.2,0.84,4.2,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_12,PvCF_D412,20241103,8:45,DaVinci,Pool,squid,0.2,0.84,4.2,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_12,PvCF_D412,20241103,8:45,Pym,Pool,capelin,0.2,0.52,2.6,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_12,PvCF_D412,20241103,8:45,Pym,Pool,hake,0,0,2.6,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_12,PvCF_D412,20241103,8:45,Pym,Pool,herring,0.2,0.52,2.6,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_12,PvCF_D412,20241103,8:45,Pym,Pool,prawn,0.2,0.52,2.6,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_12,PvCF_D412,20241103,8:45,Pym,Pool,salmon_2,0.2,0.52,2.6,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_12,PvCF_D412,20241103,8:45,Pym,Pool,squid,0.2,0.52,2.6,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_13,PvCF_D413,20241103,8:45,DaVinci,Pool,capelin,0.2,0.84,4.2,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_13,PvCF_D413,20241103,8:45,DaVinci,Pool,hake,0,0,4.2,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_13,PvCF_D413,20241103,8:45,DaVinci,Pool,herring,0.2,0.84,4.2,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_13,PvCF_D413,20241103,8:45,DaVinci,Pool,prawn,0.2,0.84,4.2,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_13,PvCF_D413,20241103,8:45,DaVinci,Pool,salmon_2,0.2,0.84,4.2,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_13,PvCF_D413,20241103,8:45,DaVinci,Pool,squid,0.2,0.84,4.2,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D4_13,PvCF_D413,20241103,8:45,Pym,Pool,capelin,0.2,0.52,2.6,0.2,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D4_13,PvCF_D413,20241103,8:45,Pym,Pool,hake,0,0,2.6,0,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D4_13,PvCF_D413,20241103,8:45,Pym,Pool,herring,0.2,0.52,2.6,0.2,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D4_13,PvCF_D413,20241103,8:45,Pym,Pool,prawn,0.2,0.52,2.6,0.2,Penaeus monodon,NA,Penaeus monodon
+PvCF_D4_13,PvCF_D413,20241103,8:45,Pym,Pool,salmon_2,0.2,0.52,2.6,0.2,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D4_13,PvCF_D413,20241103,8:45,Pym,Pool,squid,0.2,0.52,2.6,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_01,PvCF_D501,20241126,12:10,Jessica,Deck,capelin,0,0,3.91,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_01,PvCF_D501,20241126,12:10,Jessica,Deck,hake,0.4,1.56,3.91,0.3989769821,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_01,PvCF_D501,20241126,12:10,Jessica,Deck,herring,0.3,1.17,3.91,0.2992327366,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_01,PvCF_D501,20241126,12:10,Jessica,Deck,prawn,0.1,0.39,3.91,0.09974424552,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_01,PvCF_D501,20241126,12:10,Jessica,Deck,salmon_2,0.05,0.2,3.91,0.05115089514,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_01,PvCF_D501,20241126,12:10,Jessica,Deck,squid,0.15,0.59,3.91,0.1508951407,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_01,PvCF_D501,20241126,12:10,Pym,Deck,capelin,0,0,3.11,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_01,PvCF_D501,20241126,12:10,Pym,Deck,hake,0.4,1.24,3.11,0.3987138264,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_01,PvCF_D501,20241126,12:10,Pym,Deck,herring,0.3,0.93,3.11,0.2990353698,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_01,PvCF_D501,20241126,12:10,Pym,Deck,prawn,0.1,0.31,3.11,0.09967845659,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_01,PvCF_D501,20241126,12:10,Pym,Deck,salmon_2,0.05,0.16,3.11,0.05144694534,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_01,PvCF_D501,20241126,12:10,Pym,Deck,squid,0.15,0.47,3.11,0.1511254019,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_02,PvCF_D502,20241127,9:55,Jessica,Deck,capelin,0,0,3.91,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_02,PvCF_D502,20241127,9:55,Jessica,Deck,hake,0.4,1.56,3.91,0.3989769821,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_02,PvCF_D502,20241127,9:55,Jessica,Deck,herring,0.3,1.17,3.91,0.2992327366,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_02,PvCF_D502,20241127,9:55,Jessica,Deck,prawn,0.1,0.39,3.91,0.09974424552,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_02,PvCF_D502,20241127,9:55,Jessica,Deck,salmon_2,0.05,0.2,3.91,0.05115089514,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_02,PvCF_D502,20241127,9:55,Jessica,Deck,squid,0.15,0.59,3.91,0.1508951407,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_02,PvCF_D502,20241127,9:55,Pym,Deck,capelin,0,0,3.11,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_02,PvCF_D502,20241127,9:55,Pym,Deck,hake,0.4,1.24,3.11,0.3987138264,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_02,PvCF_D502,20241127,9:55,Pym,Deck,herring,0.3,0.93,3.11,0.2990353698,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_02,PvCF_D502,20241127,9:55,Pym,Deck,prawn,0.1,0.31,3.11,0.09967845659,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_02,PvCF_D502,20241127,9:55,Pym,Deck,salmon_2,0.05,0.16,3.11,0.05144694534,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_02,PvCF_D502,20241127,9:55,Pym,Deck,squid,0.15,0.47,3.11,0.1511254019,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_03,PvCF_D503,20241127,12:15,Jessica,Pool,capelin,0,0,3.91,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_03,PvCF_D503,20241127,12:15,Jessica,Pool,hake,0.4,1.56,3.91,0.3989769821,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_03,PvCF_D503,20241127,12:15,Jessica,Pool,herring,0.3,1.17,3.91,0.2992327366,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_03,PvCF_D503,20241127,12:15,Jessica,Pool,prawn,0.1,0.39,3.91,0.09974424552,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_03,PvCF_D503,20241127,12:15,Jessica,Pool,salmon_2,0.05,0.2,3.91,0.05115089514,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_03,PvCF_D503,20241127,12:15,Jessica,Pool,squid,0.15,0.59,3.91,0.1508951407,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_03,PvCF_D503,20241127,12:15,Pym,Pool,capelin,0,0,3.11,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_03,PvCF_D503,20241127,12:15,Pym,Pool,hake,0.4,1.24,3.11,0.3987138264,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_03,PvCF_D503,20241127,12:15,Pym,Pool,herring,0.3,0.93,3.11,0.2990353698,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_03,PvCF_D503,20241127,12:15,Pym,Pool,prawn,0.1,0.31,3.11,0.09967845659,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_03,PvCF_D503,20241127,12:15,Pym,Pool,salmon_2,0.05,0.16,3.11,0.05144694534,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_03,PvCF_D503,20241127,12:15,Pym,Pool,squid,0.15,0.47,3.11,0.1511254019,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_04,PvCF_D504,20241127,14:00,Jessica,Deck,capelin,0,0,3.91,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_04,PvCF_D504,20241127,14:00,Jessica,Deck,hake,0.4,1.56,3.91,0.3989769821,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_04,PvCF_D504,20241127,14:00,Jessica,Deck,herring,0.3,1.17,3.91,0.2992327366,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_04,PvCF_D504,20241127,14:00,Jessica,Deck,prawn,0.1,0.39,3.91,0.09974424552,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_04,PvCF_D504,20241127,14:00,Jessica,Deck,salmon_2,0.05,0.2,3.91,0.05115089514,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_04,PvCF_D504,20241127,14:00,Jessica,Deck,squid,0.15,0.59,3.91,0.1508951407,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_04,PvCF_D504,20241127,14:00,Pym,Deck,capelin,0,0,3.11,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_04,PvCF_D504,20241127,14:00,Pym,Deck,hake,0.4,1.24,3.11,0.3987138264,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_04,PvCF_D504,20241127,14:00,Pym,Deck,herring,0.3,0.93,3.11,0.2990353698,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_04,PvCF_D504,20241127,14:00,Pym,Deck,prawn,0.1,0.31,3.11,0.09967845659,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_04,PvCF_D504,20241127,14:00,Pym,Deck,salmon_2,0.05,0.16,3.11,0.05144694534,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_04,PvCF_D504,20241127,14:00,Pym,Deck,squid,0.15,0.47,3.11,0.1511254019,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_05,PvCF_D505,20241128,9:15,Jessica,Deck,capelin,0,0,3.91,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_05,PvCF_D505,20241128,9:15,Jessica,Deck,hake,0.4,1.56,3.91,0.3989769821,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_05,PvCF_D505,20241128,9:15,Jessica,Deck,herring,0.3,1.17,3.91,0.2992327366,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_05,PvCF_D505,20241128,9:15,Jessica,Deck,prawn,0.1,0.39,3.91,0.09974424552,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_05,PvCF_D505,20241128,9:15,Jessica,Deck,salmon_2,0.05,0.2,3.91,0.05115089514,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_05,PvCF_D505,20241128,9:15,Jessica,Deck,squid,0.15,0.59,3.91,0.1508951407,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_05,PvCF_D505,20241128,9:15,Pym,Deck,capelin,0,0,3.11,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_05,PvCF_D505,20241128,9:15,Pym,Deck,hake,0.4,1.24,3.11,0.3987138264,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_05,PvCF_D505,20241128,9:15,Pym,Deck,herring,0.3,0.93,3.11,0.2990353698,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_05,PvCF_D505,20241128,9:15,Pym,Deck,prawn,0.1,0.31,3.11,0.09967845659,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_05,PvCF_D505,20241128,9:15,Pym,Deck,salmon_2,0.05,0.16,3.11,0.05144694534,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_05,PvCF_D505,20241128,9:15,Pym,Deck,squid,0.15,0.47,3.11,0.1511254019,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_06,PvCF_D506,20241128,12:00,Jessica,Pool,capelin,0,0,3.91,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_06,PvCF_D506,20241128,12:00,Jessica,Pool,hake,0.4,1.56,3.91,0.3989769821,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_06,PvCF_D506,20241128,12:00,Jessica,Pool,herring,0.3,1.17,3.91,0.2992327366,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_06,PvCF_D506,20241128,12:00,Jessica,Pool,prawn,0.1,0.39,3.91,0.09974424552,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_06,PvCF_D506,20241128,12:00,Jessica,Pool,salmon_2,0.05,0.2,3.91,0.05115089514,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_06,PvCF_D506,20241128,12:00,Jessica,Pool,squid,0.15,0.59,3.91,0.1508951407,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_06,PvCF_D506,20241128,12:00,Pym,Pool,capelin,0,0,3.11,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_06,PvCF_D506,20241128,12:00,Pym,Pool,hake,0.4,1.24,3.11,0.3987138264,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_06,PvCF_D506,20241128,12:00,Pym,Pool,herring,0.3,0.93,3.11,0.2990353698,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_06,PvCF_D506,20241128,12:00,Pym,Pool,prawn,0.1,0.31,3.11,0.09967845659,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_06,PvCF_D506,20241128,12:00,Pym,Pool,salmon_2,0.05,0.16,3.11,0.05144694534,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_06,PvCF_D506,20241128,12:00,Pym,Pool,squid,0.15,0.47,3.11,0.1511254019,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_07,PvCF_D507,20241128,14:00,Jessica,Deck,capelin,0,0,3.91,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_07,PvCF_D507,20241128,14:00,Jessica,Deck,hake,0.4,1.56,3.91,0.3989769821,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_07,PvCF_D507,20241128,14:00,Jessica,Deck,herring,0.3,1.17,3.91,0.2992327366,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_07,PvCF_D507,20241128,14:00,Jessica,Deck,prawn,0.1,0.39,3.91,0.09974424552,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_07,PvCF_D507,20241128,14:00,Jessica,Deck,salmon_2,0.05,0.2,3.91,0.05115089514,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_07,PvCF_D507,20241128,14:00,Jessica,Deck,squid,0.15,0.59,3.91,0.1508951407,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_07,PvCF_D507,20241128,14:00,Pym,Deck,capelin,0,0,3.11,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_07,PvCF_D507,20241128,14:00,Pym,Deck,hake,0.4,1.24,3.11,0.3987138264,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_07,PvCF_D507,20241128,14:00,Pym,Deck,herring,0.3,0.93,3.11,0.2990353698,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_07,PvCF_D507,20241128,14:00,Pym,Deck,prawn,0.1,0.31,3.11,0.09967845659,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_07,PvCF_D507,20241128,14:00,Pym,Deck,salmon_2,0.05,0.16,3.11,0.05144694534,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_07,PvCF_D507,20241128,14:00,Pym,Deck,squid,0.15,0.47,3.11,0.1511254019,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_08,PvCF_D508,20241129,8:42,Jessica,Deck,capelin,0,0,3.91,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_08,PvCF_D508,20241129,8:42,Jessica,Deck,hake,0.4,1.56,3.91,0.3989769821,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_08,PvCF_D508,20241129,8:42,Jessica,Deck,herring,0.3,1.17,3.91,0.2992327366,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_08,PvCF_D508,20241129,8:42,Jessica,Deck,prawn,0.1,0.39,3.91,0.09974424552,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_08,PvCF_D508,20241129,8:42,Jessica,Deck,salmon_2,0.05,0.2,3.91,0.05115089514,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_08,PvCF_D508,20241129,8:42,Jessica,Deck,squid,0.15,0.59,3.91,0.1508951407,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_08,PvCF_D508,20241129,8:42,Pym,Deck,capelin,0,0,3.11,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_08,PvCF_D508,20241129,8:42,Pym,Deck,hake,0.4,1.24,3.11,0.3987138264,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_08,PvCF_D508,20241129,8:42,Pym,Deck,herring,0.3,0.93,3.11,0.2990353698,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_08,PvCF_D508,20241129,8:42,Pym,Deck,prawn,0.1,0.31,3.11,0.09967845659,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_08,PvCF_D508,20241129,8:42,Pym,Deck,salmon_2,0.05,0.16,3.11,0.05144694534,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_08,PvCF_D508,20241129,8:42,Pym,Deck,squid,0.15,0.47,3.11,0.1511254019,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_09,PvCF_D509,20241129,9:20,Jessica,Deck,capelin,0,0,3.91,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_09,PvCF_D509,20241129,9:20,Jessica,Deck,hake,0.4,1.56,3.91,0.3989769821,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_09,PvCF_D509,20241129,9:20,Jessica,Deck,herring,0.3,1.17,3.91,0.2992327366,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_09,PvCF_D509,20241129,9:20,Jessica,Deck,prawn,0.1,0.39,3.91,0.09974424552,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_09,PvCF_D509,20241129,9:20,Jessica,Deck,salmon_2,0.05,0.2,3.91,0.05115089514,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_09,PvCF_D509,20241129,9:20,Jessica,Deck,squid,0.15,0.59,3.91,0.1508951407,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_09,PvCF_D509,20241129,9:20,Pym,Deck,capelin,0,0,3.11,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_09,PvCF_D509,20241129,9:20,Pym,Deck,hake,0.4,1.24,3.11,0.3987138264,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_09,PvCF_D509,20241129,9:20,Pym,Deck,herring,0.3,0.93,3.11,0.2990353698,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_09,PvCF_D509,20241129,9:20,Pym,Deck,prawn,0.1,0.31,3.11,0.09967845659,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_09,PvCF_D509,20241129,9:20,Pym,Deck,salmon_2,0.05,0.16,3.11,0.05144694534,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_09,PvCF_D509,20241129,9:20,Pym,Deck,squid,0.15,0.47,3.11,0.1511254019,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_10,PvCF_D510,20241130,12:00,Jessica,Pool,capelin,0,0,3.6,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_10,PvCF_D510,20241130,12:00,Jessica,Pool,hake,0.4,1.44,3.6,0.4,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_10,PvCF_D510,20241130,12:00,Jessica,Pool,herring,0.3,1.08,3.6,0.3,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_10,PvCF_D510,20241130,12:00,Jessica,Pool,prawn,0.1,0.36,3.6,0.1,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_10,PvCF_D510,20241130,12:00,Jessica,Pool,salmon_2,0.05,0.18,3.6,0.05,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_10,PvCF_D510,20241130,12:00,Jessica,Pool,squid,0.15,0.54,3.6,0.15,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_10,PvCF_D510,20241130,12:00,Pym,Pool,capelin,0,0,2.8,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_10,PvCF_D510,20241130,12:00,Pym,Pool,hake,0.4,1.12,2.8,0.4,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_10,PvCF_D510,20241130,12:00,Pym,Pool,herring,0.3,0.84,2.8,0.3,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_10,PvCF_D510,20241130,12:00,Pym,Pool,prawn,0.1,0.28,2.8,0.1,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_10,PvCF_D510,20241130,12:00,Pym,Pool,salmon_2,0.05,0.14,2.8,0.05,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_10,PvCF_D510,20241130,12:00,Pym,Pool,squid,0.15,0.42,2.8,0.15,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_11,PvCF_D511,20241130,13:29,Jessica,Deck,capelin,0,0,3.6,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_11,PvCF_D511,20241130,13:29,Jessica,Deck,hake,0.4,1.44,3.6,0.4,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_11,PvCF_D511,20241130,13:29,Jessica,Deck,herring,0.3,1.08,3.6,0.3,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_11,PvCF_D511,20241130,13:29,Jessica,Deck,prawn,0.1,0.36,3.6,0.1,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_11,PvCF_D511,20241130,13:29,Jessica,Deck,salmon_2,0.05,0.18,3.6,0.05,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_11,PvCF_D511,20241130,13:29,Jessica,Deck,squid,0.15,0.54,3.6,0.15,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_11,PvCF_D511,20241130,13:29,Pym,Deck,capelin,0,0,2.8,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_11,PvCF_D511,20241130,13:29,Pym,Deck,hake,0.4,1.12,2.8,0.4,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_11,PvCF_D511,20241130,13:29,Pym,Deck,herring,0.3,0.84,2.8,0.3,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_11,PvCF_D511,20241130,13:29,Pym,Deck,prawn,0.1,0.28,2.8,0.1,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_11,PvCF_D511,20241130,13:29,Pym,Deck,salmon_2,0.05,0.14,2.8,0.05,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_11,PvCF_D511,20241130,13:29,Pym,Deck,squid,0.15,0.42,2.8,0.15,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_12,PvCF_D512,20241201,10:00,Jessica,Deck,capelin,0,0,3.6,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_12,PvCF_D512,20241201,10:00,Jessica,Deck,hake,0.4,1.44,3.6,0.4,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_12,PvCF_D512,20241201,10:00,Jessica,Deck,herring,0.3,1.08,3.6,0.3,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_12,PvCF_D512,20241201,10:00,Jessica,Deck,prawn,0.1,0.36,3.6,0.1,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_12,PvCF_D512,20241201,10:00,Jessica,Deck,salmon_2,0.05,0.18,3.6,0.05,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_12,PvCF_D512,20241201,10:00,Jessica,Deck,squid,0.15,0.54,3.6,0.15,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_12,PvCF_D512,20241201,10:00,Pym,Deck,capelin,0,0,2.8,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_12,PvCF_D512,20241201,10:00,Pym,Deck,hake,0.4,1.12,2.8,0.4,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_12,PvCF_D512,20241201,10:00,Pym,Deck,herring,0.3,0.84,2.8,0.3,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_12,PvCF_D512,20241201,10:00,Pym,Deck,prawn,0.1,0.28,2.8,0.1,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_12,PvCF_D512,20241201,10:00,Pym,Deck,salmon_2,0.05,0.14,2.8,0.05,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_12,PvCF_D512,20241201,10:00,Pym,Deck,squid,0.15,0.42,2.8,0.15,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_13,PvCF_D513,20241201,12:15,Jessica,Pool,capelin,0,0,3.6,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_13,PvCF_D513,20241201,12:15,Jessica,Pool,hake,0.4,1.44,3.6,0.4,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_13,PvCF_D513,20241201,12:15,Jessica,Pool,herring,0.3,1.08,3.6,0.3,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_13,PvCF_D513,20241201,12:15,Jessica,Pool,prawn,0.1,0.36,3.6,0.1,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_13,PvCF_D513,20241201,12:15,Jessica,Pool,salmon_2,0.05,0.18,3.6,0.05,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_13,PvCF_D513,20241201,12:15,Jessica,Pool,squid,0.15,0.54,3.6,0.15,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_13,PvCF_D513,20241201,12:15,Pym,Pool,capelin,0,0,2.8,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_13,PvCF_D513,20241201,12:15,Pym,Pool,hake,0.4,1.12,2.8,0.4,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_13,PvCF_D513,20241201,12:15,Pym,Pool,herring,0.3,0.84,2.8,0.3,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_13,PvCF_D513,20241201,12:15,Pym,Pool,prawn,0.1,0.28,2.8,0.1,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_13,PvCF_D513,20241201,12:15,Pym,Pool,salmon_2,0.05,0.14,2.8,0.05,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_13,PvCF_D513,20241201,12:15,Pym,Pool,squid,0.15,0.42,2.8,0.15,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_14,PvCF_D514,20241202,8:30,Jessica,Deck,capelin,0,0,3.6,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_14,PvCF_D514,20241202,8:30,Jessica,Deck,hake,0.4,1.44,3.6,0.4,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_14,PvCF_D514,20241202,8:30,Jessica,Deck,herring,0.3,1.08,3.6,0.3,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_14,PvCF_D514,20241202,8:30,Jessica,Deck,prawn,0.1,0.36,3.6,0.1,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_14,PvCF_D514,20241202,8:30,Jessica,Deck,salmon_2,0.05,0.18,3.6,0.05,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_14,PvCF_D514,20241202,8:30,Jessica,Deck,squid,0.15,0.54,3.6,0.15,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_14,PvCF_D514,20241202,8:30,Pym,Deck,capelin,0,0,2.8,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_14,PvCF_D514,20241202,8:30,Pym,Deck,hake,0.4,1.12,2.8,0.4,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_14,PvCF_D514,20241202,8:30,Pym,Deck,herring,0.3,0.84,2.8,0.3,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_14,PvCF_D514,20241202,8:30,Pym,Deck,prawn,0.1,0.28,2.8,0.1,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_14,PvCF_D514,20241202,8:30,Pym,Deck,salmon_2,0.05,0.14,2.8,0.05,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_14,PvCF_D514,20241202,8:30,Pym,Deck,squid,0.15,0.42,2.8,0.15,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_15,PvCF_D515,20241202,9:30,Jessica,Pool,capelin,0,0,3.6,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_15,PvCF_D515,20241202,9:30,Jessica,Pool,hake,0.4,1.44,3.6,0.4,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_15,PvCF_D515,20241202,9:30,Jessica,Pool,herring,0.3,1.08,3.6,0.3,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_15,PvCF_D515,20241202,9:30,Jessica,Pool,prawn,0.1,0.36,3.6,0.1,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_15,PvCF_D515,20241202,9:30,Jessica,Pool,salmon_2,0.05,0.18,3.6,0.05,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_15,PvCF_D515,20241202,9:30,Jessica,Pool,squid,0.15,0.54,3.6,0.15,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_15,PvCF_D515,20241202,9:30,Pym,Pool,capelin,0,0,2.8,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_15,PvCF_D515,20241202,9:30,Pym,Pool,hake,0.4,1.12,2.8,0.4,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_15,PvCF_D515,20241202,9:30,Pym,Pool,herring,0.3,0.84,2.8,0.3,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_15,PvCF_D515,20241202,9:30,Pym,Pool,prawn,0.1,0.28,2.8,0.1,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_15,PvCF_D515,20241202,9:30,Pym,Pool,salmon_2,0.05,0.14,2.8,0.05,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_15,PvCF_D515,20241202,9:30,Pym,Pool,squid,0.15,0.42,2.8,0.15,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_16,PvCF_D516,20241202,9:30,Jessica,Pool,capelin,0,0,3.6,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_16,PvCF_D516,20241202,9:30,Jessica,Pool,hake,0.4,1.44,3.6,0.4,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_16,PvCF_D516,20241202,9:30,Jessica,Pool,herring,0.3,1.08,3.6,0.3,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_16,PvCF_D516,20241202,9:30,Jessica,Pool,prawn,0.1,0.36,3.6,0.1,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_16,PvCF_D516,20241202,9:30,Jessica,Pool,salmon_2,0.05,0.18,3.6,0.05,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_16,PvCF_D516,20241202,9:30,Jessica,Pool,squid,0.15,0.54,3.6,0.15,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D5_16,PvCF_D516,20241202,9:30,Pym,Pool,capelin,0,0,2.8,0,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D5_16,PvCF_D516,20241202,9:30,Pym,Pool,hake,0.4,1.12,2.8,0.4,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D5_16,PvCF_D516,20241202,9:30,Pym,Pool,herring,0.3,0.84,2.8,0.3,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D5_16,PvCF_D516,20241202,9:30,Pym,Pool,prawn,0.1,0.28,2.8,0.1,Penaeus monodon,NA,Penaeus monodon
+PvCF_D5_16,PvCF_D516,20241202,9:30,Pym,Pool,salmon_2,0.05,0.14,2.8,0.05,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D5_16,PvCF_D516,20241202,9:30,Pym,Pool,squid,0.15,0.42,2.8,0.15,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_01,PvCF_D601,20241210,10:58,Jessica,Pool,capelin,0.1,0.36,3.6,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_01,PvCF_D601,20241210,10:58,Jessica,Pool,hake,0.25,0.9,3.6,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_01,PvCF_D601,20241210,10:58,Jessica,Pool,herring,0.05,0.18,3.6,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_01,PvCF_D601,20241210,10:58,Jessica,Pool,prawn,0,0,3.6,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_01,PvCF_D601,20241210,10:58,Jessica,Pool,salmon_2,0.4,1.44,3.6,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_01,PvCF_D601,20241210,10:58,Jessica,Pool,squid,0.2,0.72,3.6,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_01,PvCF_D601,20241210,10:58,Pym,Pool,capelin,0.1,0.28,2.8,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_01,PvCF_D601,20241210,10:58,Pym,Pool,hake,0.25,0.7,2.8,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_01,PvCF_D601,20241210,10:58,Pym,Pool,herring,0.05,0.14,2.8,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_01,PvCF_D601,20241210,10:58,Pym,Pool,prawn,0,0,2.8,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_01,PvCF_D601,20241210,10:58,Pym,Pool,salmon_2,0.4,1.12,2.8,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_01,PvCF_D601,20241210,10:58,Pym,Pool,squid,0.2,0.56,2.8,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_02,PvCF_D602,20241210,13:13,Jessica,Pool,capelin,0.1,0.36,3.6,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_02,PvCF_D602,20241210,13:13,Jessica,Pool,hake,0.25,0.9,3.6,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_02,PvCF_D602,20241210,13:13,Jessica,Pool,herring,0.05,0.18,3.6,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_02,PvCF_D602,20241210,13:13,Jessica,Pool,prawn,0,0,3.6,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_02,PvCF_D602,20241210,13:13,Jessica,Pool,salmon_2,0.4,1.44,3.6,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_02,PvCF_D602,20241210,13:13,Jessica,Pool,squid,0.2,0.72,3.6,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_02,PvCF_D602,20241210,13:13,Pym,Pool,capelin,0.1,0.28,2.8,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_02,PvCF_D602,20241210,13:13,Pym,Pool,hake,0.25,0.7,2.8,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_02,PvCF_D602,20241210,13:13,Pym,Pool,herring,0.05,0.14,2.8,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_02,PvCF_D602,20241210,13:13,Pym,Pool,prawn,0,0,2.8,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_02,PvCF_D602,20241210,13:13,Pym,Pool,salmon_2,0.4,1.12,2.8,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_02,PvCF_D602,20241210,13:13,Pym,Pool,squid,0.2,0.56,2.8,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_03,PvCF_D603,20241211,9:57,Jessica,Deck,capelin,0.1,0.36,3.6,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_03,PvCF_D603,20241211,9:57,Jessica,Deck,hake,0.25,0.9,3.6,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_03,PvCF_D603,20241211,9:57,Jessica,Deck,herring,0.05,0.18,3.6,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_03,PvCF_D603,20241211,9:57,Jessica,Deck,prawn,0,0,3.6,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_03,PvCF_D603,20241211,9:57,Jessica,Deck,salmon_2,0.4,1.44,3.6,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_03,PvCF_D603,20241211,9:57,Jessica,Deck,squid,0.2,0.72,3.6,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_03,PvCF_D603,20241211,9:57,Pym,Deck,capelin,0.1,0.28,2.8,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_03,PvCF_D603,20241211,9:57,Pym,Deck,hake,0.25,0.7,2.8,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_03,PvCF_D603,20241211,9:57,Pym,Deck,herring,0.05,0.14,2.8,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_03,PvCF_D603,20241211,9:57,Pym,Deck,prawn,0,0,2.8,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_03,PvCF_D603,20241211,9:57,Pym,Deck,salmon_2,0.4,1.12,2.8,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_03,PvCF_D603,20241211,9:57,Pym,Deck,squid,0.2,0.56,2.8,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_04,PvCF_D604,20241211,13:10,Jessica,Pool,capelin,0.1,0.36,3.6,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_04,PvCF_D604,20241211,13:10,Jessica,Pool,hake,0.25,0.9,3.6,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_04,PvCF_D604,20241211,13:10,Jessica,Pool,herring,0.05,0.18,3.6,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_04,PvCF_D604,20241211,13:10,Jessica,Pool,prawn,0,0,3.6,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_04,PvCF_D604,20241211,13:10,Jessica,Pool,salmon_2,0.4,1.44,3.6,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_04,PvCF_D604,20241211,13:10,Jessica,Pool,squid,0.2,0.72,3.6,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_04,PvCF_D604,20241211,13:10,Pym,Pool,capelin,0.1,0.28,2.8,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_04,PvCF_D604,20241211,13:10,Pym,Pool,hake,0.25,0.7,2.8,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_04,PvCF_D604,20241211,13:10,Pym,Pool,herring,0.05,0.14,2.8,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_04,PvCF_D604,20241211,13:10,Pym,Pool,prawn,0,0,2.8,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_04,PvCF_D604,20241211,13:10,Pym,Pool,salmon_2,0.4,1.12,2.8,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_04,PvCF_D604,20241211,13:10,Pym,Pool,squid,0.2,0.56,2.8,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_05,PvCF_D605,20241211,14:09,Jessica,Deck,capelin,0.1,0.36,3.6,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_05,PvCF_D605,20241211,14:09,Jessica,Deck,hake,0.25,0.9,3.6,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_05,PvCF_D605,20241211,14:09,Jessica,Deck,herring,0.05,0.18,3.6,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_05,PvCF_D605,20241211,14:09,Jessica,Deck,prawn,0,0,3.6,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_05,PvCF_D605,20241211,14:09,Jessica,Deck,salmon_2,0.4,1.44,3.6,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_05,PvCF_D605,20241211,14:09,Jessica,Deck,squid,0.2,0.72,3.6,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_05,PvCF_D605,20241211,14:09,Pym,Deck,capelin,0.1,0.28,2.8,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_05,PvCF_D605,20241211,14:09,Pym,Deck,hake,0.25,0.7,2.8,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_05,PvCF_D605,20241211,14:09,Pym,Deck,herring,0.05,0.14,2.8,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_05,PvCF_D605,20241211,14:09,Pym,Deck,prawn,0,0,2.8,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_05,PvCF_D605,20241211,14:09,Pym,Deck,salmon_2,0.4,1.12,2.8,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_05,PvCF_D605,20241211,14:09,Pym,Deck,squid,0.2,0.56,2.8,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_06,PvCF_D606,20241212,13:00,Jessica,Pool,capelin,0.1,0.36,3.6,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_06,PvCF_D606,20241212,13:00,Jessica,Pool,hake,0.25,0.9,3.6,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_06,PvCF_D606,20241212,13:00,Jessica,Pool,herring,0.05,0.18,3.6,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_06,PvCF_D606,20241212,13:00,Jessica,Pool,prawn,0,0,3.6,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_06,PvCF_D606,20241212,13:00,Jessica,Pool,salmon_2,0.4,1.44,3.6,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_06,PvCF_D606,20241212,13:00,Jessica,Pool,squid,0.2,0.72,3.6,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_06,PvCF_D606,20241212,13:00,Pym,Pool,capelin,0.1,0.28,2.8,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_06,PvCF_D606,20241212,13:00,Pym,Pool,hake,0.25,0.7,2.8,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_06,PvCF_D606,20241212,13:00,Pym,Pool,herring,0.05,0.14,2.8,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_06,PvCF_D606,20241212,13:00,Pym,Pool,prawn,0,0,2.8,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_06,PvCF_D606,20241212,13:00,Pym,Pool,salmon_2,0.4,1.12,2.8,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_06,PvCF_D606,20241212,13:00,Pym,Pool,squid,0.2,0.56,2.8,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_07,PvCF_D607,20241212,13:00,Jessica,Pool,capelin,0.1,0.36,3.6,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_07,PvCF_D607,20241212,13:00,Jessica,Pool,hake,0.25,0.9,3.6,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_07,PvCF_D607,20241212,13:00,Jessica,Pool,herring,0.05,0.18,3.6,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_07,PvCF_D607,20241212,13:00,Jessica,Pool,prawn,0,0,3.6,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_07,PvCF_D607,20241212,13:00,Jessica,Pool,salmon_2,0.4,1.44,3.6,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_07,PvCF_D607,20241212,13:00,Jessica,Pool,squid,0.2,0.72,3.6,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_07,PvCF_D607,20241212,13:00,Pym,Pool,capelin,0.1,0.28,2.8,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_07,PvCF_D607,20241212,13:00,Pym,Pool,hake,0.25,0.7,2.8,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_07,PvCF_D607,20241212,13:00,Pym,Pool,herring,0.05,0.14,2.8,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_07,PvCF_D607,20241212,13:00,Pym,Pool,prawn,0,0,2.8,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_07,PvCF_D607,20241212,13:00,Pym,Pool,salmon_2,0.4,1.12,2.8,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_07,PvCF_D607,20241212,13:00,Pym,Pool,squid,0.2,0.56,2.8,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_08,PvCF_D608,20241213,9:34,Jessica,Deck,capelin,0.1,0.4,4,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_08,PvCF_D608,20241213,9:34,Jessica,Deck,hake,0.25,1,4,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_08,PvCF_D608,20241213,9:34,Jessica,Deck,herring,0.05,0.2,4,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_08,PvCF_D608,20241213,9:34,Jessica,Deck,prawn,0,0,4,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_08,PvCF_D608,20241213,9:34,Jessica,Deck,salmon_2,0.4,1.6,4,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_08,PvCF_D608,20241213,9:34,Jessica,Deck,squid,0.2,0.8,4,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_08,PvCF_D608,20241213,9:34,Pym,Deck,capelin,0.1,0.3,3,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_08,PvCF_D608,20241213,9:34,Pym,Deck,hake,0.25,0.75,3,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_08,PvCF_D608,20241213,9:34,Pym,Deck,herring,0.05,0.15,3,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_08,PvCF_D608,20241213,9:34,Pym,Deck,prawn,0,0,3,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_08,PvCF_D608,20241213,9:34,Pym,Deck,salmon_2,0.4,1.2,3,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_08,PvCF_D608,20241213,9:34,Pym,Deck,squid,0.2,0.6,3,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_09,PvCF_D609,20241213,14:17,Jessica,Pool,capelin,0.1,0.4,4,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_09,PvCF_D609,20241213,14:17,Jessica,Pool,hake,0.25,1,4,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_09,PvCF_D609,20241213,14:17,Jessica,Pool,herring,0.05,0.2,4,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_09,PvCF_D609,20241213,14:17,Jessica,Pool,prawn,0,0,4,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_09,PvCF_D609,20241213,14:17,Jessica,Pool,salmon_2,0.4,1.6,4,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_09,PvCF_D609,20241213,14:17,Jessica,Pool,squid,0.2,0.8,4,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_09,PvCF_D609,20241213,14:17,Pym,Pool,capelin,0.1,0.3,3,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_09,PvCF_D609,20241213,14:17,Pym,Pool,hake,0.25,0.75,3,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_09,PvCF_D609,20241213,14:17,Pym,Pool,herring,0.05,0.15,3,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_09,PvCF_D609,20241213,14:17,Pym,Pool,prawn,0,0,3,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_09,PvCF_D609,20241213,14:17,Pym,Pool,salmon_2,0.4,1.2,3,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_09,PvCF_D609,20241213,14:17,Pym,Pool,squid,0.2,0.6,3,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_10,PvCF_D610,20241214,9:07,Jessica,Deck,capelin,0.1,0.4,4,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_10,PvCF_D610,20241214,9:07,Jessica,Deck,hake,0.25,1,4,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_10,PvCF_D610,20241214,9:07,Jessica,Deck,herring,0.05,0.2,4,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_10,PvCF_D610,20241214,9:07,Jessica,Deck,prawn,0,0,4,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_10,PvCF_D610,20241214,9:07,Jessica,Deck,salmon_2,0.4,1.6,4,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_10,PvCF_D610,20241214,9:07,Jessica,Deck,squid,0.2,0.8,4,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_10,PvCF_D610,20241214,9:07,Pym,Deck,capelin,0.1,0.3,3,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_10,PvCF_D610,20241214,9:07,Pym,Deck,hake,0.25,0.75,3,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_10,PvCF_D610,20241214,9:07,Pym,Deck,herring,0.05,0.15,3,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_10,PvCF_D610,20241214,9:07,Pym,Deck,prawn,0,0,3,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_10,PvCF_D610,20241214,9:07,Pym,Deck,salmon_2,0.4,1.2,3,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_10,PvCF_D610,20241214,9:07,Pym,Deck,squid,0.2,0.6,3,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_11,PvCF_D611,20241214,14:15,Jessica,Deck,capelin,0.1,0.4,4,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_11,PvCF_D611,20241214,14:15,Jessica,Deck,hake,0.25,1,4,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_11,PvCF_D611,20241214,14:15,Jessica,Deck,herring,0.05,0.2,4,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_11,PvCF_D611,20241214,14:15,Jessica,Deck,prawn,0,0,4,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_11,PvCF_D611,20241214,14:15,Jessica,Deck,salmon_2,0.4,1.6,4,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_11,PvCF_D611,20241214,14:15,Jessica,Deck,squid,0.2,0.8,4,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_12,PvCF_D612,20241214,11:03,Jessica,Floating_dock,capelin,0.1,0.4,4,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_12,PvCF_D612,20241214,11:03,Jessica,Floating_dock,hake,0.25,1,4,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_12,PvCF_D612,20241214,11:03,Jessica,Floating_dock,herring,0.05,0.2,4,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_12,PvCF_D612,20241214,11:03,Jessica,Floating_dock,prawn,0,0,4,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_12,PvCF_D612,20241214,11:03,Jessica,Floating_dock,salmon_2,0.4,1.6,4,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_12,PvCF_D612,20241214,11:03,Jessica,Floating_dock,squid,0.2,0.8,4,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_12,PvCF_D612,20241214,11:03,Pym,Floating_dock,capelin,0.1,0.3,3,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_12,PvCF_D612,20241214,11:03,Pym,Floating_dock,hake,0.25,0.75,3,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_12,PvCF_D612,20241214,11:03,Pym,Floating_dock,herring,0.05,0.15,3,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_12,PvCF_D612,20241214,11:03,Pym,Floating_dock,prawn,0,0,3,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_12,PvCF_D612,20241214,11:03,Pym,Floating_dock,salmon_2,0.4,1.2,3,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_12,PvCF_D612,20241214,11:03,Pym,Floating_dock,squid,0.2,0.6,3,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_13,PvCF_D613,20241214,14:00,Jessica,Floating_dock,capelin,0.1,0.4,4,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_13,PvCF_D613,20241214,14:00,Jessica,Floating_dock,hake,0.25,1,4,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_13,PvCF_D613,20241214,14:00,Jessica,Floating_dock,herring,0.05,0.2,4,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_13,PvCF_D613,20241214,14:00,Jessica,Floating_dock,prawn,0,0,4,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_13,PvCF_D613,20241214,14:00,Jessica,Floating_dock,salmon_2,0.4,1.6,4,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_13,PvCF_D613,20241214,14:00,Jessica,Floating_dock,squid,0.2,0.8,4,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_13,PvCF_D613,20241214,14:00,Pym,Floating_dock,capelin,0.1,0.3,3,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_13,PvCF_D613,20241214,14:00,Pym,Floating_dock,hake,0.25,0.75,3,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_13,PvCF_D613,20241214,14:00,Pym,Floating_dock,herring,0.05,0.15,3,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_13,PvCF_D613,20241214,14:00,Pym,Floating_dock,prawn,0,0,3,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_13,PvCF_D613,20241214,14:00,Pym,Floating_dock,salmon_2,0.4,1.2,3,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_13,PvCF_D613,20241214,14:00,Pym,Floating_dock,squid,0.2,0.6,3,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_14,PvCF_D614,20241215,11:30,Jessica,Floating_dock,capelin,0.1,0.4,4,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_14,PvCF_D614,20241215,11:30,Jessica,Floating_dock,hake,0.25,1,4,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_14,PvCF_D614,20241215,11:30,Jessica,Floating_dock,herring,0.05,0.2,4,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_14,PvCF_D614,20241215,11:30,Jessica,Floating_dock,prawn,0,0,4,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_14,PvCF_D614,20241215,11:30,Jessica,Floating_dock,salmon_2,0.4,1.6,4,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_14,PvCF_D614,20241215,11:30,Jessica,Floating_dock,squid,0.2,0.8,4,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_14,PvCF_D614,20241215,11:30,Pym,Floating_dock,capelin,0.1,0.3,3,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_14,PvCF_D614,20241215,11:30,Pym,Floating_dock,hake,0.25,0.75,3,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_14,PvCF_D614,20241215,11:30,Pym,Floating_dock,herring,0.05,0.15,3,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_14,PvCF_D614,20241215,11:30,Pym,Floating_dock,prawn,0,0,3,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_14,PvCF_D614,20241215,11:30,Pym,Floating_dock,salmon_2,0.4,1.2,3,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_14,PvCF_D614,20241215,11:30,Pym,Floating_dock,squid,0.2,0.6,3,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_15,PvCF_D615,20241215,11:30,Jessica,Pool,capelin,0.1,0.4,4,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_15,PvCF_D615,20241215,11:30,Jessica,Pool,hake,0.25,1,4,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_15,PvCF_D615,20241215,11:30,Jessica,Pool,herring,0.05,0.2,4,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_15,PvCF_D615,20241215,11:30,Jessica,Pool,prawn,0,0,4,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_15,PvCF_D615,20241215,11:30,Jessica,Pool,salmon_2,0.4,1.6,4,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_15,PvCF_D615,20241215,11:30,Jessica,Pool,squid,0.2,0.8,4,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_15,PvCF_D615,20241215,11:30,Pym,Pool,capelin,0.1,0.3,3,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_15,PvCF_D615,20241215,11:30,Pym,Pool,hake,0.25,0.75,3,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_15,PvCF_D615,20241215,11:30,Pym,Pool,herring,0.05,0.15,3,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_15,PvCF_D615,20241215,11:30,Pym,Pool,prawn,0,0,3,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_15,PvCF_D615,20241215,11:30,Pym,Pool,salmon_2,0.4,1.2,3,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_15,PvCF_D615,20241215,11:30,Pym,Pool,squid,0.2,0.6,3,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_16,PvCF_D616,20241215,11:30,Jessica,Pool,capelin,0.1,0.4,4,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_16,PvCF_D616,20241215,11:30,Jessica,Pool,hake,0.25,1,4,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_16,PvCF_D616,20241215,11:30,Jessica,Pool,herring,0.05,0.2,4,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_16,PvCF_D616,20241215,11:30,Jessica,Pool,prawn,0,0,4,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_16,PvCF_D616,20241215,11:30,Jessica,Pool,salmon_2,0.4,1.6,4,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_16,PvCF_D616,20241215,11:30,Jessica,Pool,squid,0.2,0.8,4,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_16,PvCF_D616,20241215,11:30,Pym,Pool,capelin,0.1,0.3,3,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_16,PvCF_D616,20241215,11:30,Pym,Pool,hake,0.25,0.75,3,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_16,PvCF_D616,20241215,11:30,Pym,Pool,herring,0.05,0.15,3,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_16,PvCF_D616,20241215,11:30,Pym,Pool,prawn,0,0,3,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_16,PvCF_D616,20241215,11:30,Pym,Pool,salmon_2,0.4,1.2,3,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_16,PvCF_D616,20241215,11:30,Pym,Pool,squid,0.2,0.6,3,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_17,PvCF_D617,20241215,13:30,Jessica,Floating_dock,capelin,0.1,0.4,4,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_17,PvCF_D617,20241215,13:30,Jessica,Floating_dock,hake,0.25,1,4,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_17,PvCF_D617,20241215,13:30,Jessica,Floating_dock,herring,0.05,0.2,4,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_17,PvCF_D617,20241215,13:30,Jessica,Floating_dock,prawn,0,0,4,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_17,PvCF_D617,20241215,13:30,Jessica,Floating_dock,salmon_2,0.4,1.6,4,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_17,PvCF_D617,20241215,13:30,Jessica,Floating_dock,squid,0.2,0.8,4,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_17,PvCF_D617,20241215,13:30,Pym,Floating_dock,capelin,0.1,0.3,3,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_17,PvCF_D617,20241215,13:30,Pym,Floating_dock,hake,0.25,0.75,3,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_17,PvCF_D617,20241215,13:30,Pym,Floating_dock,herring,0.05,0.15,3,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_17,PvCF_D617,20241215,13:30,Pym,Floating_dock,prawn,0,0,3,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_17,PvCF_D617,20241215,13:30,Pym,Floating_dock,salmon_2,0.4,1.2,3,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_17,PvCF_D617,20241215,13:30,Pym,Floating_dock,squid,0.2,0.6,3,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_18,PvCF_D618,20241216,9:24,Jessica,Floating_dock,capelin,0.1,0.4,4,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_18,PvCF_D618,20241216,9:24,Jessica,Floating_dock,hake,0.25,1,4,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_18,PvCF_D618,20241216,9:24,Jessica,Floating_dock,herring,0.05,0.2,4,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_18,PvCF_D618,20241216,9:24,Jessica,Floating_dock,prawn,0,0,4,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_18,PvCF_D618,20241216,9:24,Jessica,Floating_dock,salmon_2,0.4,1.6,4,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_18,PvCF_D618,20241216,9:24,Jessica,Floating_dock,squid,0.2,0.8,4,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_18,PvCF_D618,20241216,9:24,Pym,Floating_dock,capelin,0.1,0.3,3,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_18,PvCF_D618,20241216,9:24,Pym,Floating_dock,hake,0.25,0.75,3,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_18,PvCF_D618,20241216,9:24,Pym,Floating_dock,herring,0.05,0.15,3,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_18,PvCF_D618,20241216,9:24,Pym,Floating_dock,prawn,0,0,3,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_18,PvCF_D618,20241216,9:24,Pym,Floating_dock,salmon_2,0.4,1.2,3,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_18,PvCF_D618,20241216,9:24,Pym,Floating_dock,squid,0.2,0.6,3,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_19,PvCF_D619,20241216,13:30,Jessica,Floating_dock,capelin,0.1,0.4,4,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_19,PvCF_D619,20241216,13:30,Jessica,Floating_dock,hake,0.25,1,4,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_19,PvCF_D619,20241216,13:30,Jessica,Floating_dock,herring,0.05,0.2,4,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_19,PvCF_D619,20241216,13:30,Jessica,Floating_dock,prawn,0,0,4,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_19,PvCF_D619,20241216,13:30,Jessica,Floating_dock,salmon_2,0.4,1.6,4,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_19,PvCF_D619,20241216,13:30,Jessica,Floating_dock,squid,0.2,0.8,4,0.2,Doryteuthis opalescens,NA,Cephalopoda
+PvCF_D6_19,PvCF_D619,20241216,13:30,Pym,Floating_dock,capelin,0.1,0.3,3,0.1,Mallotus villosus,Mallotus villosus,Actinopteri
+PvCF_D6_19,PvCF_D619,20241216,13:30,Pym,Floating_dock,hake,0.25,0.75,3,0.25,Merluccius productus,Merluccius productus,Actinopteri
+PvCF_D6_19,PvCF_D619,20241216,13:30,Pym,Floating_dock,herring,0.05,0.15,3,0.05,Clupea pallasii,Clupea pallasii,Actinopteri
+PvCF_D6_19,PvCF_D619,20241216,13:30,Pym,Floating_dock,prawn,0,0,3,0,Penaeus monodon,NA,Penaeus monodon
+PvCF_D6_19,PvCF_D619,20241216,13:30,Pym,Floating_dock,salmon_2,0.4,1.2,3,0.4,Oncorhynchus keta,Oncorhynchus keta,Actinopteri
+PvCF_D6_19,PvCF_D619,20241216,13:30,Pym,Floating_dock,squid,0.2,0.6,3,0.2,Doryteuthis opalescens,NA,Cephalopoda

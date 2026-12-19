@@ -1,0 +1,419 @@
+Enterobacteriaceae (enterobacteria)	543
+Eukaryota (eukaryotes)	2759
+Chrysophyceae (golden algae)	2825
+Bacillariophyta (diatoms)	2836
+Dinophyceae (dinoflagellates)	2864
+Cryptophyceae (cryptomonads)	3027
+Chlorophyta (green algae)	3041
+Ulva intestinalis (hollow green seaweed)	3116
+Pseudotsuga menziesii (Douglas-fir)	3357
+Tsuga (hemlocks)	3358
+Magnoliopsida (flowering plants)	3398
+Cannabaceae (hemp family)	3481
+Humulus lupulus (European hop)	3486
+Spinacia oleracea (spinach)	3562
+Amaranthaceae (amaranth family)	3563
+Brassicaceae (mustard family)	3700
+Arabidopsis thaliana (thale cress)	3702
+Brassica napus (rape)	3708
+Raphanus sativus (radish)	3726
+Solanum lycopersicum (tomato)	4081
+Cenchrus americanus (pearl millet)	4543
+Triticum aestivum (bread wheat)	4565
+Triticum monococcum (einkorn wheat)	4568
+Ascomycota (ascomycete fungi)	4890
+Eurotiales (green and blue molds)	5042
+Basidiomycota (basidiomycete fungi)	5204
+Tremellales (jelly fungi)	5234
+Pucciniales (rusts)	5258
+Polyporaceae (bracket fungi)	5317
+Pleurotus ostreatus (oyster mushroom)	5322
+Agaricales (gill mushrooms)	5338
+Lentinula edodes (shiitake mushroom)	5353
+Microsporidia (microsporidians)	6029
+Actiniaria (sea anemones)	6103
+Platyhelminthes (flatworms)	6157
+Cestoda (tapeworms)	6199
+Anisakis simplex (herring worm)	6269
+Polychaeta (polychaetes)	6341
+Mollusca (molluscs)	6447
+Gastropoda (gastropods)	6448
+Bivalvia (bivalves)	6544
+Mactridae (surf clams)	6581
+Cephalopoda (cephalopods)	6605
+Sepiidae (cuttlefish)	6608
+Sepia officinalis (common cuttlefish)	6610
+Ommastrephidae (arrow squids)	6626
+Arthropoda (arthropods)	6656
+Artemia (brine shrimps)	6660
+Penaeidae (penaeid shrimps)	6685
+Penaeus monodon (black tiger shrimp)	6687
+Palinuridae (spiny lobsters)	6731
+Portunidae (swimming crabs)	6757
+Euphausiacea (krill)	6816
+Copepoda (copepods)	6830
+Arachnida (arachnids)	6854
+Araneae (spiders)	6893
+Orthoptera (grasshoppers, crickets & katydids)	6993
+Acrididae (short-horned grasshoppers)	7002
+Schistocerca americana (American grasshopper)	7009
+Schistocerca nitens (vagrant locust)	7011
+Phasmatodea (walking sticks)	7020
+Coleoptera (beetles)	7041
+Lepidoptera (moths & butterflies)	7088
+Diptera (flies)	7147
+Chironomidae (nonbiting midges)	7149
+Hymenoptera (hymenopterans)	7399
+Hemiptera (true bugs)	7524
+Asteroidea (starfish)	7588
+Chordata (chordates)	7711
+Petromyzontiformes (lampreys)	7745
+Petromyzontidae (lampreys)	7746
+Lampetra fluviatilis (European river lamprey)	7748
+Lampetra planeri (European brook lamprey)	7750
+Lethenteron reissneri (Far Eastern brook lamprey)	7753
+Petromyzon marinus (sea lamprey)	7757
+Chondrichthyes (cartilaginous fishes)	7777
+Triakidae (houndsharks)	7839
+Rajiformes (skates)	7858
+Callorhinchidae (plownose chimaeras)	7865
+Callorhinchus milii (elephant shark)	7868
+Acipenseriformes (sturgeons and paddlefish)	7899
+Anguilliformes (true eels)	7933
+Clupea harengus (Atlantic herring)	7950
+Cypriniformes (carps and others)	7952
+Cyprinus carpio (common carp)	7962
+Catostomidae (suckers)	7968
+Cobitidae (loaches)	7982
+Siluriformes (catfishes)	7995
+Salmoniformes (salmons and trouts)	8006
+Osmeridae (smelts)	8012
+Osmerus mordax (rainbow smelt)	8014
+Salmonidae (salmonids)	8015
+Oncorhynchus gorbuscha (pink salmon)	8017
+Oncorhynchus keta (chum salmon)	8018
+Oncorhynchus kisutch (coho salmon)	8019
+Oncorhynchus masou (cherry salmon)	8020
+Oncorhynchus mykiss (rainbow trout)	8022
+Oncorhynchus nerka (sockeye salmon)	8023
+Salmo salar (Atlantic salmon)	8030
+Salmo trutta (river trout)	8032
+Salvelinus fontinalis (brook trout)	8038
+Salvelinus namaycush (lake trout)	8040
+Gadiformes (cods and others)	8043
+Gadidae (cods)	8045
+Gadus morhua (Atlantic cod)	8049
+Melanogrammus aeglefinus (haddock)	8056
+Lophiiformes (anglerfishes)	8070
+Poeciliidae (livebearers)	8079
+Scorpaenidae (scorpionfishes)	8108
+Perciformes (perches and others)	8111
+Cichlidae (cichlids)	8113
+Oreochromis niloticus (Nile tilapia)	8128
+Astatotilapia calliptera (eastern happy)	8154
+Carangidae (jacks)	8157
+Percichthyidae (temperate perches)	8162
+Sparidae (porgies)	8169
+Centropomidae (snooks)	8184
+Lates calcarifer (barramundi perch)	8187
+Mugilidae (mullets)	8189
+Anarhichadidae (wolffishes)	8202
+Nototheniidae (Antarctic cods)	8206
+Gobiidae (gobies)	8220
+Scombridae (mackerels)	8224
+Labridae (wrasses)	8247
+Pleuronectiformes (flatfishes)	8252
+Bothidae (lefteye flounders)	8253
+Pleuronectidae (righteye flounders)	8256
+Beryciformes (whalefishes and others)	8277
+Amphibia (amphibians)	8292
+Caudata (salamanders)	8293
+Salamandridae (newts)	8314
+Hylidae (tree frogs)	8418
+Gymnophiona (caecilians)	8445
+Testudinidae (tortoises)	8487
+Crocodylidae (crocodiles)	8493
+Squamata (squamates)	8509
+Aves (birds)	8782
+Dromaiidae (emus)	8788
+Anatidae (waterfowl)	8830
+Galliformes (landfowls)	8976
+Phasianidae (turkeys)	9005
+Coturnix coturnix (Common quail)	9091
+Gruiformes (cranes, rails & allies)	9108
+Gruidae (cranes)	9109
+Passeriformes (song birds)	9126
+Piciformes (woodpeckers and others)	9219
+Picidae (woodpeckers)	9220
+Monotremata (monotremes)	9255
+Soricidae (shrews)	9376
+Chiroptera (bats)	9397
+Pteropodidae (flying foxes)	9398
+Vespertilionidae (vesper bats)	9431
+Primates (primates)	9443
+Lemuridae (lemurs)	9445
+Lorisidae (lorises)	9461
+Nycticebus coucang (slow loris)	9470
+Aotus (night monkeys)	9504
+Hylobatidae (gibbons)	9577
+Gorilla (western gorilla)	9593
+Pan (chimpanzees)	9596
+Pan paniscus (pygmy chimpanzee)	9597
+Pongo pygmaeus (Bornean orangutan)	9600
+Hominidae (great apes)	9604
+Homo sapiens (human)	9606
+Canidae (dog, coyote, wolf, fox)	9608
+Canis lupus (wolf)	9612
+Ursidae (bears)	9632
+Ursus arctos (brown bear)	9644
+Mustelidae (weasel, mink, badger, martens and others)	9655
+Mustela lutreola (European mink)	9666
+Mustela putorius (European polecat)	9668
+Felidae (cat family)	9681
+Felis catus (domestic cat)	9685
+Panthera onca (jaguar)	9690
+Panthera pardus (leopard)	9691
+Phocidae (true seals)	9709
+Delphinidae (marine dolphins)	9726
+Globicephala (pilot whales)	9729
+Globicephala melas (long-finned pilot whale)	9731
+Tursiops truncatus (common bottlenose dolphin)	9739
+Physeteridae (sperm whales)	9750
+Balaenopteridae (rorquals)	9765
+Proboscidea (elephants)	9779
+Elephantidae (elephants)	9780
+Loxodonta africana (African savanna elephant)	9785
+Perissodactyla (odd-toed ungulates)	9787
+Equidae (horses)	9788
+Equus asinus (donkey)	9793
+Equus caballus (horse)	9796
+Suidae (pigs)	9821
+Sus scrofa (pig)	9823
+Hippopotamus amphibius (hippopotamus)	9833
+Camelus bactrianus (Bactrian camel)	9837
+Camelus dromedarius (Arabian camel)	9838
+Vicugna (vicugna)	9843
+Cervidae (deer)	9850
+Rangifer tarandus (reindeer)	9870
+Bos (cattle)	9903
+Bos javanicus (banteng)	9906
+Bos taurus (domestic cattle)	9913
+Capra hircus (goat)	9925
+Ochotonidae (pikas)	9976
+Ochotona princeps (American pika)	9978
+Leporidae (rabbits and hares)	9979
+Lepus (hares)	9980
+Lepus europaeus (European hare)	9983
+Oryctolagus cuniculus (rabbit)	9986
+Rodentia (rodents)	9989
+Dipodomys (kangaroo rats)	10016
+Microtus (meadow voles)	10053
+Microtus pennsylvanicus (meadow vole)	10058
+Mus (mice)	10088
+Mus musculus (house mouse)	10090
+Rattus (rats)	10114
+Rattus norvegicus (Norway rat)	10116
+Apodemus sylvaticus (European woodmouse)	10129
+Berberis (barberries)	22774
+Mecoptera (scorpionflies)	27420
+Aphididae (aphids)	27482
+Kogia breviceps (pygmy sperm whale)	27615
+Choloepus didactylus (southern two-toed sloth)	27675
+Sardina pilchardus (European sardine)	27697
+Erythrinidae (trahiras)	27718
+Limanda limanda (common dab)	27771
+Anolis carolinensis (green anole)	28377
+Cyprinodontiformes (killifishes and others)	28738
+Fundulidae (topminnows)	28756
+Rivulidae (New World rivulines)	28771
+Staphylinidae (rove beetles)	29026
+Castoridae (beavers)	29132
+Gonorynchiformes (milkfish and others)	29140
+Chanidae (milkfish)	29142
+Acanthuridae (surgeonfishes)	29146
+Osmerus eperlanus (European smelt)	29151
+Isopoda (isopods)	29979
+Collembola (springtails)	30001
+Ephemeroptera (mayflies)	30073
+Thysanoptera (thrips)	30262
+Carcharhiniformes (ground sharks)	30483
+Orectolobiformes (carpet sharks)	30503
+Moschidae (musk deer)	30533
+Vicugna pacos (alpaca)	30538
+Emballonuridae (sac-winged, sheath-tailed, and ghost bats)	30562
+Ctenomyidae (tuco-tucos)	30645
+Gyrinocheilidae (algae eaters)	30726
+Channichthyidae (crocodile icefishes)	30806
+Chaetodontidae (butterflyfishes)	30828
+Haemulidae (grunts)	30840
+Mullidae (goatfishes)	30854
+Pentacerotidae (armorheads)	30860
+Rachycentridae (cobia)	30867
+Sciaenidae (drums)	30870
+Toxotidae (archerfishes)	30876
+Callionymidae (dragonets)	30908
+Polynemidae (threadfins)	30917
+Cynoglossidae (tonguefishes)	30947
+Soleidae (soles)	30948
+Oncorhynchus clarkii (cutthroat trout)	30962
+Anoplopomatidae (sablefishes)	30988
+Tetraodontiformes (pufferfishes and others)	31022
+Balistidae (triggerfishes)	31024
+Tetraodontidae (puffers)	31031
+Mormyridae (elephantfishes)	31092
+Zeiformes (dories and others)	31097
+Zeidae (dories)	31103
+Schistosomatidae (blood flukes)	31245
+Tetranychidae (spider mites)	32262
+Clupeiformes (herrings and anchovies)	32446
+Carnivora (carnivores)	33554
+Coscinodiscophyceae (centric diatoms)	33836
+Bacillariophyceae (Raphid, pennate diatoms)	33849
+Fragilariophyceae (Araphid, pennate diatoms)	33853
+Chaetothyriales (black yeasts)	34395
+Sepiolidae (bobtail squids)	34531
+Meloidae (blister beetles)	34672
+Alosa sapidissima (American shad)	34773
+Alosa pseudoharengus (alewife)	34774
+Myxozoa (myxozoans)	35581
+Ovis canadensis (bighorn sheep)	37174
+Budorcas taxicolor (takin)	37181
+Aotus nancymaae (Ma's night monkey)	37293
+Perognathus (silky pocket mice)	37442
+Stauromedusae (stalked jellyfishes)	37528
+Perognathus longimembris (little pocket mouse)	38669
+Chaetodon auriga (threadfin butterflyfish)	39042
+Mammalia (mammals)	40674
+Salix (willows)	40685
+Myrrhis odorata (sweet cicely)	40880
+Carabidae (ground beetles)	41073
+Osmeriformes (freshwater smelts and others)	41711
+Peromyscus eremicus (cactus mouse)	42410
+Engraulidae (anchovies)	43062
+Opiliones (harvestmen)	43271
+Synbranchiformes (swamp eels and others)	43697
+Synbranchidae (swamp eels)	43698
+Monopterus albus (swamp eel)	43700
+Nematostella vectensis (starlet sea anemone)	45351
+Muraenidae (moray eels)	46660
+Ammi majus (large bullwort)	48026
+Stomiiformes (dragonfishes and others)	48438
+Diplodus annularis (annular seabream)	48913
+Buprestidae (jewel beetles)	50527
+Insecta (insects)	50557
+Machilidae (jumping bristletails)	50558
+Plecoptera (stoneflies)	50622
+Juglans regia (Persian walnut)	51240
+Galaxiiformes (galaxias and mudfish)	51241
+Castor canadensis (American beaver)	51338
+Pseudoscorpiones (false scorpions)	51799
+Clupeidae (herrings)	55118
+Vampyromorpha (vampire squids)	55286
+Blenniidae (combtooth blennies)	56718
+Pholidae (gunnels)	56724
+Rhinolophidae (horseshoe bats)	58055
+Coregonus lavaretus (common whitefish)	59291
+Scyllaridae (slipper lobsters)	59755
+Arvicanthis niloticus (Nile rat)	61156
+Prionailurus viverrinus (fishing cat)	61388
+Brachymystax lenok (lenok trout)	62067
+Sorex fumeus (smoky shrew)	62283
+Gobiesocidae (clingfishes)	63826
+Anarhichas minor (spotted wolffish)	65739
+Moschus berezovskii (Chinese forest musk deer)	68408
+Aulopiformes (grinners and others)	68510
+Myctophiformes (lanternfishes and blackchins)	68514
+Atherinidae (New World silversides)	69128
+Gasterosteus aculeatus (three-spined stickleback)	69293
+Lota lota (burbot)	69944
+Sebastes brevispinis (silvergray rockfish)	72060
+Oncorhynchus tshawytscha (Chinook salmon)	74940
+Fallopia convolvulus (black bindweed)	76029
+Beloniformes (medakas, needlefish and others)	76071
+Gadus macrocephalus (Pacific cod)	80720
+Lampriformes (opahs and oarfishes)	81386
+Lotidae (cuskfishes)	81641
+Pseudorca crassidens (false killer whale)	82174
+Lindbergichthys nudifrons (yellowfin notie)	83203
+Apogonidae (cardinalfishes)	83881
+Podocopida (seed shrimps & mussel shrimps)	84318
+Solenoceridae (solenocerid shrimps)	84683
+Berycidae (alfonsinos)	88661
+Rhinolophus sinicus (Chinese rufous horseshoe bat)	89399
+Artiodactyla (even-toed ungulates & whales)	91561
+Dipodomys merriami (Merriam's kangaroo rat)	94247
+Ophidiiformes (cusk-eels and others)	94929
+Belonidae (needlefishes)	94935
+Veliidae (water crickets)	95677
+Nothobranchius furzeri (turquoise killifish)	105023
+Dipodomys spectabilis (banner-tailed kangaroo rat)	105255
+Chaetodon trifascialis (chevron butterflyfish)	109706
+Aristeidae (gamba prawns)	111524
+Benthesicymidae (benthesicymid shrimps)	111525
+Zygaenidae (burnets)	115354
+Hyperoartia (lampreys)	117569
+Syngnathiformes (pipefishes and seahorses)	129912
+Retropinnidae (New Zealand smelts)	130260
+Ochotona curzoniae (black-lipped pika)	130825
+Argentiniformes (slickheads and marine smelts)	134613
+Alepocephalidae (slickheads)	134615
+Cercozoa (cercozoans)	136419
+Rachycentron canadum (cobia)	141264
+Pteropus medius (Indian flying fox)	143291
+Pagrus major (red seabream)	143350
+Gonorynchus greyi (beaked salmon)	149986
+Pelmatolapia mariae (spotted tilapia)	158779
+Phycidae (phycid hakes)	163113
+Argentinidae (argentines)	170194
+Paralepididae (barracudinas)	172138
+Selaroides leptolepis (yellowstripe scad)	173311
+Salarias fasciatus (jewelled blenny)	181472
+Lepus castroviejoi (Broom Hare)	187398
+Poeciliopsis prolifica (blackstripe livebearer)	188132
+Sprattus sprattus (European sprat)	196075
+Scyllarides latus (Mediterranean slipper lobster)	204053
+Odontesthes bonariensis (pejerrey)	219752
+Odontophoridae (New World quails)	224313
+Anoplopoma fimbria (sablefish)	229290
+Megalaspis cordyla (torpedo scad)	232276
+Antiaris toxicaria (upas tree)	241857
+Pipistrellus pygmaeus (soprano pipistrelle)	246814
+Chionomys nivalis (European snow vole)	269649
+Toxotes chatareus (largescale archerfish)	270537
+Schistocerca piceifrons (Central American locust)	274613
+Alosa alosa (allis shad)	278164
+Scorpaena porcus (black scorpionfish)	338887
+Myripristis jacobus (blackbar soldierfish)	371672
+Trachinotus anak (oyster pompano)	443729
+Myodes glareolus (Bank vole)	447135
+Neogale vison (American mink)	452646
+Tenualosa reevesii (Reeve's shad)	481756
+Vulpes lagopus (Arctic fox)	494514
+Gorilla (eastern gorilla)	499232
+Chlorurus bleekeri (Bleeker's parrotfish)	544410
+Sepiida (bobtail squid)	551287
+Polydactylus sexfilis (sixfinger threadfin)	621112
+Eulemur rufifrons (Bennett's brown lemur)	859984
+Melanostigma gelatinosum (limp eelpout)	1091424
+Ellochelon vaigiensis (squaretail mullet)	1111475
+Chiasmodon (swallowers)	1154618
+Polydactylus virginicus (barbu)	1154659
+Crocodylia (alligators and others)	1294634
+Sagmariasus verreauxi (green rock lobster)	1412110
+Alepocephaliformes (marine smelts)	1489486
+Gobiiformes (gobies and sleepers)	1489878
+Scombriformes (tunas and others)	1489894
+Anabantiformes (gouramies and others)	1489900
+Carangiformes (jacks and others)	1489907
+Cichliformes (cichlids and convict blennies)	1489911
+Uranoscopiformes (stargazers and others)	1489926
+Labriformes (wrasses)	1489928
+Spariformes (porgies and others)	1489931
+Acanthuriformes (surgeonfishes and others)	1489937
+Holocentriformes (soldierfishes and squirrelfishes)	1490028
+Cervus canadensis (elk)	1574408
+Chiasmodon subniger (swarthy snaketooth)	2048724
+Apteryx mantelli (North Island brown kiwi)	2696672
+Caudoviricetes (bacterial and archaeal viruses with head-tail morphology)	2731619
+Balaenoptera ricei (Rice's whale)	2746895
+Bubalus kerabau (carabao)	3119969

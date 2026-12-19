@@ -1,0 +1,7 @@
+primerF=GGTCTGTGATGCCCTTAGATG
+primerR=GGTGTGTACAAAGGGCAGGG
+blastQueryCovCutoff=90
+systemmemoryMB=32000
+locationNTdatabase=/data/blastdb/2026_dbs/20260615_nt_db
+taxonomyCutoffs=97,95,90,80,70,60
+blastMode=mostEnvOUT

@@ -1,0 +1,3 @@
+distance_cutoff	n_clusters	largest_unique_cluster	largest_read_cluster	median_unique_cluster	median_read_cluster	pct_umi_singletons	pct_read_singletons
+NA	2794	1	1	1	1	100	100
+0	1830	1	20	1	1	100	87.2

@@ -1,0 +1,208 @@
+
+Start of run:
+Thu Oct  8 17:28:06 PDT 2026
+
+Invoked script options:
+/home/poseidon/mcallister/20260428_UMI_testing/ome_umi_sum/UMIsum/ome_umi_sum.sh -p config.txt -i reads -o P18S_testRun1 -t 30 -v -s
+
+Start Cutadapt: Thu Oct  8 17:28:07 PDT 2026
+Finished Cutadapt: Thu Oct  8 17:32:04 PDT 2026
+Running UMI clustering on sample: barcode01
+Running UMI clustering on sample: barcode03
+Running UMI clustering on sample: barcode05
+Running UMI clustering on sample: barcode06
+Running UMI clustering on sample: barcode07
+Running UMI clustering on sample: barcode08
+Running UMI clustering on sample: barcode09
+Running UMI clustering on sample: barcode10
+Running UMI clustering on sample: barcode11
+Running UMI clustering on sample: barcode12
+Running UMI clustering on sample: barcode13
+Running UMI clustering on sample: barcode15
+Running UMI clustering on sample: barcode17
+Running UMI clustering on sample: barcode18
+Running UMI clustering on sample: barcode19
+Running UMI clustering on sample: barcode20
+Running UMI clustering on sample: barcode21
+Running UMI clustering on sample: barcode22
+Running UMI clustering on sample: barcode23
+Running UMI clustering on sample: barcode24
+Running UMI clustering on sample: barcode25
+Running UMI clustering on sample: barcode29
+Running UMI clustering on sample: barcode30
+Running UMI clustering on sample: barcode31
+Running UMI clustering on sample: barcode32
+Running UMI clustering on sample: barcode33
+Running UMI clustering on sample: barcode34
+Running UMI clustering on sample: barcode35
+Running UMI clustering on sample: barcode36
+Running UMI clustering on sample: barcode37
+Running UMI clustering on sample: barcode38
+Running UMI clustering on sample: barcode39
+Running UMI clustering on sample: barcode40
+Running UMI clustering on sample: barcode41
+Running UMI clustering on sample: barcode42
+Running UMI clustering on sample: barcode43
+Running UMI clustering on sample: barcode44
+Running UMI clustering on sample: barcode45
+Running UMI clustering on sample: barcode46
+Running UMI clustering on sample: barcode47
+Running UMI clustering on sample: barcode48
+Running UMI clustering on sample: barcode49
+Running UMI clustering on sample: barcode50
+Running UMI clustering on sample: barcode51
+Running UMI clustering on sample: barcode52
+Running UMI clustering on sample: barcode53
+Running UMI clustering on sample: barcode54
+Running UMI clustering on sample: barcode55
+Running UMI clustering on sample: barcode56
+Running UMI clustering on sample: barcode57
+Running UMI clustering on sample: barcode58
+Running UMI clustering on sample: barcode59
+Running UMI clustering on sample: barcode60
+Running UMI clustering on sample: barcode61
+Running UMI clustering on sample: barcode62
+Running UMI clustering on sample: barcode63
+Running UMI clustering on sample: barcode64
+Running UMI clustering on sample: barcode65
+Running UMI clustering on sample: barcode66
+Running UMI clustering on sample: barcode67
+Running UMI clustering on sample: barcode68
+Running UMI clustering on sample: barcode69
+Running UMI clustering on sample: barcode70
+Running UMI clustering on sample: barcode71
+Running UMI clustering on sample: barcode72
+Running UMI clustering on sample: barcode73
+Running UMI clustering on sample: barcode74
+Running UMI clustering on sample: barcode75
+Running UMI clustering on sample: barcode76
+Running UMI clustering on sample: barcode77
+Running UMI clustering on sample: barcode78
+Running UMI clustering on sample: barcode80
+Running UMI clustering on sample: barcode81
+Running UMI clustering on sample: barcode82
+Running UMI clustering on sample: barcode83
+Running UMI clustering on sample: barcode84
+Running UMI clustering on sample: barcode85
+Running UMI clustering on sample: barcode86
+Running UMI clustering on sample: barcode87
+Running UMI clustering on sample: barcode88
+Running UMI clustering on sample: barcode89
+Running UMI clustering on sample: barcode90
+Running UMI clustering on sample: barcode92
+Running UMI clustering on sample: barcode93
+Running UMI clustering on sample: barcode94
+Running UMI clustering on sample: barcode95
+Running UMI clustering on sample: barcode96
+Finished UMI Clustering: Thu Oct  8 23:19:08 PDT 2026
+Start UMI ASV Generation: Thu Oct  8 23:19:08 PDT 2026
+Finished UMI ASV Generation: Fri Oct  9 00:42:19 PDT 2026
+Start swarm: Fri Oct  9 00:42:19 PDT 2026
+
+Start of run:
+Fri Oct  9 00:42:19 PDT 2026
+
+Invoked script options:
+/home/poseidon/mcallister/20260428_UMI_testing/ome_umi_sum/UMIsum/assets/swarm_UMIsum.sh -f P18S_testRun1/ASVs_out/ASVs.fa -c P18S_testRun1/ASVs_out/ASVs_counts.tsv -o P18S_testRun1
+
+Finished swarm: Fri Oct  9 00:44:13 PDT 2026
+Start REVAMP: Fri Oct  9 00:44:13 PDT 2026
+Config files identical
+Sample metadata files identical
+mv: cannot stat 'REVAMP/run.log': No such file or directory
+
+Start of run:
+Fri Oct  9 00:44:13 PDT 2026
+
+Invoked script options:
+/usr/bin/REVAMP/revamp.sh -p /home/poseidon/mcallister/20260428_UMI_testing/ome_umi_sum/TestRun1_Prey18S/P18S_testRun1/REVAMP/config_file.txt -f /home/poseidon/mcallister/20260428_UMI_testing/ome_umi_sum/TestRun1_Prey18S/P18S_testRun1/REVAMP/figure_config_file.txt -s /home/poseidon/mcallister/20260428_UMI_testing/ome_umi_sum/TestRun1_Prey18S/P18S_testRun1/REVAMP/sample_metadata.txt -r REVAMP -o REVAMP -t 30 -y -g
+
+mv: cannot stat '*fastq.gz': No such file or directory
+Cutadapt from prior run
+DADA2 from prior run
+
+Running BLASTn: Fri Oct  9 00:44:14 PDT 2026
+Max target seqs inclusive of all top hits cannot be reached
+Used max target seqs parameter = 4000
+
+
+Reformatting BLAST output: Fri Oct 16 06:39:12 PDT 2026
+
+
+Running ASV-2-Taxonomy Script: Fri Oct 16 07:23:14 PDT 2026
+07:23:22.244 [33m[WARN][0m taxid 104634 was merged into 3342515
+07:23:22.244 [33m[WARN][0m taxid 1051812 was merged into 2493788
+07:23:22.245 [33m[WARN][0m taxid 1194211 was merged into 4927
+07:23:22.248 [33m[WARN][0m taxid 1934125 was merged into 980133
+07:23:22.248 [33m[WARN][0m taxid 1934122 was merged into 980130
+07:23:22.248 [33m[WARN][0m taxid 1934126 was merged into 980134
+07:23:22.248 [33m[WARN][0m taxid 1934124 was merged into 980132
+07:23:22.248 [33m[WARN][0m taxid 1934128 was merged into 980135
+07:23:22.252 [33m[WARN][0m taxid 3145329 was deleted
+07:23:22.252 [33m[WARN][0m taxid 3145314 was deleted
+07:23:22.252 [33m[WARN][0m taxid 3145332 was deleted
+07:23:22.252 [33m[WARN][0m taxid 3145320 was deleted
+07:23:22.252 [33m[WARN][0m taxid 3145333 was deleted
+07:23:22.252 [33m[WARN][0m taxid 3145327 was deleted
+07:23:22.252 [33m[WARN][0m taxid 3145336 was deleted
+07:23:22.252 [33m[WARN][0m taxid 3145341 was deleted
+07:23:22.252 [33m[WARN][0m taxid 3145342 was deleted
+07:23:22.252 [33m[WARN][0m taxid 3145343 was deleted
+07:23:22.252 [33m[WARN][0m taxid 3145348 was deleted
+07:23:22.252 [33m[WARN][0m taxid 3145355 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3468603 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3569373 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3569378 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3569383 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3569384 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3569387 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3591622 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3569389 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3569392 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3569394 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3569396 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3569397 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3708201 was deleted
+07:23:22.253 [33m[WARN][0m taxid 3709677 was deleted
+07:23:24.200 [33m[WARN][0m taxid 104634 was merged into 3342515
+07:23:24.201 [33m[WARN][0m taxid 1051812 was merged into 2493788
+07:23:24.202 [33m[WARN][0m taxid 1194211 was merged into 4927
+07:23:24.209 [33m[WARN][0m taxid 1934122 was merged into 980130
+07:23:24.209 [33m[WARN][0m taxid 1934124 was merged into 980132
+07:23:24.209 [33m[WARN][0m taxid 1934125 was merged into 980133
+07:23:24.209 [33m[WARN][0m taxid 1934126 was merged into 980134
+07:23:24.209 [33m[WARN][0m taxid 1934128 was merged into 980135
+Automatically reformatting taxonkit hierarchy...
+Original reformatted taxonkit out stored at REVAMP/ASV2Taxonomy/reformatted_taxonkit_out_ORIGINAL.txt
+Continuing!
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Rossia'
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Hippopotamus'
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Aotus'
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Mus'
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Gorilla'
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Calyptospora'
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Plecoptera'
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Vicugna'
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Argentina'
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Callionymus'
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Nanos'
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Nitzschia'
+07:25:30.415 [33m[WARN][0m multiple TaxIds found for 'Monopterus'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Polyarthra'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Rhodomonas'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Proboscidea'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Lacrymaria'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Urostylidae'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Polydora'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Uronema marinum'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Callithrix'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Giardia'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Gouania'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Stenostomum'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Planophila'
+07:25:30.416 [33m[WARN][0m multiple TaxIds found for 'Parachela'
+Writing REVAMP_master_krona.html...
+Writing REVAMP_wholeKRONA.html...
+cp: '/home/poseidon/mcallister/20260428_UMI_testing/ome_umi_sum/TestRun1_Prey18S/P18S_testRun1/REVAMP/figure_config_file.txt' and 'REVAMP/figure_config_file.txt' are the same file
+YOU MADE IT!
+Finished REVAMP: Fri Oct 16 09:28:58 PDT 2026

@@ -1,0 +1,236 @@
+SampleID,marker,SYBR_Name,species,taxa,vol_extract_added2mock,original_sybr_dil_input,original_sybr_vol_input,original_conc,rerun_sybr_dil_input,rerun_sybr_vol_input,rerun_result,rerun_conc
+COI_even_10,COI,TH03,Balanus glandula,Balanus glandula,1.5,,2,134119.00,,2,,
+COI_even_10,COI,TH08,Chtamalus dalli,Chtamalus dalli,1.5,,2,132372.00,,2,,
+COI_even_10,COI,TH12,Cyphocaris challengeri,Cyphocaris challengeri,12.2,,2,16374.00,0.1,2,"2,115",10574.055
+COI_even_10,COI,TH13,Dendraster excentricus,Dendraster excentricus,1.1,,2,183344.00,,2,,
+COI_even_10,COI,TH16,Euphausia pacifica,Euphausia pacifica,4.2,,2,47687.00,,2,,
+COI_even_10,COI,TH18,Glebocarcinus oregonensis,Glebocarcinus oregonensis,3.3,,2,60611.00,,2,,
+COI_even_10,COI,TH25,Metacarcinus magister,Metacarcinus magister,12.5,,2,15956.00,0.1,2,"2,162.46",10812.32056
+COI_even_10,COI,TH26,Modiolus modiolus,Modiolus modiolus,2.5,,2,80558.00,0.1,2,"12,235",61172.625
+COI_even_10,COI,TH29,Pasiphaea pacifica,Pasiphaea pacifica,1.2,,2,166032.00,0.1,2,"23,374.74",116873.6914
+COI_even_10,COI,WM_73,Squalus acanthias/Squalus suckleyi,Squalus acanthias/Squalus suckleyi,10,,2,19920.00,,2,,
+COI_even_20,COI,WM_05,Arctozenus risso,Arctozenus risso,3.38,,2,23026.00,0.1,2,"5,057.54",25287.71973
+COI_even_20,COI,TH03,Balanus glandula,Balanus glandula,0.58,,2,134119.00,,2,,
+COI_even_20,COI,WM_10,Brosmophycis marginata,Brosmophycis marginata,2.01,,2,38814.00,,2,,
+COI_even_20,COI,TH04,Calanus marshallae,Calanus marshallae,10.11,,2,7704.00,,2,,
+COI_even_20,COI,TH07,Centropages abdominalis,Centropages abdominalis,11.87,,2,6556.00,,2,,
+COI_even_20,COI,TH08,Chtamalus dalli,Chtamalus dalli,0.59,,2,132372.00,,2,,
+COI_even_20,COI,TH12,Cyphocaris challengeri,Cyphocaris challengeri,4.75,,2,16374.00,0.1,2,"2,115",10574.055
+COI_even_20,COI,TH13,Dendraster excentricus,Dendraster excentricus,0.42,,2,183344.00,,2,,
+COI_even_20,COI,WM_18,Diaphus theta,Diaphus theta,3.61,,2,21549.00,,2,,
+COI_even_20,COI,TH15,Eucalanus bungii,Eucalanus bungii,11.84,,2,6576.00,,2,,
+COI_even_20,COI,TH16,Euphausia pacifica,Euphausia pacifica,1.63,,2,47687.00,,2,,
+COI_even_20,COI,TH18,Glebocarcinus oregonensis,Glebocarcinus oregonensis,1.28,,2,60611.00,,2,,
+COI_even_20,COI,TH23,Littorina scutulata,Littorina scutulata,2.62,,2,29687.00,,2,,
+COI_even_20,COI,TH25,Metacarcinus magister,Metacarcinus magister,4.88,,2,15956.00,0.1,2,"2,162.46",10812.32056
+COI_even_20,COI,TH26,Modiolus modiolus,Modiolus modiolus,0.97,,2,80558.00,0.1,2,"12,235",61172.625
+COI_even_20,COI,WM_51,Oncorhynchus keta,Oncorhynchus keta,1.91,,2,40681.00,,2,,
+COI_even_20,COI,TH29,Pasiphaea pacifica,Pasiphaea pacifica,0.47,,2,166032.00,0.1,2,"23,374.74",116873.6914
+COI_even_20,COI,WM_62,Platichthys stellatus,Platichthys stellatus,3,,2,25957.00,,2,,
+COI_even_20,COI,WM_69,Ronquilus jordani,Ronquilus jordani,2.9,,2,26875.00,0.1,2,"3,554",17769.875
+COI_even_20,COI,WM_73,Squalus acanthias/Squalus suckleyi,Squalus acanthias/Squalus suckleyi,3.91,,2,19920.00,,2,,
+COI_even_5,COI,TH03,Balanus glandula,Balanus glandula,7.5,,2,134119.00,,2,,
+COI_even_5,COI,TH08,Chtamalus dalli,Chtamalus dalli,7.6,,2,132372.00,,2,,
+COI_even_5,COI,TH13,Dendraster excentricus,Dendraster excentricus,5.5,,2,183344.00,,2,,
+COI_even_5,COI,TH26,Modiolus modiolus,Modiolus modiolus,12.4,,2,80558.00,0.1,2,"12,235",61172.625
+COI_even_5,COI,TH29,Pasiphaea pacifica,Pasiphaea pacifica,6,,2,166032.00,0.1,2,"23,374.74",116873.6914
+COI_skew_10,COI,TH03,Balanus glandula,Balanus glandula,7.5,,2,134119.00,,2,,
+COI_skew_10,COI,TH08,Chtamalus dalli,Chtamalus dalli,6.1,,2,132372.00,,2,,
+COI_skew_10,COI,TH12,Cyphocaris challengeri,Cyphocaris challengeri,14.4,,2,16374.00,0.1,2,"2,115",10574.055
+COI_skew_10,COI,TH13,Dendraster excentricus,Dendraster excentricus,5.5,,2,183344.00,,2,,
+COI_skew_10,COI,TH16,Euphausia pacifica,Euphausia pacifica,8.5,,2,47687.00,,2,,
+COI_skew_10,COI,TH18,Glebocarcinus oregonensis,Glebocarcinus oregonensis,13.4,,2,60611.00,,2,,
+COI_skew_10,COI,TH23,Littorina scutulata,Littorina scutulata,13.6,,2,29687.00,,2,,
+COI_skew_10,COI,TH25,Metacarcinus magister,Metacarcinus magister,14.8,,2,15956.00,0.1,2,"2,162.46",10812.32056
+COI_skew_10,COI,TH26,Modiolus modiolus,Modiolus modiolus,10,,2,80558.00,0.1,2,"12,235",61172.625
+COI_skew_10,COI,TH29,Pasiphaea pacifica,Pasiphaea pacifica,6.1,,2,166032.00,0.1,2,"23,374.74",116873.6914
+COI_skew_15,COI,TH01,Alia carinata,Alia carinata,10,,2,2483.00,1,2,undetermined,
+COI_skew_15,COI,TH03,Balanus glandula,Balanus glandula,10,,2,134119.00,,2,,
+COI_skew_15,COI,TH04,Calanus marshallae,Calanus marshallae,10,,2,7704.00,,2,,
+COI_skew_15,COI,TH05,Calanus pacificus,Calanus pacificus,10,,2,2106.00,,2,,
+COI_skew_15,COI,TH07,Centropages abdominalis,Centropages abdominalis,10,,2,6556.00,,2,,
+COI_skew_15,COI,TH08,Chtamalus dalli,Chtamalus dalli,10,,2,132372.00,,2,,
+COI_skew_15,COI,TH12,Cyphocaris challengeri,Cyphocaris challengeri,10,,2,16374.00,0.1,2,"2,115",10574.055
+COI_skew_15,COI,TH13,Dendraster excentricus,Dendraster excentricus,10,,2,183344.00,,2,,
+COI_skew_15,COI,TH15,Eucalanus bungii,Eucalanus bungii,10,,2,6576.00,,2,,
+COI_skew_15,COI,TH16,Euphausia pacifica,Euphausia pacifica,10,,2,47687.00,,2,,
+COI_skew_15,COI,TH18,Glebocarcinus oregonensis,Glebocarcinus oregonensis,10,,2,60611.00,,2,,
+COI_skew_15,COI,TH23,Littorina scutulata,Littorina scutulata,10,,2,29687.00,,2,,
+COI_skew_15,COI,TH25,Metacarcinus magister,Metacarcinus magister,10,,2,15956.00,0.1,2,"2,162.46",10812.32056
+COI_skew_15,COI,TH26,Modiolus modiolus,Modiolus modiolus,10,,2,80558.00,0.1,2,"12,235",61172.625
+COI_skew_15,COI,TH29,Pasiphaea pacifica,Pasiphaea pacifica,10,,2,166032.00,0.1,2,"23,374.74",116873.6914
+COI_skew_5,COI,TH03,Balanus glandula,Balanus glandula,3.7,,2,134119.00,,2,,
+COI_skew_5,COI,TH08,Chtamalus dalli,Chtamalus dalli,1.9,,2,132372.00,,2,,
+COI_skew_5,COI,TH13,Dendraster excentricus,Dendraster excentricus,10.9,,2,183344.00,,2,,
+COI_skew_5,COI,TH26,Modiolus modiolus,Modiolus modiolus,3.1,,2,80558.00,0.1,2,"12,235",61172.625
+COI_skew_5,COI,TH29,Pasiphaea pacifica,Pasiphaea pacifica,12,,2,166032.00,0.1,2,"23,374.74",116873.6914
+MiFish_even_10,MiFish,WM_31,Hexagrammos stelleri,Hexagrammos stelleri,2.6,,2,585774.00,,2,,
+MiFish_even_10,MiFish,WM_33,Hydrolagus colliei,Hydrolagus colliei,5.6,,2,268015.00,0.1,2,"44,316.89",221584.4531
+MiFish_even_10,MiFish,WM_39,Leptocottus armatus,Leptocottus armatus,2.7,,2,559845.00,,2,,
+MiFish_even_10,MiFish,WM_52,Oncorhynchus kisutch,Oncorhynchus kisutch,1.6,,2,933812.00,,2,,
+MiFish_even_10,MiFish,WM_55,Oncorhynchus tshawytscha,Oncorhynchus tshawytscha,2,,2,759357.00,0.1,2,"120,805.91",604029.5313
+MiFish_even_10,MiFish,WM_59,Phoca vitulina,Phoca vitulina,1.6,,2,910172.00,,2,,
+MiFish_even_10,MiFish,WM_63,Pleuronichthys coenosus,Pleuronichthys coenosus,2.8,,2,528038.00,,2,,
+MiFish_even_10,MiFish,WM_64,Podothecus accipenserinus,Podothecus accipenserinus,1.7,,2,907573.00,,2,,
+MiFish_even_10,MiFish,WM_65,Porichthys notatus,Porichthys notatus,4.8,,2,312649.00,,2,,
+MiFish_even_10,MiFish,WM_68,Rhacochilus vacca,Rhacochilus vacca,3.1,,2,491480.00,,2,,
+MiFish_even_20,MiFish,WM_03,Ammodytes personatus,Ammodytes personatus,4.2,,2,117422.00,0.1,2,"20,389.46",101947.2754
+MiFish_even_20,MiFish,WM_04,Anoplarchus purpurescens,Anoplarchus purpurescens,2.5,,2,195740.00,,2,,
+MiFish_even_20,MiFish,WM_08,Aulorhynchus flavidus,Aulorhynchus flavidus,10,,2,48784.00,0.1,2,"9,541.59",47707.95898
+MiFish_even_20,MiFish,WM_09,Beringraja rhina,Beringraja rhina,2,,2,247540.00,0.1,2,"66,301.98",331509.9219
+MiFish_even_20,MiFish,WM_14,Citharichthys stigmaeus,Citharichthys stigmaeus,3.6,,2,136032.00,,2,,
+MiFish_even_20,MiFish,WM_16,Clupea pallasii,Clupea pallasii,3.9,,2,125506.00,,2,,
+MiFish_even_20,MiFish,WM_19,Embiotoca lateralis,Embiotoca lateralis,3.3,,2,149779.00,,2,,
+MiFish_even_20,MiFish,WM_21,Enophrys bison,Enophrys bison,1.7,,2,284306.00,0.1,2,"45,140.90",225704.4922
+MiFish_even_20,MiFish,WM_22,Entosphenus tridentatus (Lampetra genus),Entosphenus tridentatus (Lampetra genus),2,,2,245418.00,0.1,2,"29,663.57",148317.8711
+MiFish_even_20,MiFish,WM_26,Gadus macrocephalus,Gadus macrocephalus,4.8,,2,101593.00,,2,,
+MiFish_even_20,MiFish,WM_28,Glyptocephalus zachirus,Glyptocephalus zachirus,8.6,,2,56687.00,,2,,
+MiFish_even_20,MiFish,WM_29,Gobiesox maeandricus,Gobiesox maeandricus,3.6,,2,135509.00,0.1,2,"18,687.52",93437.57813
+MiFish_even_20,MiFish,WM_30,Hemilepidotus hemilepidotus,Hemilepidotus hemilepidotus,2.8,,2,173113.00,,2,,
+MiFish_even_20,MiFish,WM_33,Hydrolagus colliei,Hydrolagus colliei,1.8,,2,268015.00,0.1,2,"44,316.89",221584.4531
+MiFish_even_20,MiFish,WM_34,Hypomesus pretiosus,Hypomesus pretiosus,3,,2,161168.00,0.1,2,"26,614.67",133073.3594
+MiFish_even_20,MiFish,WM_38,Lepidopsetta bilineata,Lepidopsetta bilineata,4.1,,2,120316.00,,2,,
+MiFish_even_20,MiFish,WM_41,Lumpenus sagitta,Lumpenus sagitta,2,,2,242291.00,0.1,2,"44,752.23",223761.1328
+MiFish_even_20,MiFish,WM_55,Oncorhynchus tshawytscha,Oncorhynchus tshawytscha,0.642,,2,759357.00,0.1,2,"120,805.91",604029.5313
+MiFish_even_20,MiFish,WM_65,Porichthys notatus,Porichthys notatus,1.6,,2,312649.00,,2,,
+MiFish_even_20,MiFish,WM_78,Zalophus californianus,Zalophus californianus,5.9,,2,82920.00,0.1,2,"11,081.48",55407.40234
+MiFish_even_5,MiFish,WM_52,Oncorhynchus kisutch,Oncorhynchus kisutch,5.4,,2,933812.00,,2,,
+MiFish_even_5,MiFish,WM_55,Oncorhynchus tshawytscha,Oncorhynchus tshawytscha,6.6,,2,759357.00,0.1,2,"120,805.91",604029.5313
+MiFish_even_5,MiFish,WM_59,Phoca vitulina,Phoca vitulina,5.5,,2,910172.00,,2,,
+MiFish_even_5,MiFish,WM_63,Pleuronichthys coenosus,Pleuronichthys coenosus,9.5,,2,528038.00,,2,,
+MiFish_even_5,MiFish,WM_64,Podothecus accipenserinus,Podothecus accipenserinus,5.5,,2,907573.00,,2,,
+MiFish_skew_10,MiFish,WM_14,Citharichthys stigmaeus,Citharichthys stigmaeus,6.4,,2,136032.00,,2,,
+MiFish_skew_10,MiFish,WM_33,Hydrolagus colliei,Hydrolagus colliei,3.3,,2,268015.00,0.1,2,"44,316.89",221584.4531
+MiFish_skew_10,MiFish,WM_52,Oncorhynchus kisutch,Oncorhynchus kisutch,4,,2,933812.00,,2,,
+MiFish_skew_10,MiFish,WM_55,Oncorhynchus tshawytscha,Oncorhynchus tshawytscha,4,,2,759357.00,0.1,2,"120,805.91",604029.5313
+MiFish_skew_10,MiFish,WM_59,Phoca vitulina,Phoca vitulina,4.1,,2,910172.00,,2,,
+MiFish_skew_10,MiFish,WM_63,Pleuronichthys coenosus,Pleuronichthys coenosus,5.7,,2,528038.00,,2,,
+MiFish_skew_10,MiFish,WM_64,Podothecus accipenserinus,Podothecus accipenserinus,4.1,,2,907573.00,,2,,
+MiFish_skew_10,MiFish,WM_65,Porichthys notatus,Porichthys notatus,4.8,,2,312649.00,,2,,
+MiFish_skew_10,MiFish,WM_67,Raja binoculata,Raja binoculata,3.8,,2,393880.00,0.1,2,"66,417.34",332086.7188
+MiFish_skew_10,MiFish,WM_68,Rhacochilus vacca,Rhacochilus vacca,6.1,,2,491480.00,,2,,
+MiFish_skew_5,MiFish,WM_14,Citharichthys stigmaeus,Citharichthys stigmaeus,7.4,,2,136032.00,,2,,
+MiFish_skew_5,MiFish,WM_16,Clupea pallasii,Clupea pallasii,4,,2,125506.00,,2,,
+MiFish_skew_5,MiFish,WM_29,Gobiesox maeandricus,Gobiesox maeandricus,3.7,,2,135509.00,0.1,2,"18,687.52",93437.57813
+MiFish_skew_5,MiFish,WM_52,Oncorhynchus kisutch,Oncorhynchus kisutch,4.3,,2,933812.00,,2,,
+MiFish_skew_5,MiFish,WM_64,Podothecus accipenserinus,Podothecus accipenserinus,4.4,,2,907573.00,,2,,
+MiFish_skew_78,MiFish,WM_01,Agonopsis vulsa,Agonopsis vulsa,10,,2,450641.00,0.1,2,"87,728.40",438641.9922
+MiFish_skew_78,MiFish,WM_02,Alosa sapidissima,Alosa sapidissima,10,,2,595.00,1,2,402.018,201.0091095
+MiFish_skew_78,MiFish,WM_03,Ammodytes personatus,Ammodytes personatus,10,,2,117422.00,0.1,2,"20,389.46",101947.2754
+MiFish_skew_78,MiFish,WM_04,Anoplarchus purpurescens,Anoplarchus purpurescens,10,,2,195740.00,,2,,
+MiFish_skew_78,MiFish,WM_05,Arctozenus risso,Arctozenus risso,10,,2,23026.00,0.1,2,"5,057.54",25287.71973
+MiFish_skew_78,MiFish,WM_06,Artedius fenestralis,Artedius fenestralis,10,,2,53454.00,,2,,
+MiFish_skew_78,MiFish,WM_07,Artedius lateralis,Artedius lateralis,10,,2,73.00,1,2,88.116,44.05780792
+MiFish_skew_78,MiFish,WM_08,Aulorhynchus flavidus,Aulorhynchus flavidus,10,,2,48784.00,0.1,2,"9,541.59",47707.95898
+MiFish_skew_78,MiFish,WM_09,Beringraja rhina,Beringraja rhina,10,,2,247540.00,0.1,2,"66,301.98",331509.9219
+MiFish_skew_78,MiFish,WM_10,Brosmophycis marginata,Brosmophycis marginata,10,,2,38814.00,,2,,
+MiFish_skew_78,MiFish,WM_11,Chirolophis decoratus,Chirolophis decoratus,10,,2,19253.00,,2,,
+MiFish_skew_78,MiFish,WM_12,Chitonotus pugetensis,Chitonotus pugetensis,10,,2,230.00,1,2,297.115,148.5574036
+MiFish_skew_78,MiFish,WM_13,Citharichthys sordidus,Citharichthys sordidus,10,,2,73625.00,,2,,
+MiFish_skew_78,MiFish,WM_14,Citharichthys stigmaeus,Citharichthys stigmaeus,10,,2,136032.00,,2,,
+MiFish_skew_78,MiFish,WM_15,Clevelandia ios,Clevelandia ios,10,,2,1736.00,1,2,"3,956.97",1978.482666
+MiFish_skew_78,MiFish,WM_16,Clupea pallasii,Clupea pallasii,10,,2,125506.00,,2,,
+MiFish_skew_78,MiFish,WM_17,Cymatogaster aggregata,Cymatogaster aggregata,10,,2,9450.00,,2,,
+MiFish_skew_78,MiFish,WM_18,Diaphus theta,Diaphus theta,10,,2,21549.00,,2,,
+MiFish_skew_78,MiFish,WM_19,Embiotoca lateralis,Embiotoca lateralis,10,,2,149779.00,,2,,
+MiFish_skew_78,MiFish,WM_20,Engraulis mordax,Engraulis mordax,10,,2,256.00,1,2,40.204,20.10210991
+MiFish_skew_78,MiFish,WM_21,Enophrys bison,Enophrys bison,10,,2,284306.00,0.1,2,"45,140.90",225704.4922
+MiFish_skew_78,MiFish,WM_22,Entosphenus tridentatus (Lampetra genus),Entosphenus tridentatus,10,,2,245418.00,0.1,2,"29,663.57",148317.8711
+MiFish_skew_78,MiFish,WM_23,Eumetopias jubatus,Eumetopias jubatus,10,,2,43039.00,,2,,
+MiFish_skew_78,MiFish,WM_24,Eumicrotremus orbis,Eumicrotremus orbis,10,,2,4224.00,1,2,"3,353.07",1676.533325
+MiFish_skew_78,MiFish,WM_25,Gadus chalcogrammus,Gadus chalcogrammus,10,,2,135204.00,,2,,
+MiFish_skew_78,MiFish,WM_26,Gadus macrocephalus,Gadus macrocephalus,10,,2,101593.00,,2,,
+MiFish_skew_78,MiFish,WM_27,Gasterosteus aculeatus,Gasterosteus aculeatus,10,,2,760.00,,2,,
+MiFish_skew_78,MiFish,WM_28,Glyptocephalus zachirus,Glyptocephalus zachirus,10,,2,56687.00,,2,,
+MiFish_skew_78,MiFish,WM_29,Gobiesox maeandricus,Gobiesox maeandricus,10,,2,135509.00,0.1,2,"18,687.52",93437.57813
+MiFish_skew_78,MiFish,WM_30,Hemilepidotus hemilepidotus,Hemilepidotus hemilepidotus,10,,2,173113.00,,2,,
+MiFish_skew_78,MiFish,WM_31,Hexagrammos stelleri,Hexagrammos stelleri,10,,2,585774.00,,2,,
+MiFish_skew_78,MiFish,WM_32,Hippoglossoides elassodon,Hippoglossoides elassodon,10,,2,1071.00,1,2,"1,638.70",819.348938
+MiFish_skew_78,MiFish,WM_33,Hydrolagus colliei,Hydrolagus colliei,10,,2,268015.00,0.1,2,"44,316.89",221584.4531
+MiFish_skew_78,MiFish,WM_34,Hypomesus pretiosus,Hypomesus pretiosus,10,,2,161168.00,0.1,2,"26,614.67",133073.3594
+MiFish_skew_78,MiFish,WM_35,Icelinus borealis,Icelinus borealis,10,,2,42768.00,0.1,2,"7,272.13",36360.64941
+MiFish_skew_78,MiFish,WM_36,Isopsetta isolepis,Isopsetta isolepis,10,,2,8112.00,0.1,2,"1,207.12",6035.57251
+MiFish_skew_78,MiFish,WM_37,Lepidogobius lepidus,Lepidogobius lepidus,10,,2,356.00,1,2,156.254,78.12718201
+MiFish_skew_78,MiFish,WM_38,Lepidopsetta bilineata,Lepidopsetta bilineata,10,,2,120316.00,,2,,
+MiFish_skew_78,MiFish,WM_39,Leptocottus armatus,Leptocottus armatus,10,,2,559845.00,,2,,
+MiFish_skew_78,MiFish,WM_40,Liparis dennyi,Liparis dennyi,10,,2,100.00,1,2,452.972,226.4859009
+MiFish_skew_78,MiFish,WM_41,Lumpenus sagitta,Lumpenus sagitta,10,,2,242291.00,0.1,2,"44,752.23",223761.1328
+MiFish_skew_78,MiFish,WM_42,Lycodes pacificus,Lycodes pacificus,10,,2,3948.00,1,2,84.465,42.2325592
+MiFish_skew_78,MiFish,WM_43,Lyopsetta exilis,Lyopsetta exilis,10,,2,30626.00,,2,,
+MiFish_skew_78,MiFish,WM_77,Mallotus villosus,Mallotus villosus,10,,2,6343.00,,2,,
+MiFish_skew_78,MiFish,WM_44,Merluccius productus,Merluccius productus,10,,2,3734.00,,2,,
+MiFish_skew_78,MiFish,WM_45,Microgadus proximus,Microgadus proximus,10,,2,474.00,1,2,"1,518.84",759.4185181
+MiFish_skew_78,MiFish,WM_46,Microstomus pacificus,Microstomus pacificus,10,,2,1782.00,1,2,"5,943.61",2971.806152
+MiFish_skew_78,MiFish,WM_47,Myoxocephalus polycanthocephalus,Myoxocephalus polycanthocephalus,10,,2,644.00,1,2,"1,276.19",638.0947876
+MiFish_skew_78,MiFish,WM_48,Nautichthys oculofasciatus,Nautichthys oculofasciatus,10,,2,163742.00,0.1,2,"31,822.05",159110.2344
+MiFish_skew_78,MiFish,WM_49,Oligocottus maculosus,Oligocottus maculosus,10,,2,418971.00,,2,,
+MiFish_skew_78,MiFish,WM_50,Oncorhynchus gorbuscha,Oncorhynchus gorbuscha,10,,2,30.00,1,2,382.769,191.3845367
+MiFish_skew_78,MiFish,WM_51,Oncorhynchus keta,Oncorhynchus keta,10,,2,40681.00,,2,,
+MiFish_skew_78,MiFish,WM_52,Oncorhynchus kisutch,Oncorhynchus kisutch,10,,2,933812.00,,2,,
+MiFish_skew_78,MiFish,WM_53,Oncorhynchus mykiss,Oncorhynchus mykiss,10,,2,157.00,1,2,900.423,450.2114258
+MiFish_skew_78,MiFish,WM_54,Oncorhynchus nerka,Oncorhynchus nerka,10,,2,72.00,1,2,554.085,277.042572
+MiFish_skew_78,MiFish,WM_55,Oncorhynchus tshawytscha,Oncorhynchus tshawytscha,10,,2,759357.00,0.1,2,"120,805.91",604029.5313
+MiFish_skew_78,MiFish,WM_56,Ophiodon elongatus,Ophiodon elongatus,10,,2,176.00,1,2,807.083,403.5416565
+MiFish_skew_78,MiFish,WM_57,Parophrys vetulus,Parophrys vetulus,10,,2,17428.00,0.1,2,"2,557.73",12788.65845
+MiFish_skew_78,MiFish,WM_58,Peprilus simillimus,Peprilus simillimus,10,,2,49707.00,0.1,2,"7,970.72",39853.59131
+MiFish_skew_78,MiFish,WM_59,Phoca vitulina,Phoca vitulina,10,,2,910172.00,,2,,
+MiFish_skew_78,MiFish,WM_60,Pholis laeta,Pholis laeta,10,,2,1967.00,,2,,
+MiFish_skew_78,MiFish,WM_61,Pholis ornata,Pholis ornata,10,,2,14226.00,0.1,2,"2,490.04",12450.21118
+MiFish_skew_78,MiFish,WM_62,Platichthys stellatus,Platichthys stellatus,10,,2,25957.00,,2,,
+MiFish_skew_78,MiFish,WM_63,Pleuronichthys coenosus,Pleuronichthys coenosus,10,,2,528038.00,,2,,
+MiFish_skew_78,MiFish,WM_64,Podothecus accipenserinus,Podothecus accipenserinus,10,,2,907573.00,,2,,
+MiFish_skew_78,MiFish,WM_65,Porichthys notatus,Porichthys notatus,10,,2,312649.00,,2,,
+MiFish_skew_78,MiFish,WM_66,Radulinus asprellus,Radulinus asprellus,10,,2,17035.00,,2,,
+MiFish_skew_78,MiFish,WM_67,Raja binoculata,Raja binoculata,10,,2,393880.00,0.1,2,"66,417.34",332086.7188
+MiFish_skew_78,MiFish,WM_68,Rhacochilus vacca,Rhacochilus vacca,10,,2,491480.00,,2,,
+MiFish_skew_78,MiFish,WM_69,Ronquilus jordani,Ronquilus jordani,10,,2,26875.00,0.1,2,"3,554",17769.875
+MiFish_skew_78,MiFish,WM_70,Salmo salar,Salmo salar,10,,2,866878.00,,2,,
+MiFish_skew_78,MiFish,WM_71,Sebastes maliger,Sebastes,10,,2,42.00,1,2,67.143,33.57157135
+MiFish_skew_78,MiFish,WM_72,Spirinchus thaleichthys,Spirinchus thaleichthys,10,,2,1489.00,,2,,
+MiFish_skew_78,MiFish,WM_73,Squalus acanthias/Squalus suckleyi,Squalus acanthias/Squalus suckleyi,10,,2,19920.00,,2,,
+MiFish_skew_78,MiFish,WM_74,Stenobrachius leucopsaurus,Stenobrachius leucopsaurus,10,,2,500.00,1,2,"3,609.17",1804.58374
+MiFish_skew_78,MiFish,WM_75,Syngnathus leptorhynchus,Syngnathus leptorhynchus,10,,2,254.00,1,2,702.895,351.4476318
+MiFish_skew_78,MiFish,WM_76,Thaleichthys pacificus,Thaleichthys pacificus,10,,2,1017.00,,2,,
+MiFish_skew_78,MiFish,WM_78,Zalophus californianus,Zalophus californianus,10,,2,82920.00,0.1,2,"11,081.48",55407.40234
+P18S_ConcMock,P18S,WM_16,Clupea pallasii,Actinopteri,0.6,,2,11177383.00,0.01,2,"164,728",8236398.438
+P18S_ConcMock,P18S,WI_05,Doryteuthis opalescens,Cephalopoda,3,,2,2186167.00,0.1,2,"256,111",1280556.875
+P18S_ConcMock,P18S,WM_22,Entosphenus tridentatus,Hyperoartia,5.3,,2,1252806.00,0.1,2,"261,160",1305798.828
+P18S_ConcMock,P18S,WI_08,Neotrypaea californiensis,Neotrypaea,1.5,,2,4357716.00,0.1,2,"476,821",2384106.094
+P18S_ConcMock,P18S,WI_13,Penaeus monondron,Penaeidae,5.2,,2,1284210.00,0.1,2,"180,810",904050
+P18S_ConcMock,P18S,WM_59,Phoca vitulina,Mammalia,7.6,,2,873896.00,0.1,2,"112,577",562886.7578
+P18S_even_10,P18S,WM_16,Clupea pallasii,Actinopteri,0.22,,2,11177383.00,0.01,2,"164,728",8236398.438
+P18S_even_10,P18S,WI_05,Doryteuthis opalescens,Cephalopoda,1.14,,2,2186167.00,0.1,2,"256,111",1280556.875
+P18S_even_10,P18S,WM_22,Entosphenus tridentatus ,Hyperoartia,2,,2,1252806.00,0.1,2,"261,160",1305798.828
+P18S_even_10,P18S,WM_33,Hydrolagus colliei,Chimaeridae,8.93,,2,279876.00,0.1,2,"37,863",189316.2109
+P18S_even_10,P18S,WI_08,Neotrypaea californiensis,Neotrypaea,0.57,,2,4357716.00,0.1,2,"476,821",2384106.094
+P18S_even_10,P18S,WI_09,Pandalus hypsinotus,Pandalidae,0.59,,2,4227226.00,0.1,2,"494,673",2473363.75
+P18S_even_10,P18S,WI_13,Penaeus monondron,Penaeidae,1.95,,2,1284210.00,0.1,2,"180,810",904050
+P18S_even_10,P18S,WM_59,Phoca vitulina,Mammalia,2.86,,2,873896.00,0.1,2,"112,577",562886.7578
+P18S_even_10,P18S,WI_02,Beringraja rhina,Rajidae,6.29,,2,397704.00,0.1,2,"50,919",254593.8281
+P18S_even_10,P18S,WM_73,Squalus acanthias/Squalus suckleyi,Squalus,7,,2,357146.00,0.1,2,"50,389",251945.2148
+P18S_skew_10,P18S,WM_16,Clupea pallasii,Actinopteri,0.16,,2,11177383.00,0.01,2,"164,728",8236398.438
+P18S_skew_10,P18S,WI_05,Doryteuthis opalescens,Cephalopoda,3.43,,2,2186167.00,0.1,2,"256,111",1280556.875
+P18S_skew_10,P18S,WM_22,Entosphenus tridentatus (Lampetra genus),Hyperoartia,4.79,,2,1252806.00,0.1,2,"261,160",1305798.828
+P18S_skew_10,P18S,WM_33,Hydrolagus colliei,Chimaeridae,6.25,,2,279876.00,0.1,2,"37,863",189316.2109
+P18S_skew_10,P18S,WI_08,Neotrypaea californiensis,Neotrypaea,1.72,,2,4357716.00,0.1,2,"476,821",2384106.094
+P18S_skew_10,P18S,WI_09,Pandalus hypsinotus,Pandalidae,1.77,,2,4227226.00,0.1,2,"494,673",2473363.75
+P18S_skew_10,P18S,WI_13,Penaeus monondron,Penaeidae,4.67,,2,1284210.00,0.1,2,"180,810",904050
+P18S_skew_10,P18S,WM_59,Phoca vitulina,Mammalia,6.87,,2,873896.00,0.1,2,"112,577",562886.7578
+P18S_skew_10,P18S,WI_02,Raja,Rajidae,7.54,,2,397704.00,0.1,2,"50,919",254593.8281
+P18S_skew_10,P18S,WM_73,Squalus acanthias/Squalus suckleyi,Squalus,8.4,,2,357146.00,0.1,2,"50,389",251945.2148
+P18S_skew_11,P18S,WM_16,Clupea pallasii,Actinopteri,5,,2,11177383.00,0.01,2,"164,728",8236398.438
+P18S_skew_11,P18S,WI_04,Crangon,Crangon,10,,2,473.00,1,2,658,329.2419739
+P18S_skew_11,P18S,WI_05,Doryteuthis opalescens,Cephalopoda,10,,2,2186167.00,0.1,2,"256,111",1280556.875
+P18S_skew_11,P18S,WM_22,Entosphenus tridentatus (Lampetra genus),Hyperoartia,10,,2,1252806.00,0.1,2,"261,160",1305798.828
+P18S_skew_11,P18S,WM_33,Hydrolagus colliei,Chimaeridae,10,,2,279876.00,0.1,2,"37,863",189316.2109
+P18S_skew_11,P18S,WI_08,Neotrypaea californiensis,Neotrypaea,10,,2,4357716.00,0.1,2,"476,821",2384106.094
+P18S_skew_11,P18S,WI_09,Pandalus hypsinotus,Pandalidae,10,,2,4227226.00,0.1,2,"494,673",2473363.75
+P18S_skew_11,P18S,WI_13,Penaeus monondron,Penaeidae,10,,2,1284210.00,0.1,2,"180,810",904050
+P18S_skew_11,P18S,WM_59,Phoca vitulina,Mammalia,10,,2,873896.00,0.1,2,"112,577",562886.7578
+P18S_skew_11,P18S,WI_02,Beringraja rhina,Rajidae,10,,2,397704.00,0.1,2,"50,919",254593.8281
+P18S_skew_11,P18S,WM_73,Squalus acanthias/Squalus suckleyi,Squalus,10,,2,357146.00,0.1,2,"50,389",251945.2148
+P18S_skew_5,P18S,WI_05,Doryteuthis opalescens,Cephalopoda,2.3,,2,2186167.00,0.1,2,"256,111",1280556.875
+P18S_skew_5,P18S,WM_22,Entosphenus tridentatus (Lampetra genus),Hyperoartia,2,,2,1252806.00,0.1,2,"261,160",1305798.828
+P18S_skew_5,P18S,WI_08,Neotrypaea californiensis,Neotrypaea,4.6,,2,4357716.00,0.1,2,"476,821",2384106.094
+P18S_skew_5,P18S,WI_09,Pandalus hypsinotus,Pandalidae,4.7,,2,4227226.00,0.1,2,"494,673",2473363.75
+P18S_skew_5,P18S,WI_13,Penaeus monondron,Penaeidae,1.9,,2,1284210.00,0.1,2,"180,810",904050

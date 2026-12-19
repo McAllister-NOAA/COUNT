@@ -1,0 +1,4 @@
+
+New Run
+reformat_blast.R	/home/poseidon/mcallister/20260428_UMI_testing/ome_umi_sum/TestRun1_Prey18S/P18S_testRun1/REVAMP/blast_results 90
+process_tables.R	/home/poseidon/mcallister/20260428_UMI_testing/ome_umi_sum/TestRun1_Prey18S/P18S_testRun1/REVAMP /home/poseidon/mcallister/20260428_UMI_testing/ome_umi_sum/TestRun1_Prey18S/P18S_testRun1/REVAMP/ASV2Taxonomy/ASVs_counts_NOUNKNOWNS.tsv /home/poseidon/mcallister/20260428_UMI_testing/ome_umi_sum/TestRun1_Prey18S/P18S_testRun1/REVAMP/ASV2Taxonomy/REVAMP_asvTaxonomyTable_NOUNKNOWNS.txt /home/poseidon/mcallister/20260428_UMI_testing/ome_umi_sum/TestRun1_Prey18S/P18S_testRun1/REVAMP/sample_metadata_forR.txt 3 FALSE FALSE 10 /home/poseidon/mcallister/20260428_UMI_testing/ome_umi_sum/TestRun1_Prey18S/P18S_testRun1/REVAMP/ASV2Taxonomy/ASVs_counts_mergedOnTaxonomy_NOUNKNOWNS.tsv FALSE FALSE /home/poseidon/mcallister/20260428_UMI_testing/ome_umi_sum/TestRun1_Prey18S/P18S_testRun1/REVAMP/dada2/ASVs_counts.tsv

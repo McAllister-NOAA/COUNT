@@ -1,0 +1,1520 @@
+Clupeidae	55118
+Chordata	7711
+Arvicanthis niloticus	61156
+Entosphenus	171373
+Loliginidae	6615
+Neotrypaea californiensis	177238
+Scyllarides latus	204053
+Penaeus	133894
+Gadiformes	8043
+Osmeriformes	41711
+Penaeidae	6685
+Equus caballus	9796
+Kogia breviceps	27615
+Hiatellidae	61359
+Anolis	28376
+Mactridae	6581
+Amonardia coreana	1795195
+Pleosporales	92860
+Agaricales	5338
+Oncorhynchus mykiss	8022
+Pongo pygmaeus	9600
+Petromyzon marinus	7757
+Penaeus monodon	6687
+Eukaryota	2759
+Sprattus sprattus	196075
+Rangifer tarandus	9870
+Copepoda	6830
+Equus asinus	9793
+Actinopteri	186623
+Poduromorpha	730331
+Homo sapiens	9606
+Oryctolagus cuniculus	9986
+Stigmatoteuthis	1986407
+Parvicapsula asymmetrica	288151
+Peromyscus eremicus	42410
+Ceramiales	2802
+Sepiidae	6608
+Bacillariophyceae	33849
+Bos javanicus	9906
+Lampetra fluviatilis	7748
+Whispovirus xiabaidian	342409
+Protocruzia marianaensis	2804912
+Exobasidium	5406
+Clupea harengus	7950
+Alosa pseudoharengus	34774
+Carcharhiniformes	30483
+Lampetra	13103
+Mammalia	40674
+Perittopus ceylanicus	3416166
+Petromyzontidae	7746
+Clupeiformes	32446
+Petromyzon	7756
+Equus	9789
+Scyllarides	59762
+Callianassidae	177236
+Oryctolagus	9984
+Halomonhystera disjuncta	535939
+Pan	9596
+Rhodomelaceae	2803
+Dipodomys spectabilis	105255
+Alosa sapidissima	34773
+Lota lota	69944
+Sepiolidae	34531
+Eulemur rufifrons	859984
+Hominidae	9604
+Neotrypaea	177237
+Adrianichthyidae	47757
+Primates	9443
+Oncorhynchus	8016
+Cephalopoda	6605
+Balaenopteridae	9765
+Ochotona princeps	9978
+Equidae	9788
+Homo	9605
+Bovidae	9895
+Sus scrofa	9823
+Decapoda	6683
+Lota	69943
+Dipodomys merriami	94247
+Trichinellidae	6332
+Entamoeba	5758
+Brachymystax	62066
+Coenobitidae	177219
+Linuparus	198217
+Alosa alosa	278164
+Arvicanthis	61153
+Globicephala	9729
+Bos	9903
+Octopodidae	6647
+Dipodomys	10016
+Malacostraca	6681
+Fragilariaceae	33856
+Sprattus	196074
+Osmerus mordax	8014
+Pan paniscus	9597
+Microtus	10053
+Alsidium	860621
+Salvelinus namaycush	8040
+Cypriniformes	7952
+Sepiida	551287
+Alosa	34772
+Clupea	7949
+Vampyroteuthis infernalis	55288
+Tulasnella	5240
+Benthesicymidae	111525
+Gorilla gorilla	9593
+Anolis carolinensis	28377
+Gadus morhua	8049
+Vulpes	9625
+Rossia	34532
+Rossia	216821
+Ovis	9935
+Loxodonta africana	9785
+Labridae	8247
+Neocallichirus sp_ PNG_1589	
+Salmonidae	8015
+Vampyroteuthidae	126370
+Engraulidae	43062
+Ulvales	3113
+Bacillariophyta	2836
+Pseudorca crassidens	82174
+Pseudorca	82173
+Prionailurus viverrinus	61388
+Lepidoptera	7088
+Histioteuthidae	34557
+Erebidae	695564
+Delphinidae	9726
+Engraulis	42891
+Cyprinidae	7953
+Rhinolophidae	58055
+Sorex fumeus	62283
+Zygaenidae	115354
+Sepioteuthis lessoniana	34570
+Hippopotamus	9832
+Hippopotamus	9833
+Petromyzontiformes	7745
+Catostomidae	7968
+Oncorhynchus tshawytscha	74940
+Canidae	9608
+Gadidae	8045
+Rosales	3744
+Rhinolophus sinicus	89399
+Insecta	50557
+Ptenothrix sp_ DY_2016	
+Mustela lutreola	9666
+Aphelidiomycota	2316435
+Harpacticoida	41212
+Panthera onca	9690
+Whispovirus	249585
+Muridae	10066
+Bubalus	9918
+Hippopotamus amphibius	9833
+Pongo	9599
+Perognathus longimembris	38669
+Ochotona	9977
+Vulpes lagopus	494514
+Denticipitidae	299319
+Argestigens sp_ Greenland_RJH_2007	
+Cervus	9859
+Castor	10184
+Nidovirales	76804
+Budorcas taxicolor	37181
+Prionailurus	37028
+Dactyloidae	2024747
+Loxodonta	9784
+Nanomia	168758
+Arenallianassa	2734686
+Diogenidae	6749
+Poeciliidae	8079
+Scyllaridae	59755
+Nudibranchia	70849
+Tremellomycetes	155616
+Lampetra planeri	7750
+Besnoitia besnoiti	94643
+Rhinolophus	49442
+Vampyroteuthis	55287
+Carangiformes	1489907
+Budorcas	37180
+Nimaviridae	196937
+Peromyscus	10040
+Eulemur	13513
+Mustelidae	9655
+Sus	9822
+Cervus canadensis	1574408
+Castor canadensis	51338
+Rodentia	9989
+Holostichidae	578128
+Stigmatoteuthis arcturi	2053936
+Phycis	163114
+Myopsida	551347
+Ursidae	9632
+Agaricomycetes	155619
+Verrucomonas sp_	
+Schizopora paradoxa	27342
+Apiosporaceae	106263
+Artiodactyla	91561
+Oncorhynchus nerka	8023
+Felidae	9681
+Doryteuthis	1051063
+Aotus	9504
+Aotus	114498
+Rossia palpebrosa	61680
+Boreogadus saida	44932
+Canis	9611
+Rattus norvegicus	10116
+Tursiops	9738
+Parabathynellidae	116654
+Salmoniformes	8006
+Tursiops truncatus	9739
+Sepiadariidae	243078
+Oegopsida	34542
+Sepioteuthis	34569
+Balaenoptera	9766
+Rhizophydiales	451442
+Heteromyidae	10015
+Arenallianassa katrinae	2970955
+Perognathus	37442
+Rattus	10114
+Ochotonidae	9976
+Gasterosteus aculeatus	69293
+Apodemus sylvaticus	10129
+Euprymna	6612
+Lemuridae	9445
+Perissodactyla	9787
+Cichlasoma amazonarum	74115
+Aristeidae	111524
+Ascomycota	4890
+Spirotrichea	33829
+Mustela	9665
+Canis lupus	9612
+Lithoglyptida	2899739
+Cricetidae	337677
+Aves	8782
+Bubalus kerabau	3119969
+Octopoda	6638
+Panthera	9688
+Penaeus japonicus	27405
+Bathynellacea	75395
+Carnivora	33554
+Eledonidae	3704005
+Leptoamphisiella	692522
+Euprymna scolopes	6613
+Osmerus	8013
+Mus	10088
+Mus	862507
+Aotus nancymaae	37293
+Pinopsida	58019
+Osmerus eperlanus	29151
+Gonorynchidae	30764
+Doryteuthis pealeii	1051067
+Balaenoptera ricei	2746895
+Globicephala melas	9731
+Mus musculus	10090
+Felis catus	9685
+Microtus pennsylvanicus	10058
+Perittopus	387782
+Rangifer	9869
+Pipistrellus pygmaeus	246814
+Gorilla	9592
+Gorilla	9593
+Gorilla	499232
+Gadus	8048
+Hippopotamidae	9831
+Cixiidae	36152
+Ulva	3118
+Leporidae	9979
+Soleidae	30948
+Apodemus	10128
+Basidiomycota	5204
+Magnoliopsida	3398
+Zygophlyctis	2583828
+Thalassiosiraceae	29202
+Dothideomycetes	147541
+Euplotidae	100127
+Cichlasoma	8114
+Nycticebus coucang	9470
+Perciformes	8111
+Aplanochytrium sp_ ANT10_3	
+Anarhichas minor	65739
+Kogia	9751
+Sorex	9379
+Olpidiaceae	70187
+Argestigens	512212
+Poaceae	4479
+Chlamydonellopsis calkinsi	1346244
+Tricholomataceae	5351
+Anarhichadidae	8202
+Atheriniformes	8075
+Bacillariaceae	33852
+Oncorhynchus gorbuscha	8017
+Colletotrichum	5455
+Ammi majus	48026
+Chlorophyta	3041
+Spisula	6582
+Oncorhynchus kisutch	8019
+Stauromedusae	37528
+Oblongichytrium	420539
+Euplotes	5935
+Trebouxia	13786
+Sordariomycetes	147550
+Spionidae	46599
+Kondoa	36054
+Bicosoecidae	238883
+Pirsonia	230408
+Amonardia	1795194
+Ursus arctos	9644
+Orchitophryidae	106394
+Caecitellus parvulus	127148
+Ameiridae	512263
+Acanthuriformes	1489937
+Humerobates	503612
+Parasarocladium	2502720
+Ulva fenestrata	83795
+Gonorynchiformes	29140
+Verrucocladosporium dirinae	470066
+Brachymystax lenok	62067
+Phycis phycis	349666
+Tanaidacea	75398
+Melanogrammus aeglefinus	8056
+Salvelinus fontinalis	8038
+Anchoa	224717
+Melanogrammus	8055
+Calyptospora	700703
+Calyptospora	2792288
+Cestoda	6199
+Pentaceropsis recurvirostris	334889
+Trebouxiophyceae	75966
+Holocentridae	47697
+Phycidae	163113
+Valenciidae	195853
+Gadus macrocephalus	80720
+Blenniiformes	1489921
+Lotidae	81641
+Leuciscidae	2743726
+Dactyloscopidae	57772
+Boreogadus	44931
+Microstomatidae	170197
+Anoplopoma fimbria	229290
+Osmeridae	8012
+Galliformes	8976
+Salvelinus	8033
+Lophiiformes	8070
+Sparidae	8169
+Cyprinodontiformes	28738
+Felis	9682
+Callionymidae	30908
+Chiasmodontidae	206140
+Nothobranchiidae	405002
+Salarias fasciatus	181472
+Holocentriformes	1490028
+Toxotidae	30876
+Caudata	8293
+Pleuronectidae	8256
+Soricidae	9376
+Chlorurus bleekeri	544410
+Anoplopomatidae	30988
+Ophidiiformes	94929
+Tetraodontidae	31031
+Diplodus	38940
+Syngnathiformes	129912
+Prosorhynchoides	82860
+Ovis canadensis	37174
+Artemia	6660
+Chrysophyceae	2825
+Thysanoptera	30262
+Thalassomonhystera sp_	
+Apodileptus visscheri	1204734
+Bauerozyma artemisiae	3421670
+Oomycota	4762
+Sebacinales	297313
+Tomentella sp_	
+Tremellales	5234
+Amphileptidae	197895
+Cupressaceae	3367
+Stolidobranchia	7720
+Spinacia oleracea	3562
+Bryopsida	3214
+Aphididae	27482
+Pleurotus ostreatus	5322
+Planorbidae	6524
+Pseudotsuga menziesii	3357
+Mullidae	30854
+Spisula subtruncata	31202
+Oncorhynchus masou	8020
+Olpidiopsis	416807
+Acanthosepion	3248567
+Labyrinthulida	2699527
+Vampyromorpha	55286
+Debregeasia sp_ RC1556	
+Protocruzia	49977
+Tubificida	2937015
+Ommastrephidae	6626
+Solenoceridae	84683
+Mariannaea punicea	233040
+Plecoptera	50622
+Plecoptera	1266065
+Brassicaceae	3700
+Suidae	9821
+Pteropus	9401
+Vicugna pacos	30538
+Pleuronectiformes	8252
+Neomphalida	3120499
+Sepia	6609
+Cervidae	9850
+Semicossyphus	241345
+Lagomorpha	9975
+Cheramus	576907
+Passeriformes	9126
+Myotis	9434
+Fragillianassa fragilis	2734697
+Entamoeba histolytica	5759
+Alsidium corallinum	2008650
+Palinuridae	6731
+Nyctalus	51299
+Staphylinidae	29026
+Nycticebus	9469
+Nymphon australe	136201
+Leptoamphisiella vermis	692523
+Moschidae	30533
+Chelonia	8468
+Physeteridae	9750
+Stichococcaceae	2910630
+Pteropus medius	143291
+Ursus	9639
+Siphonostomatoida	72033
+Pteropodidae	9398
+Catocala nymphagoga	1734902
+Vicugna	9843
+Vicugna	30539
+Isopoda	29979
+Vannella sp_	
+Sebastes brevispinis	72060
+Tarenaya hassleriana	28532
+Cirroteuthidae	61700
+Ephemeroptera	30073
+Aspidiscidae	138847
+Pirsoniales	2587759
+Lepus castroviejoi	187398
+Hemiptera	7524
+Fusarium solani	169388
+Veliidae	95677
+Arthropoda	6656
+Herpotrichiellaceae	43219
+Dipsadidae	1390229
+Enterobacteriaceae	543
+Panulirus	6734
+Miamiensis avidus	279580
+Thuja	3315
+Chydoridae	77713
+Fusarium	5506
+Castoridae	29132
+Aphelidiaceae	2689233
+Argentina	260511
+Argentina	3131914
+Nitzschia sp_ _in_ diatoms_	
+Phaeodactylum sp_	
+Xylodon	1124675
+Lembadion	54107
+Chaetothyriales	34395
+Coronaviridae	11118
+Psammothidium	1561718
+Rozella sp_	
+Podocopida	84318
+Xestoleberis	182568
+Macrostomum	39217
+Suaeda taxifolia	381276
+Humulus lupulus	3486
+Cyprinus	7961
+Dracocephalum polychaetum	2517817
+Cerobasis alpha	342041
+Humerobates rostrolamellatus	503622
+Amylocorticiaceae	721957
+Cylindrotheca sp_	
+Betamyces sp_	
+Variosea	2605334
+Philasterida	198613
+Cottus	8098
+Coleoptera	7041
+Myctophiformes	68514
+Alepocephalidae	134615
+Antennariidae	241819
+Cichlidae	8113
+Eurytemora gracilicauda	2602407
+Coregonus	27772
+Anguilliformes	7933
+Chaetodontidae	30828
+Rivulidae	28771
+Balistidae	31024
+Vespertilionidae	9431
+Macropodidae	9307
+Sinocyclocheilus	75365
+Rhabditida	6236
+Gobiesocidae	63826
+Retropinnidae	130260
+Apteryx	8821
+Carangidae	8157
+Argonautidae	283088
+Coregonus lavaretus	59291
+Scardinius	58318
+Gonorynchus	149984
+Myodes glareolus	447135
+Oncorhynchus clarkii	30962
+Anatidae	8830
+Toxotes chatareus	270537
+Trachinidae	56735
+Polydactylus virginicus	1154659
+Scombriformes	1489894
+Nothobranchius	28779
+Pentaceropsis	334888
+Gobiidae	8220
+Anarhichas	8203
+Yamadazyma	766765
+Camelus bactrianus	9837
+Callionymus	34784
+Callionymus	1147766
+Solea	28828
+Gonorynchus greyi	149986
+Spariformes	1489931
+Percichthyidae	8162
+Sardina	27696
+Lates	8186
+Cynoglossidae	30947
+Mugilidae	8189
+Camelus	9836
+Fundulidae	28756
+Trichopodus	1679031
+Lepus	9980
+Nothobranchius furzeri	105023
+Squamata	8509
+Elephantidae	9780
+Cyprinus carpio	7962
+Rachycentridae	30867
+Centropomidae	8184
+Myripristis jacobus	371672
+Argentinidae	170194
+Syngnathidae	72045
+Chaetodontiformes	1545895
+Atherinidae	69128
+Sebastidae	274692
+Zeiformes	31097
+Salarias	94311
+Chaetodon	37948
+Amaranthaceae	3563
+Beta vulgaris	161934
+Megalaspis cordyla	232276
+Calyptosporidae	700702
+Opisthoteuthidae	102658
+Tentaculata	140493
+Tanichthyidae	2743742
+Zeidae	31103
+Coturnix	9090
+Carapidae	181390
+Beloniformes	76071
+Arachnida	6854
+Scorpaenidae	8108
+Gyrinocheilidae	30726
+Parablennius	57842
+Semicossyphus pulcher	241346
+Eimeriidae	5799
+Oncorhynchus keta	8018
+Phyllobothriidae	108275
+Siphateles	71772
+Kudoa	69469
+Melosirophyceae	3720081
+Neostethus	300305
+Oithonidae	136189
+Triticum aestivum	4565
+Pseudoliparis swirei	2059687
+Oithona	136190
+Nanos	490857
+Nanos	2605937
+Nitzschia	2857
+Nitzschia	651811
+Scorpaena porcus	338887
+Chiasmodon subniger	2048724
+Cyclopoida	84308
+Calanoida	6833
+Halomonhystera	535938
+Pelmatolapia	1315719
+Bicosoecida	33651
+Beryciformes	8277
+Tisbidae	291241
+Cryptosporidium canis	195482
+Miraciidae	324870
+Dioszegia	165440
+Nansenia antarctica	443705
+Polynemidae	30917
+Pelmatolapia mariae	158779
+Stomiiformes	48438
+Lepus europaeus	9983
+Ulva shanxiensis	1606876
+Polydactylus	320381
+Parastenocarididae	610307
+Ellochelon vaigiensis	1111475
+Stachybotryaceae	1667166
+Trechispora	156596
+Euplotes sp_ 3 MHP_2018	
+Piskurozyma capsuligena	5211
+Pleurosigma	197752
+Cryptomonas	3030
+Purpureocillium	1052105
+Coenobita	177220
+Entamoebidae	33084
+Labriformes	1489928
+Olpidiopsidaceae	416806
+Acantharctus	586266
+Mustela putorius	9668
+Hymenoptera	7399
+Verrucomonas	2545269
+Haplotaxida	6382
+Holosticha	57504
+Oblongichytrium sp_ SEK 709	
+Nymphon	57295
+Lorisidae	9461
+Camelidae	9835
+Danionidae	2743709
+Tisbe	291242
+Tubulicrinis hirtellus	406843
+Tetranychidae	32262
+Arthoniales	39677
+Limanda	8257
+Pipistrellus	27671
+Laomediidae	177243
+Prillingera fragicola	181175
+Aphragmophora	33512
+Dracoamoeba jomungandri	2484127
+Viruses	10239
+Collembola	30001
+Lithophyllaceae	2705745
+Nymphonidae	72048
+Liposcelis brunnea	209989
+Dromaiidae	8788
+Hypocreales	5125
+Moschus berezovskii	68408
+Enterococcaceae	81852
+Caudoviricetes	2731619
+Malvales	41938
+Ulva intestinalis	3116
+Lates calcarifer	8187
+Anoplopoma	229289
+Berberis	22774
+Colpoda	5979
+Cystoderma amianthinum	182063
+Ulva flexuosa	83791
+Chlamydomonadaceae	3051
+Salmo	8028
+Myrrhis odorata	40880
+Chaetomiaceae	35718
+Quinquelaophonte	2217910
+Sebastes	34820
+Chaetonotida	41320
+Streptophyta	35493
+Chiasmodon	1154618
+Vampyrellida	1367446
+Alepocephaliformes	1489486
+Rozella	276836
+Picea mariana	3335
+Artedidraco	56738
+Mucoraceae	34489
+Frontonia sp_ 3 WS_2014	
+Sciaenops	76339
+Chlorurus	126670
+Tsuga	3358
+Ceratobasidium	5251
+Nansenia	170198
+Canuellidae	162083
+Telmatogeton japonicus	880171
+Monopterus	30252
+Monopterus	43699
+Tisbe cf_ tenera CCUMP 44	
+Tenualosa reevesii	481756
+Cystofilobasidium infirmominiatum	89913
+Navicula sp_ RCC3092	
+Mesanophrys	106390
+Lacrymaria filiformis	3456441
+Dinopallor comventus	3475549
+Cohnilembus verminus	35097
+Fallopia convolvulus	76029
+Aspidisca steini	138849
+Caloneis	431323
+Microstomum	52056
+Sarsia	6078
+Cryptophyceae	3027
+Phagomyxidae	3686843
+Metaurostylopsis	486731
+Thraustochytrida	2699528
+Merulinidae	46736
+Ulva mutabilis	498180
+Paramoeba	200890
+Urostylida	486728
+Schistocerca americana	7009
+Nolandella	498003
+Bigyra	2683628
+Schistocerca	7008
+Chalara sessilis	112129
+Rhyopsocus sp_ KY_2005	
+Cichliformes	1489911
+Belonidae	94935
+Medicago arabica	70936
+Adapedonta	2783444
+Sporobolomyces roseus	40563
+Superstratomyces	1961802
+Leptomitales	92979
+Dysteria derouxi	247150
+Apusomonadidae	172820
+Feodosia pseudopoda	2898045
+Harpacticidae	512265
+Thraustochytriidae	33674
+Spirotrachelostyla tani	693924
+Opiliones	43271
+Metopida	2213231
+Streblonema maculans	78550
+Sibbaldia procumbens	57947
+Aspidisca	138848
+Sentiropsis sp_ DZMB023	
+Desmochloris	138596
+Pucciniales	5258
+Pontostratiotes	2031099
+Massisteria	127226
+Pseudoamphisiella	385031
+Trachinotus anak	443729
+Pennellidae	298502
+Botrydiopsis pyrenoidosa	240383
+Achnanthes	216727
+Phoma sp_ CPCC 480669	
+Arabidopsis thaliana	3702
+Polyarthra	360692
+Polyarthra	3024083
+Basidioradulum radula	1834404
+Russula	5402
+Meyerozyma guilliermondii	4929
+Lentinula edodes	5353
+Tigriopus	6831
+Achnanthaceae	216726
+Parameiropsidae	2031094
+Salmo trutta	8032
+Caligidae	72034
+Sentiropsis	2031090
+Schistosomatidae	31245
+Pseudotachidiidae	610310
+Holosticha multistylata	125639
+Peronosporales	4776
+Catostylidae	168720
+Mastogloiales	1003319
+Brassica napus	3708
+Cheletomimus	768138
+Rhodomonas	1073
+Rhodomonas	37096
+Pyrenomonadaceae	589344
+Naviculaceae	67474
+Peronosporomycetes	3418804
+Navicula sp_	
+Persicaria	61508
+Cladosporiaceae	452563
+Cystofilobasidium	5410
+Sarcoptiformes	83137
+Leotiomycetes	147548
+Diptera	7147
+Chromadoridae	73931
+Trichosporonaceae	1759442
+Heleococcum japonense	40627
+Copidognathus	1027280
+Cylindrotheca	2852
+Pleuronema ningboensis	3032621
+Cryptoperidiniopsis	79893
+Zosime	1817430
+Hantzschia	186033
+Filobasidium sp_	
+Peniophora	40463
+Hartmannellidae	5776
+Pythiales	121069
+Hibiscus tridactylites	2862204
+Cocconeidales	1880621
+Cryptoperidiniopsis brodyi	79894
+Gymnophrys sp_ COHH 17	
+Toxotes	270536
+Plagiolemma distortum	2259524
+Tigriopus japonicus	158387
+Saprolegniomycetes	3456997
+Kahliella	479471
+Hyphodontia	68802
+Poales	38820
+Vampyrellidae	325674
+Mycena	41247
+Chlamydomonadales	3042
+Pleosporaceae	28556
+Ulvaceae	3114
+Cladosporium herbarum	29918
+Ichthyosporea	127916
+Stauroneis latistauros	1561715
+Parathalestris parviseta	1795246
+Armophorea	658449
+Cladonematidae	123097
+Chironomidae	7149
+Luticola ventricosa	2018692
+Salix babylonica	75706
+Frontonia fusca	2706569
+Prorocentraceae	2943
+Spionida	46589
+Seminavis	286098
+Valencia hispanica	195855
+Gastropoda	6448
+Poloniodiscus fischeri	3699698
+Vitis cinerea var_ helleri x Vitis riparia	
+Naviculales	38748
+Hemicyclopinidae	938129
+Heterobasidion	13562
+Stauroneidaceae	265582
+Surirellales	216751
+Labyrinthulaceae	35132
+Ulva sp_ DY_1	
+Pleuronematida	198614
+Naganishia	1851509
+Isobactrus	2060458
+Aplanochytrium	87110
+Spongomonas	188972
+Macrostomidae	39216
+Laophontidae	610295
+Lineidae	6222
+Rhytidocystidae	358186
+Monilinia	38447
+Echiichthys	94983
+Mesochra	512231
+Ophiocordycipitaceae	474942
+Orbilia	47022
+Aporcelaimellus sp_	
+Pseudourostylidae	293814
+Lacrymariidae	375590
+Aegilops tauschii	37682
+Ulva prolifera	3117
+Venerida	6580
+Tisbe sp_ JSL_2009	
+Neidiaceae	432548
+Apoholosticha	1520145
+Mucoromycota	1913637
+Paramoebidae	200887
+Chytridiomycetes	451435
+Rhamnaceae	3608
+Achnanthes kuwaitensis	483531
+Blidingia dawsonii	329754
+Pichiaceae	1156497
+Trechisporales	452343
+Haslea	67475
+Zosimeidae	1817417
+Thelebolales	292491
+Stenopontius	298481
+Chromadorina	320052
+Hemicyclops	1109199
+Echmepteryx	209969
+Mastigamoebida	2682482
+Brassica	3705
+Pithites vorax	1297756
+Diogma glabrata	2715158
+Purpureocillium lilacinum	33203
+Amastigomonas sp_ 2 Bamfield	
+Exuviaella	373092
+Katablepharis remigera	324623
+Nolandella abertawensis	315533
+Symmetrospora	1798808
+Myxozoa	35581
+Leptomyxida	66524
+Porpostoma notata	881006
+Botryobasidium subcoronatum	68795
+Lyomyces griseliniae	2878106
+Tetrastemma	77592
+Centroplasthelida	193537
+Aspergillus restrictus	5064
+Eugregarinorida	35087
+Exobasidiomycetes	452283
+Mycosphaerellales	2726947
+Ulva sp_ HT4	
+Cercomonadida	188941
+Moneuplotes minuta	74792
+Lamiaceae	4136
+Bilabrum	2721177
+Petrobia latens	1490239
+Clathrulinidae	238764
+Acanthoecida	1924739
+Heterobasidion annosum	13563
+Copidognathus sp_ 5 ARP_2018	
+Acanthuridae	29146
+Cystobasidiaceae	34418
+Apatococcus	904362
+Lecanoromycetes	147547
+Venturiaceae	5023
+Cryptosporidium	5806
+Gnomoniaceae	218102
+Thelebolaceae	46451
+Monhysteridae	120165
+Retropinna	89572
+Malassezia globosa	76773
+Uronychiidae	100129
+Uronychia	5955
+Cafileria marina	2557541
+Carabidae	41073
+Neogastropoda	6479
+Opephora sp_ ECT3831_Opep	
+Gyrinocheilus	98398
+Myodes	447134
+Hyperoartia	117569
+Pauropoda	63448
+Nematostella vectensis	45351
+Micheleidae	464336
+Polychelidae	125909
+Synbranchidae	43698
+Lacertidae	8522
+Phocidae	9709
+Picidae	9220
+Ibacus	125896
+Thecostraca	116172
+Besnoitia	94642
+Fragillianassa	2734695
+Moschus	68410
+Ophichthidae	54912
+Rhabdocoela	27901
+Marsteinia	1817421
+Phasianidae	9005
+Lamniformes	30496
+Pterocystidae	2605917
+Careproctus sp_ 50 CWD_2021	
+Lethenteron reissneri	7753
+Araneae	6893
+Dromaius	8789
+Siluriformes	7995
+Chionomys nivalis	269649
+Callichiridae	2734715
+Bramidae	215350
+Illex	6627
+Vannella	95228
+Erythrinidae	27718
+Kiwaidae	496063
+Cambaridae	6725
+Aotidae	376918
+Mithrax	765935
+Florideophyceae	2806
+Corallinales	31395
+Bathynellidae	116653
+Hylidae	8418
+Crocodylia	1294634
+Piciformes	9219
+Bivalvia	6544
+Paralepididae	172138
+Rajiformes	7858
+Littorinimorpha	216294
+Callorhinchidae	7865
+Diplodus annularis	48913
+Polychaeta	6341
+Lethenteron	94988
+Caloenas	187105
+Squaliformes	282414
+Terebellida	6373
+Asteroidea	7588
+Gymnophiona	8445
+Capra hircus	9925
+Cebidae	9498
+Tymovirales	675063
+Acanthosepion lycidas	296134
+Sarcocystidae	5809
+Emballonuridae	30562
+Hylobatidae	9577
+Fistulariidae	206152
+Salamandridae	8314
+Pseudoscorpiones	51799
+Cobitidae	7982
+Scallasis amboinae	2734710
+Chondrichthyes	7777
+Monotremata	9255
+Mysidae	79901
+Pomatochelidae	288661
+Neogale	2902005
+Mithrax hispidus	765938
+Alloposidae	168646
+Muraenidae	46660
+Neocallichirus	576662
+Seguenziida	2315726
+Chionomys	269648
+Proboscidea	9779
+Proboscidea	24234
+Melanostigma gelatinosum	1091424
+Carettochelyidae	44487
+Parastacidae	37850
+Portunidae	6757
+Triakidae	7839
+Eucalliacidae	2734716
+Lucinida	1564048
+Neogale vison	452646
+Tulasnella violea	5241
+Gymnodiniales	2953
+Sander	283033
+Schistocerca nitens	7011
+Clinidae	57768
+Monodictys arctica	530567
+Pinus	3337
+Dinophyceae	2864
+Pseudochaetosphaeronema larense	1489887
+Scorpaena	72113
+Hanguana malayana	94318
+Cyclidium sp_	
+Nototheniidae	8206
+Malassezia	55193
+Choloepus	9357
+Navicula veneta	138539
+Stephanopyxis turris	515487
+Berycidae	88661
+Ortholinea	364907
+Tubulinea	555369
+Cryothecomonas sp_	
+Chaetomium	5149
+Chaetodon auriga	39042
+Flabellinia	1485085
+Argentiniformes	134613
+Nannopus	329895
+Solanum lycopersicum	4081
+Malassezia yamatoensis	253288
+Acanthamoeba sp_	
+Machilidae	50558
+Vermamoeba	1260114
+Homalogastra setosa	434030
+Myripristis	47699
+Macrovipera	42187
+Salmo salar	8030
+Canthocamptidae	298464
+Orbiliales	189479
+Antarctolichenia onofrii	2829688
+Rhizophydium sp_	
+Ustilago	5269
+Hydnochaete duportii	169323
+Phytomyxea	2779609
+Elliptochloris	381760
+Paraphysomonadaceae	36768
+Bacillariales	33851
+Rosa	3764
+Demodex brevis	574145
+Trachelostyla	330973
+Sarsamphiascus	2172757
+Mycosphaerellaceae	93133
+Thalestridae	512261
+Clevelandellida	94666
+Trachelostylidae	185583
+Coscinodiscophyceae	33836
+Aegisthidae	610283
+Chanidae	29142
+Trapeliopsis flexuosa	129518
+Rosaceae	3745
+Cafeteria roenbergensis	33653
+Lipophrys	56719
+Alternaria	5598
+Mastreximonas	3094978
+Anabantiformes	1489900
+Navicula	50949
+Schistocerca piceifrons	274613
+Endogenida	163662
+Triticum monococcum	4568
+Physalacriaceae	862241
+Stauroneis	265583
+Staurosirales	3720098
+Gossypium arboreum	29729
+Oxytrichidae	57506
+Normanellidae	610303
+Plagiotoma lumbrici	278822
+Polyporaceae	5317
+Kroyeria	389317
+Entomophthoraceae	34481
+Alternaria solani	48100
+Cladosporium	5498
+Doxocopa cyane	2844330
+Cercozoa	136419
+Pseudoamphisiellida	385030
+Craspedida	1924738
+Incisomonas marina	1167876
+Aspergillus sp_ I16_3	
+Mayamaea atomus	431391
+Thecofilosea	1004930
+Orthoptera	6993
+Massisteria voersi	1631960
+Pseudokeronopsis carnea	385029
+Sarsamphiascus hawaiiensis	2699325
+Hydractinia symbiolongicarpus	13093
+Aegilops	4480
+Euplotida	33831
+Pseudotontonia	641224
+Nagumoea serrata	2976078
+Lacrymaria	71680
+Lacrymaria	185694
+Staurocladia wellingtoni	168794
+Hyalopontius	588343
+Staurocladia	168793
+Exogenida	163656
+Fragilariophyceae	33853
+Apusomonadida	2925400
+Stellarchytrium dubum	1896767
+Nitzschia sp_ GSL006	
+Fallopia	76024
+Trichinella spiralis	6334
+Xylodon brevisetus	1834402
+Sarocladium	284134
+Pseudoarmillariella ectypoides	182017
+Olpidiopsidales	416805
+Atkinsiella dubia	135477
+Haliphthoraceae	135471
+Salix dunnii	1413687
+Raphanus sativus	3726
+Hyalopontius typicus	588344
+Calvadosia cruciformis	1843195
+Urostylidae	7527
+Urostylidae	57503
+Polydora cf_ spongicola HA_2020	
+Gobiiformes	1489878
+Russulales	452342
+Salpingoecidae	81529
+Lepeophtheirus	72035
+Leprocaulon	83785
+Cenchrus americanus	4543
+Rickenella fibula	264144
+Polydora	46600
+Polydora	1227177
+Schistocerca gregaria	7010
+Acuariidae	378100
+Acrididae	7002
+Blidingia	63413
+Pleuronichthys	195633
+Lindbergichthys	2816473
+Amphisiella annulata	396411
+Calvadosia sp_ 2 LSM_2016	
+Sistotrema raduloides	283657
+Cerviniella	2031105
+Xestoleberididae	182567
+Surirellaceae	216752
+Triaenophoridae	109299
+Clausidiidae	1109338
+Massisteriidae	2802177
+Chlorellales	35460
+Mycena galericulata	71905
+Chaetodon trifascialis	109706
+Hymenochaetales	139380
+Archimisophria discoveryi	2030950
+Arcanisutura chongmingensis	2006549
+Sporadotrichida	693921
+Achnanthidiaceae	1003068
+Pedinellales	35680
+Cladosporiales	2726946
+Chloromonas	51727
+Deviatidae	2971008
+Meloidae	34672
+Salix	40685
+Prosphaerosyllis xarifae	418343
+Buprestidae	50527
+Gomphaceae	60108
+Phyllopodopsyllus	2997267
+Eucoccidiorida	75739
+Thecotheus holmskjoldii	64166
+Schistocerca serialis	2023354
+Lyomyces	1234780
+Bicosoeca kenaiensis	1603439
+Pirsoniaceae	3394755
+Prasiolales	135250
+Polyporales	5303
+Nigrospora oryzae	335854
+Amphisiellidae	99916
+Uronema marinum	35107
+Uronema marinum	3423306
+Emplectonema gracile	6230
+Bremia	4778
+Dioithona	938104
+Cantharellales	36064
+Oblongichytrida	2699530
+Vitis	3603
+Cylindrotheca sp_ SMS53	
+Percursaria percursa	153906
+Neochloris	3098
+Pleurophragmium parvisporum	202209
+Hydrodictyaceae	3103
+Rataniidae	579030
+Filobasidium uniguttulatum	5212
+Odonticium romellii	406834
+Pseudoamphisiella lacazei	394797
+Cymatopleura solea	538921
+Urochloa decumbens	240449
+Leucosporidium fragarium	86830
+Tetrastemmatidae	35726
+Meripilus sanguinolentus	2057570
+Multimonas	1314682
+Colpodella angusta	1541798
+Viridiraptor	1435002
+Brevipalpus sp_ AD1016	
+Thaumatomonadida	188944
+Trebouxiaceae	2507902
+Sistotrema sernanderi	154758
+Leprocaulon quisquiliare	1340012
+Postia rennyi	1232133
+Microsporidia	6029
+Malasseziales	162474
+Golfingiida	792580
+Discomonas sp_	
+Dimeregramma sp_ SZCZCH915	
+Coenobita brevimanus	1547439
+Mollusca	6447
+Parribacus	196016
+Eunicida	65495
+Odontophoridae	224313
+Stomatopoda	75390
+Forcipulatida	7599
+Callithrix	9481
+Callithrix	1965096
+Capitellidae	51292
+Amphibia	8292
+Gruidae	9109
+Sepia officinalis	6610
+Semionotiformes	7914
+Apteryx mantelli	2696672
+Paguridae	6745
+Aulopiformes	68510
+Mecoptera	27420
+Scombridae	8224
+Heterodontiformes	40667
+Diogenes	1127697
+Uroteuthis chinensis	78424
+Apterygidae	8820
+Chiroptera	9397
+Ochotona curzoniae	130825
+Epialtidae	516942
+Euphausiidae	6817
+Orectolobiformes	30503
+Crocodylidae	8493
+Datnioididae	428444
+Panulirus penicillatus	150433
+Characiformes	7991
+Coturnix coturnix	9091
+Callorhinchus milii	7868
+Podarcis	42163
+Chirostylidae	177222
+Myodocopida	84322
+Jasus	95460
+Selaroides leptolepis	173311
+Phyllodocida	6348
+Halichoerus	9710
+Odontesthes bonariensis	219752
+Clitopilus prunulus	71936
+Aphelidium	1498217
+Pholidae	56724
+Variuronema	2981016
+Ustilaginales	5267
+Protomyces	27331
+Dacrymycetaceae	5254
+Pseudobensingtonia fusiformis	2877775
+Zygnematales	3176
+Coccomyxa dispar	614188
+Trachinotus	173330
+Vishniacozyma pseudocarnescens	3050524
+Lutraria	457844
+Hydnellum sp_ DSH 96_008	
+Glissomonadida	1238681
+Protomycetaceae	27330
+Megalaspis	232275
+Stomiopeltis sp_ 1 LR_2019	
+Strigulaceae	714593
+Pagrus major	143350
+Cafeteria	33652
+Deuterostichococcus lewinii	2710714
+Coniochaeta	79808
+Lampridae	81368
+Sardina pilchardus	27697
+Bjerkandera	5330
+Trebouxia sp_ SL0000017	
+Gonatopsis japonicus	309582
+Cortinarius	34451
+Quatacanthella	1617851
+Dothiora	64482
+Symbiochloris sp_	
+Symbiochloris	1853743
+Elliptochloris marina	631447
+Sampaiozyma ingeniosa	106010
+Lampriformes	81386
+Prillingera	2576017
+Helotiales	5178
+Cyanodermella oleoligni	1961798
+Channichthyidae	30806
+Thymallus	36184
+Ellochelon	1111474
+Pedospumella sp_	
+Elliptochloris antarctica	1844074
+Protocruzia sp_ HFCC766	
+Ameronothrus	885402
+Stenocypria sp_ SFH_2011	
+Giardia	5740
+Giardia	2876047
+Antiaris toxicaria	241857
+Monopterus albus	43700
+Sciaenidae	30870
+Navicula sp_ TF_2014	
+Navicula flagellifera	2014768
+Pseudoliparis	2059683
+Stentor polymorphus	159163
+Proschkinia	2562729
+Tintinnidae	182088
+Panthera pardus	9691
+Hypocreaceae	5129
+Apogonidae	83881
+Quedius	57116
+Testudinidae	8487
+Sagmariasus verreauxi	1412110
+Mytilidae	6547
+Schizopygopsis	263520
+Cheramus sp_ GMX RR_2008	
+Clitellata	42113
+Hirudinida	2218736
+Dothioraceae	64899
+Thigmokeronopsis	398548
+Scallasis	2734709
+Neotrypaea tabogensis	2734677
+Ctenomyidae	30645
+Valvatida	41166
+Aeglidae	172745
+Acipenseriformes	7899
+Callorhinchus	7866
+Equus quagga	89248
+Hexanchiformes	30495
+Ornithorhynchidae	9256
+Phasmatodea	7020
+Grimpoteuthidae	215453
+Euphausiacea	6816
+Aqaballianassa	2734682
+Gruiformes	9108
+Coriollianassa	2734690
+Blenniidae	56718
+Bos taurus	9913
+Schizoplasmodiidae	2681886
+Peltula	157480
+Neolamprologus	32506
+Pseudogymnoascus	78156
+Acanthostigmella brevispina	43232
+Oreochromis niloticus	8128
+Watanabea	191672
+Exopassalora zambiae	2059835
+Typhula	68809
+Metateratocephalus sp_	
+Galaxiiformes	51241
+Neanuridae	36138
+Graphiaceae	1503930
+Acoela	31265
+Gouania	106678
+Gouania	210581
+Ancyromonas sigmoides	85707
+Drosophila biarmipes	125945
+Artedidraco shackletoni	136233
+Aporcelaimellus	211278
+Noctilucales	2964
+Conidiobolus	34487
+Boeremia exigua	749465
+Ceratophysella	187617
+Cladosporium sp_ YK16	
+Xenobotrytis acaducospora	510255
+Tomentella	56494
+Xenobotrytis	510254
+Herpotrichia diffusa	45146
+Aphelidium insulamus	2782525
+Bracteacoccus xerophilus	1241897
+Uranoscopiformes	1489926
+Colpodida	88566
+Neoconidiobolus osmodes	181044
+Diplostraca	84337
+Meniscomyces layueensis	2877784
+Trematoda	6178
+Stenostomum	39238
+Stenostomum	153995
+Thalassomonhystera	3312290
+Anisakis simplex	6269
+Scopelosaurus	172127
+Rhogostomidae	2004844
+Teloschistales	107465
+Oreochromis	8139
+Diplotaxodon limnothrissa	163623
+Tintinnida	200604
+Limanda limanda	27771
+Vishniacozyma	1891946
+Nitzschia bergii	2014773
+Pinnulariaceae	216735
+Melosiraceae	35123
+Tetragonicipitidae	610316
+Tulasnella sp_ FCUG 2668	
+Harzia	911088
+Holosticha pullaster	2562335
+Filobasidium	5209
+Bondarzewiaceae	40420
+Serpulomyces borealis	467939
+Choniosphaera	389335
+Kahliellidae	1513333
+Gregarina longa	3569431
+Teucrium scorodonia	53178
+Megapontiidae	579025
+Actiniaria	6103
+Seminavis sp_	
+Wilsoniana sp_	
+Psammosa	1649659
+Salix herbacea	77064
+Astomatida	278828
+Sorodiplophryidae	3458286
+Cryptococcus sp_ AspoyC	
+Eunotia	196637
+Cedrus	3321
+Sclerotiniaceae	28983
+Xylodon sambuci	2650736
+Pinaceae	3318
+Conidiobolus obscurus	164418
+Zasmidium cellare	395010
+Haemulidae	30840
+Neozygitaceae	150349
+Podila verticillata	78898
+Acremonium	159075
+Pentacerotidae	30860
+Sterigmatospora layueensis	2877780
+Neostethus bicornis	300306
+Mormyridae	31092
+Poeciliopsis prolifica	188132
+Pertusaria alpina	170010
+Didymellaceae	683158
+Dictymia brownii	187347
+Diptilomiopidae	1336387
+Trichoderma	5543
+Polydactylus sexfilis	621112
+Juglans regia	51240
+Tetraodon	47144
+Aureobasidium pullulans	5580
+Dactylopusiidae	512260
+Bothriocephalidea	1365975
+Brevipalpus	152386
+Scarus	59660
+Tetraodontiformes	31022
+Kornmanniaceae	189349
+Enterocytozoon sp_	
+Rozellomycota	1031332
+Denticeps	299320
+Polypodiopsida	241806
+Synbranchiformes	43697
+Bathylagidae	1489799
+Plantago	26867
+Phagomyxida	2779610
+Camelus dromedarius	9838
+Bothidae	8253
+Choloepus didactylus	27675
+Agamidae	81953
+Lindbergichthys nudifrons	83203
+Nitzschia sp_ pyKryTriq1	
+Coptotrophis proboscideus	154237
+Rusavskia	1300106
+Glauconematidae	3373479
+Miamiensis	279579
+Flabellulidae	136457
+Echiniscus	86848
+Onygenales	33183
+Ditangium cerasi	2315397
+Pristina aequiseta	212339
+Taphrina	5010
+Watanabeaceae	2981775
+Aegisthus sp_ 368DZMB	
+Planothidium	216797
+Triticum dicoccoides	85692
+Eurotiales	5042
+Encentrum	360660
+Stentor roeselii	1703786
+Hyaloperonospora parasitica	123356
+Aplanochytrium blankum	1896765
+Agaricus	5340
+Parathalestris	1795245
+Polygonaceae	3615
+Septoria protearum	237588
+Resinicium	98780
+Erysiphaceae	34371
+Cannabaceae	3481
+Mastreximonas tlaamin	3043345
+Dinopallor	3686842
+Paramoeba pemaquidensis	180228
+Meniscomyces	2877713
+Dacrymycetales	28997
+Chromulinales	96792
+Monhysterida	70219
+Ulvophyceae	33103
+Boeremia	749461
+Callianopsidae	2734714
+Limoida	102300
+Eublepharidae	1329930
+Rubiaceae	24966
+Demodex	188544
+Gregarina cloptoni	650276
+Physodermataceae	109873
+Staurastromyces	2006669
+Bryobia praetiosa	166497
+Colpodea	5977
+Pythium myriotylum	82941
+Rachycentron canadum	141264
+Ochromonas	2985
+Temora	261851
+Polyplicarium	2283623
+Platyhelminthes	6157
+Chytridium polysiphoniae	159297
+Tunicaraptor unikontum	2744139
+Glauconema trihymene	216975
+Astatotilapia calliptera	8154
+Trametes sp_ CPCC 480671	
+Planophila	173493
+Planophila	173494
+Planophila	304582
+Goussia clupearum	1752045
+Parachela	149990
+Parachela	210572
+Symphypleona	79705
+Thunnus	8234
+Pagrus	8172
+Kudoa megacapsula	291307
+Pertusaria	50932
+Toxascaris leonina	59264
+Ptenothrix	187690
+Rhogostoma	981201
+Cystobasidiomycetes	432005
+Gelatinodiscaceae	2793942
+Vankyiozyma motuoensis	3421728
+Stromatella bermudana	174437
+Ranunculales	41768
+Laetiporus sulphureus	5630
+Malpighiales	3646
